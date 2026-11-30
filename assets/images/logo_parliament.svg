@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="64" viewBox="0 0 180 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#075B73"/>
+      <stop offset="100%" stop-color="#053B4C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="176" height="60" rx="12" fill="url(#g)"/>
+  <text x="90" y="29" text-anchor="middle" fill="#ffffff" font-family="Anuphan, Plus Jakarta Sans, sans-serif" font-size="18" font-weight="800">กมธ.สธ.</text>
+  <text x="90" y="49" text-anchor="middle" fill="rgba(255,255,255,0.92)" font-family="Anuphan, Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">สภาผู้แทนราษฎร</text>
+</svg>
