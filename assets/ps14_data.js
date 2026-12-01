@@ -1,5 +1,5 @@
 /* ==========================================================================
-   UHC 2026 · ห้องย่อย PS1.4 — Complete 87-Slide Stage Deck & Briefing Data (v17)
+   UHC 2026 · ห้องย่อย PS1.4 — Complete 88-Slide Stage Deck & Briefing Data (v18)
    วันอังคารที่ 1 ธันวาคม 2569 · เวลา 15.30–17.30 น. (120 นาที)
    วิทยากร 4 ท่าน: คุณเอกภพ · รศ.ดร.วีระศักดิ์ · นพ.สันติ · ดร.ประพจน์
    ผู้ดำเนินรายการ: อ.นพ.ณัฐวุฒิ เอี่ยงธนรัตน์
@@ -8,7 +8,7 @@
   "use strict";
 
   window.UHC2026_PS14_CONFIG = {
-  "assetVer": "20261201ps14v17",
+  "assetVer": "20261201ps14v18",
   "imgDir": "assets/images",
   "prodBaseUrl": "https://smartwoo.github.io/uhc2026-ps1-4/",
   "qaHashSlug": "qa",
@@ -26,7 +26,7 @@
     "นพ.สันติ (พันธมิตรผลลัพธ์/ICAP)",
     "ดร.ประพจน์ (ก้าวต่อไป กปท.)"
   ],
-  "speakerPdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v17"
+  "speakerPdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v18"
 };
 
   window.UHC2026_PS14_DECK = {
@@ -37,10 +37,10 @@
   "shortTitle": "PS1.4 · ร่วมดูแล ร่วมจัดสรร ร่วมเป็นเจ้าของ: ก้าวต่อไปของ LTC และ กปท. (1 ธ.ค. 69)",
   "sessionMeta": "วันอังคารที่ 1 ธันวาคม 2569 · เวลา 15.30–17.30 น. (120 นาที) · เวทีสนทนาโซฟา",
   "sessionLimitMin": 120,
-  "pdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v17",
+  "pdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v18",
   "qaLoopRange": [
-    35,
-    80
+    36,
+    81
   ],
   "sectionBookmarks": [
     {
@@ -72,36 +72,36 @@
       "idx": 17
     },
     {
-      "label": "32 Call to Action",
-      "idx": 31
+      "label": "33 Call to Action",
+      "idx": 32
     },
     {
-      "label": "36 คุณเอกภพ",
-      "idx": 35
-    },
-    {
-      "label": "37 อ.วีระศักดิ์ (4)",
+      "label": "37 คุณเอกภพ",
       "idx": 36
     },
     {
-      "label": "42 นพ.สันติ (8)",
-      "idx": 41
+      "label": "38 อ.วีระศักดิ์ (4)",
+      "idx": 37
     },
     {
-      "label": "51 ดร.ประพจน์ (29)",
-      "idx": 50
+      "label": "43 นพ.สันติ (8)",
+      "idx": 42
     },
     {
-      "label": "81 Live Q&A",
-      "idx": 80
+      "label": "52 ดร.ประพจน์ (29)",
+      "idx": 51
     },
     {
-      "label": "82 Key Takeaway",
+      "label": "82 Live Q&A",
       "idx": 81
     },
     {
-      "label": "87 Thank You",
-      "idx": 86
+      "label": "83 Key Takeaway",
+      "idx": 82
+    },
+    {
+      "label": "88 Thank You",
+      "idx": 87
     }
   ],
   "slugIndex": {
@@ -132,28 +132,29 @@
     "ltc-4m-2": 24,
     "ltc-4m-3": 25,
     "ltc-4m-4": 26,
-    "ltc-pain": 27,
-    "ltc-sq-5dim": 28,
-    "ltc-desirable": 29,
-    "ltc-policy-rec": 30,
-    "cta-spotlight-4": 31,
-    "cta-123": 32,
-    "cta-56": 33,
-    "cta-area-bridge": 34,
-    "spk-1-panel": 35,
-    "spk-2-panel": 36,
-    "w4p-start": 37,
-    "spk-3-panel": 41,
-    "santi-start": 42,
-    "spk-4-panel": 50,
-    "prapot-start": 51,
-    "live-qa": 80,
-    "loops": 81,
-    "qsyn-over": 82,
-    "qsyn-1": 83,
-    "qsyn-2": 84,
-    "qsyn-3": 85,
-    "thank-you": 86,
+    "ltc-nat-fund": 27,
+    "ltc-pain": 28,
+    "ltc-sq-5dim": 29,
+    "ltc-desirable": 30,
+    "ltc-policy-rec": 31,
+    "cta-spotlight-4": 32,
+    "cta-123": 33,
+    "cta-56": 34,
+    "cta-area-bridge": 35,
+    "spk-1-panel": 36,
+    "spk-2-panel": 37,
+    "w4p-start": 38,
+    "spk-3-panel": 42,
+    "santi-start": 43,
+    "spk-4-panel": 51,
+    "prapot-start": 52,
+    "live-qa": 81,
+    "loops": 82,
+    "qsyn-over": 83,
+    "qsyn-1": 84,
+    "qsyn-2": 85,
+    "qsyn-3": 86,
+    "thank-you": 87,
     "ltc-start": 17
   },
   "slides": [
@@ -177,28 +178,28 @@
       "cast": [
         {
           "initials": "อภ",
-          "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v17",
+          "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v18",
           "groupTag": "มุมฝ่ายนิติบัญญัติ (Panelist 1)",
           "name": "คุณเอกภพ สิทธิวรรณธนะ",
           "role": "สส. และรองประธาน กมธ.การสาธารณสุข สภาผู้แทนราษฎร"
         },
         {
           "initials": "วศ",
-          "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v17",
+          "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v18",
           "groupTag": "Governance หลังถ่ายโอน (Panelist 2)",
           "name": "รศ.ดร.วีระศักดิ์ เครือเทพ",
           "role": "คณะรัฐศาสตร์ จุฬาฯ · กก.ผู้ทรงคุณวุฒิกระจายอำนาจให้แก่ อปท."
         },
         {
           "initials": "สต",
-          "photo": "assets/images/spk_santi.jpg?v=20261201ps14v17",
+          "photo": "assets/images/spk_santi.jpg?v=20261201ps14v18",
           "groupTag": "พันธมิตรผลลัพธ์ทางสังคม (Panelist 3)",
           "name": "นพ.สันติ ลาภเบญจกุล",
           "role": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ · ผู้ก่อตั้ง ICAP & ลำสนธิโมเดล"
         },
         {
           "initials": "ปพ",
-          "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v17",
+          "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v18",
           "groupTag": "ก้าวต่อไปของ กปท. (Panelist 4)",
           "name": "ดร.ประพจน์ บุญมี",
           "role": "ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี"
@@ -207,7 +208,7 @@
           "initials": "ณว",
           "isModerator": true,
           "groupTag": "ผู้ดำเนินรายการ (Moderator)",
-          "photo": "assets/images/mod_nuttawut.jpg?v=20261201ps14v17",
+          "photo": "assets/images/mod_nuttawut.jpg?v=20261201ps14v18",
           "name": "อ.นพ.ณัฐวุฒิ เอี่ยงธนรัตน์",
           "role": "หน่วยวิจัยนโยบายและระบบสุขภาพ คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล"
         }
@@ -241,7 +242,7 @@
       "roleSubtitle": "สส.บัญชีรายชื่อ และรองประธานคณะกรรมาธิการการสาธารณสุข สภาผู้แทนราษฎร",
       "medallion": {
         "initials": "อภ",
-        "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v18",
         "slot": "15.48–16.03 น. (~15 นาที)",
         "lens": "มุมฝ่ายนิติบัญญัติ: กฎหมาย LTC & ระยะท้าย",
         "org": "รองประธาน กมธ.การสาธารณสุข สภาผู้แทนราษฎร",
@@ -402,7 +403,7 @@
       "roleSubtitle": "คณะรัฐศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย · กรรมการผู้ทรงคุณวุฒิในคณะกรรมการการกระจายอำนาจให้แก่ อปท.",
       "medallion": {
         "initials": "วศ",
-        "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v18",
         "slot": "16.03–16.18 น. (~15 นาที)",
         "lens": "Reflexive Governance & งบประมาณแบบมีส่วนร่วม",
         "org": "คณะรัฐศาสตร์ จุฬาฯ · หัวหน้าทีมวิจัยปฏิบัติการ 6 อบจ.",
@@ -543,7 +544,7 @@
         "refs": []
       },
       "slug": "spk-2",
-      "extraDeckIdx": 37,
+      "extraDeckIdx": 38,
       "extraDeckLabel": "📊 สไลด์ 4 เสาหลัก (4 หน้า)"
     },
     {
@@ -565,7 +566,7 @@
       "roleSubtitle": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.) · ผู้พัฒนาระบบ LTC อ.ลำสนธิ และผู้ก่อตั้ง ICAP",
       "medallion": {
         "initials": "สต",
-        "photo": "assets/images/spk_santi.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_santi.jpg?v=20261201ps14v18",
         "slot": "16.18–16.33 น. (~15 นาที)",
         "lens": "Social Impact Partnership & จ่ายตามผลลัพธ์",
         "org": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ · ผู้ก่อตั้ง ICAP",
@@ -706,7 +707,7 @@
         "refs": []
       },
       "slug": "spk-3",
-      "extraDeckIdx": 42,
+      "extraDeckIdx": 43,
       "extraDeckLabel": "📊 สไลด์ SIP-PFS (8 หน้า)"
     },
     {
@@ -728,7 +729,7 @@
       "roleSubtitle": "ผู้อำนวยการกลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นและภาคประชาชน สปสช. เขต 4 สระบุรี",
       "medallion": {
         "initials": "ปพ",
-        "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v18",
         "slot": "16.33–16.48 น. (~15 นาที)",
         "lens": "ผู้ดูแลกติกา & ผู้ซื้อบริการระดับเขต",
         "org": "สปสช. เขต 4 สระบุรี (8 จังหวัดภาคกลาง)",
@@ -870,7 +871,7 @@
       },
       "slug": "spk-4",
       "extraDeckLabel": "📊 สไลด์ ก้าวต่อไปของ กปท. (29 หน้า)",
-      "extraDeckIdx": 51
+      "extraDeckIdx": 52
     },
     {
       "slug": "bridge-gap-ofi",
@@ -1499,20 +1500,20 @@
     {
       "slug": "ltc-p01",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 1,
-      "totalPages": 12,
-      "deckBadge": "ภาพรวมโครงการวิจัย LTC ชุมชนไทย (1/12)",
+      "totalPages": 13,
+      "deckBadge": "ภาพรวมโครงการวิจัย LTC ชุมชนไทย (1/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc7m_p01.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
-      "kicker": "LTC EMPIRICAL FLOW (1/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "kicker": "LTC EMPIRICAL FLOW (1/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
       "title": "ข้อค้นพบสำคัญ: การศึกษาสถานการณ์การจัดบริการดูแลระยะยาว (LTC) ในชุมชนไทยตลอดทศวรรษที่ผ่านมา",
       "captionTh": "ข้อค้นพบสำคัญ: การศึกษาสถานการณ์การจัดบริการดูแลระยะยาว (LTC) ในชุมชนไทยตลอดทศวรรษที่ผ่านมา",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 1/12: ข้อค้นพบสำคัญ: การศึกษาสถานการณ์การจัดบริการดูแลระยะยาว (LTC) ในชุมชนไทยตลอดทศวรรษที่ผ่านมา",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 1/13: ข้อค้นพบสำคัญ: การศึกษาสถานการณ์การจัดบริการดูแลระยะยาว (LTC) ในชุมชนไทยตลอดทศวรรษที่ผ่านมา",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1520,27 +1521,27 @@
       },
       "id": "ps14-s20",
       "num": "20",
-      "navLabel": "20 · วิจัย LTC (1/12) · ภาพรวมทศวรรษ",
+      "navLabel": "20 · วิจัย LTC (1/13) · ภาพรวมทศวรรษ",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
       "slug": "ltc-fiscal",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 2,
-      "totalPages": 12,
-      "deckBadge": "ความจริงทางการเงิน LTC (2/12)",
+      "totalPages": 13,
+      "deckBadge": "ความจริงทางการเงิน LTC (2/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc_fiscal_reality.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-b",
-      "kicker": "LTC EMPIRICAL FLOW (2/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "kicker": "LTC EMPIRICAL FLOW (2/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
       "title": "ความจริงทางการเงิน: งบประมาณภาครัฐ vs ต้นทุนการดูแลจริงข้างเตียงของครอบครัว",
       "captionTh": "ความจริงทางการเงิน: งบประมาณภาครัฐ vs ต้นทุนการดูแลจริงข้างเตียงของครอบครัว",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 2/12: ความจริงทางการเงิน: งบประมาณภาครัฐ vs ต้นทุนการดูแลจริงข้างเตียงของครอบครัว",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 2/13: ความจริงทางการเงิน: งบประมาณภาครัฐ vs ต้นทุนการดูแลจริงข้างเตียงของครอบครัว",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1548,27 +1549,27 @@
       },
       "id": "ps14-s21",
       "num": "21",
-      "navLabel": "21 · วิจัย LTC (2/12) · งบรัฐ vs ต้นทุนจริง",
+      "navLabel": "21 · วิจัย LTC (2/13) · งบรัฐ vs ต้นทุนจริง",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
       "slug": "ltc-4m-over",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 3,
-      "totalPages": 12,
-      "deckBadge": "ภูมิทัศน์ 4 โมเดล LTC (3/12)",
+      "totalPages": 13,
+      "deckBadge": "ภูมิทัศน์ 4 โมเดล LTC (3/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc_4m_overview.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-c",
-      "kicker": "LTC EMPIRICAL FLOW (3/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "kicker": "LTC EMPIRICAL FLOW (3/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
       "title": "ภูมิทัศน์ระบบนิเวศการดูแลระยะยาว: กรอบการวิเคราะห์ 4 โมเดล (การเงิน × กำลังคน)",
       "captionTh": "ภูมิทัศน์ระบบนิเวศการดูแลระยะยาว: กรอบการวิเคราะห์ 4 โมเดล (การเงิน × กำลังคน)",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 3/12: ภูมิทัศน์ระบบนิเวศการดูแลระยะยาว: กรอบการวิเคราะห์ 4 โมเดล (การเงิน × กำลังคน)",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 3/13: ภูมิทัศน์ระบบนิเวศการดูแลระยะยาว: กรอบการวิเคราะห์ 4 โมเดล (การเงิน × กำลังคน)",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1576,27 +1577,27 @@
       },
       "id": "ps14-s22",
       "num": "22",
-      "navLabel": "22 · วิจัย LTC (3/12) · ภูมิทัศน์ 4 โมเดล",
+      "navLabel": "22 · วิจัย LTC (3/13) · ภูมิทัศน์ 4 โมเดล",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
       "slug": "ltc-4m-gap",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 4,
-      "totalPages": 12,
-      "deckBadge": "จุดตัด Knowledge Gap (4/12)",
+      "totalPages": 13,
+      "deckBadge": "จุดตัด Knowledge Gap (4/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc_4m_gap.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-d",
-      "kicker": "LTC EMPIRICAL FLOW (4/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
-      "title": "กรอบแนวคิด: จุดตัดระหว่างกลไกการบริหารเงินกองทุนและรูปแบบกำลังคน (Knowledge Gap)",
-      "captionTh": "กรอบแนวคิด: จุดตัดระหว่างกลไกการบริหารเงินกองทุนและรูปแบบกำลังคน (Knowledge Gap)",
+      "kicker": "LTC EMPIRICAL FLOW (4/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "title": "กรอบแนวคิด: จุดตัดระหว่างกลไกการเงินและรูปแบบกำลังคน (Knowledge Gap)",
+      "captionTh": "กรอบแนวคิด: จุดตัดระหว่างกลไกการเงินและรูปแบบกำลังคน (Knowledge Gap)",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 4/12: กรอบแนวคิด: จุดตัดระหว่างกลไกการบริหารเงินกองทุนและรูปแบบกำลังคน (Knowledge Gap)",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 4/13: กรอบแนวคิด: จุดตัดระหว่างกลไกการเงินและรูปแบบกำลังคน (Knowledge Gap)",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1604,27 +1605,27 @@
       },
       "id": "ps14-s23",
       "num": "23",
-      "navLabel": "23 · วิจัย LTC (4/12) · จุดตัด Knowledge Gap",
+      "navLabel": "23 · วิจัย LTC (4/13) · จุดตัด Knowledge Gap",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
       "slug": "ltc-4m-1",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 5,
-      "totalPages": 12,
-      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 1 (5/12)",
+      "totalPages": 13,
+      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 1 (5/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc_4m_m1.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
-      "kicker": "LTC EMPIRICAL FLOW (5/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "kicker": "LTC EMPIRICAL FLOW (5/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
       "title": "โมเดลที่ 1: ศูนย์บริหารจัดการ + กำลังคนไม่เต็มเวลา — นวัตกรรมหน้างาน vs Inequality Trap",
       "captionTh": "โมเดลที่ 1: ศูนย์บริหารจัดการ + กำลังคนไม่เต็มเวลา — นวัตกรรมหน้างาน vs Inequality Trap",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 5/12: โมเดลที่ 1: ศูนย์บริหารจัดการ + กำลังคนไม่เต็มเวลา — นวัตกรรมหน้างาน vs Inequality Trap",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 5/13: โมเดลที่ 1: ศูนย์บริหารจัดการ + กำลังคนไม่เต็มเวลา — นวัตกรรมหน้างาน vs Inequality Trap",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1632,27 +1633,27 @@
       },
       "id": "ps14-s24",
       "num": "24",
-      "navLabel": "24 · วิจัย LTC (5/12) · โมเดลที่ 1",
+      "navLabel": "24 · วิจัย LTC (5/13) · โมเดลที่ 1",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
       "slug": "ltc-4m-2",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 6,
-      "totalPages": 12,
-      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 2 (6/12)",
+      "totalPages": 13,
+      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 2 (6/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc_4m_m2.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-b",
-      "kicker": "LTC EMPIRICAL FLOW (6/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "kicker": "LTC EMPIRICAL FLOW (6/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
       "title": "โมเดลที่ 2: ศูนย์บริหารจัดการ + กำลังคนเต็มเวลา (The Innovation Model · Hybrid Funding)",
       "captionTh": "โมเดลที่ 2: ศูนย์บริหารจัดการ + กำลังคนเต็มเวลา (The Innovation Model · Hybrid Funding)",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 6/12: โมเดลที่ 2: ศูนย์บริหารจัดการ + กำลังคนเต็มเวลา (The Innovation Model · Hybrid Funding)",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 6/13: โมเดลที่ 2: ศูนย์บริหารจัดการ + กำลังคนเต็มเวลา (The Innovation Model · Hybrid Funding)",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1660,27 +1661,27 @@
       },
       "id": "ps14-s25",
       "num": "25",
-      "navLabel": "25 · วิจัย LTC (6/12) · โมเดลที่ 2",
+      "navLabel": "25 · วิจัย LTC (6/13) · โมเดลที่ 2",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
       "slug": "ltc-4m-3",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 7,
-      "totalPages": 12,
-      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 3 (7/12)",
+      "totalPages": 13,
+      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 3 (7/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc_4m_m3.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-c",
-      "kicker": "LTC EMPIRICAL FLOW (7/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "kicker": "LTC EMPIRICAL FLOW (7/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
       "title": "โมเดลที่ 3: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนไม่เต็มเวลา — แข็งแกร่งคลินิกแต่คนทำงาน Burnout",
       "captionTh": "โมเดลที่ 3: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนไม่เต็มเวลา — แข็งแกร่งคลินิกแต่คนทำงาน Burnout",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 7/12: โมเดลที่ 3: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนไม่เต็มเวลา — แข็งแกร่งคลินิกแต่คนทำงาน Burnout",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 7/13: โมเดลที่ 3: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนไม่เต็มเวลา — แข็งแกร่งคลินิกแต่คนทำงาน Burnout",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1688,27 +1689,27 @@
       },
       "id": "ps14-s26",
       "num": "26",
-      "navLabel": "26 · วิจัย LTC (7/12) · โมเดลที่ 3",
+      "navLabel": "26 · วิจัย LTC (7/13) · โมเดลที่ 3",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
       "slug": "ltc-4m-4",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 8,
-      "totalPages": 12,
-      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 4 (8/12)",
+      "totalPages": 13,
+      "deckBadge": "ผลวิจัย LTC · โมเดลที่ 4 (8/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
       "figImg": "ltc_4m_m4.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-d",
-      "kicker": "LTC EMPIRICAL FLOW (8/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "kicker": "LTC EMPIRICAL FLOW (8/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
       "title": "โมเดลที่ 4: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนเต็มเวลา — ตอบสนองไวแต่ขาดกรอบอัตรารองรับ",
       "captionTh": "โมเดลที่ 4: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนเต็มเวลา — ตอบสนองไวแต่ขาดกรอบอัตรารองรับ",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 8/12: โมเดลที่ 4: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนเต็มเวลา — ตอบสนองไวแต่ขาดกรอบอัตรารองรับ",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 8/13: โมเดลที่ 4: สนับสนุนตรงสู่หน่วยบริการ + กำลังคนเต็มเวลา — ตอบสนองไวแต่ขาดกรอบอัตรารองรับ",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1716,27 +1717,27 @@
       },
       "id": "ps14-s27",
       "num": "27",
-      "navLabel": "27 · วิจัย LTC (8/12) · โมเดลที่ 4",
+      "navLabel": "27 · วิจัย LTC (8/13) · โมเดลที่ 4",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
-      "slug": "ltc-pain",
+      "slug": "ltc-nat-fund",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 9,
-      "totalPages": 12,
-      "deckBadge": "สรุป Pain Points เชิงระบบ (9/12)",
+      "totalPages": 13,
+      "deckBadge": "กองทุนสูงวัย · บูรณาการทุกกองทุน (9/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
-      "figImg": "ltc_pain_points.png",
+      "figImg": "ltc_national_fund.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
-      "kicker": "LTC EMPIRICAL FLOW (9/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
-      "title": "สรุปปัญหาและอุปสรรคเชิงระบบ (Comprehensive Pain Point Analysis)",
-      "captionTh": "สรุปปัญหาและอุปสรรคเชิงระบบ (Comprehensive Pain Point Analysis)",
+      "kicker": "LTC EMPIRICAL FLOW (9/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "title": "(ร่าง) ข้อเสนอโครงสร้างและกลไกการคลังเชิงหลักการ: การบูรณาการงบประมาณสู่ “กองทุนสูงวัย” (National LTC Fund)",
+      "captionTh": "(ร่าง) ข้อเสนอโครงสร้างและกลไกการคลังเชิงหลักการ: การบูรณาการงบประมาณสู่ “กองทุนสูงวัย” (National LTC Fund)",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 9/12: สรุปปัญหาและอุปสรรคเชิงระบบ (Comprehensive Pain Point Analysis)",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 9/13: (ร่าง) ข้อเสนอโครงสร้างและกลไกการคลังเชิงหลักการ: การบูรณาการงบประมาณสู่ “กองทุนสูงวัย” (National LTC Fund)",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1744,27 +1745,27 @@
       },
       "id": "ps14-s28",
       "num": "28",
-      "navLabel": "28 · วิจัย LTC (9/12) · สรุป Pain Points ระบบ",
+      "navLabel": "28 · วิจัย LTC (9/13) · กองทุนสูงวัยรวมทุกกองทุน",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
-      "slug": "ltc-sq-5dim",
+      "slug": "ltc-pain",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 10,
-      "totalPages": 12,
-      "deckBadge": "Status Quo · Care Plan 5 มิติ (10/12)",
+      "totalPages": 13,
+      "deckBadge": "สรุป Pain Points เชิงระบบ (10/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
-      "figImg": "ltc7m_p13.png",
+      "figImg": "ltc_pain_points.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-b",
-      "kicker": "LTC EMPIRICAL FLOW (10/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
-      "title": "ข้อค้นพบจากการประเมินพื้นที่จริง: ข้อจำกัด 5 มิติรอบ Care Plan ในปัจจุบัน (Status Quo)",
-      "captionTh": "ข้อค้นพบจากการประเมินพื้นที่จริง: ข้อจำกัด 5 มิติรอบ Care Plan ในปัจจุบัน (Status Quo)",
+      "kicker": "LTC EMPIRICAL FLOW (10/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "title": "สรุปปัญหาและอุปสรรคเชิงระบบ (Comprehensive Pain Point Analysis)",
+      "captionTh": "สรุปปัญหาและอุปสรรคเชิงระบบ (Comprehensive Pain Point Analysis)",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 10/12: ข้อค้นพบจากการประเมินพื้นที่จริง: ข้อจำกัด 5 มิติรอบ Care Plan ในปัจจุบัน (Status Quo)",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 10/13: สรุปปัญหาและอุปสรรคเชิงระบบ (Comprehensive Pain Point Analysis)",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1772,27 +1773,27 @@
       },
       "id": "ps14-s29",
       "num": "29",
-      "navLabel": "29 · วิจัย LTC (10/12) · Status Quo 5 มิติ",
+      "navLabel": "29 · วิจัย LTC (10/13) · สรุป Pain Points ระบบ",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
-      "slug": "ltc-desirable",
+      "slug": "ltc-sq-5dim",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 11,
-      "totalPages": 12,
-      "deckBadge": "เป้าหมายระบบ LTC ที่พึงประสงค์ (11/12)",
+      "totalPages": 13,
+      "deckBadge": "Status Quo · Care Plan 5 มิติ (11/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
-      "figImg": "ltc7m_p14.png",
+      "figImg": "ltc7m_p13.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-c",
-      "kicker": "LTC EMPIRICAL FLOW (11/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
-      "title": "เป้าหมายของระบบการดูแลระยะยาวที่พึงประสงค์ (Toward Desirable LTC Systems)",
-      "captionTh": "เป้าหมายของระบบการดูแลระยะยาวที่พึงประสงค์ (Toward Desirable LTC Systems)",
+      "kicker": "LTC EMPIRICAL FLOW (11/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "title": "ข้อค้นพบจากการประเมินพื้นที่จริง: ข้อจำกัด 5 มิติรอบ Care Plan ในปัจจุบัน (Status Quo)",
+      "captionTh": "ข้อค้นพบจากการประเมินพื้นที่จริง: ข้อจำกัด 5 มิติรอบ Care Plan ในปัจจุบัน (Status Quo)",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 11/12: เป้าหมายของระบบการดูแลระยะยาวที่พึงประสงค์ (Toward Desirable LTC Systems)",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 11/13: ข้อค้นพบจากการประเมินพื้นที่จริง: ข้อจำกัด 5 มิติรอบ Care Plan ในปัจจุบัน (Status Quo)",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1800,27 +1801,27 @@
       },
       "id": "ps14-s30",
       "num": "30",
-      "navLabel": "30 · วิจัย LTC (11/12) · เป้าหมายพึงประสงค์",
+      "navLabel": "30 · วิจัย LTC (11/13) · Status Quo 5 มิติ",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
     },
     {
-      "slug": "ltc-policy-rec",
+      "slug": "ltc-desirable",
       "type": "embedded-slide",
-      "deckKey": "ltc12",
+      "deckKey": "ltc13",
       "pageNum": 12,
-      "totalPages": 12,
-      "deckBadge": "ข้อเสนอเชิงนโยบาย LTC 5 มิติ (12/12)",
+      "totalPages": 13,
+      "deckBadge": "เป้าหมายระบบ LTC ที่พึงประสงค์ (12/13)",
       "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
-      "figImg": "ltc7m_p15.png",
+      "figImg": "ltc7m_p14.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-d",
-      "kicker": "LTC EMPIRICAL FLOW (12/12) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
-      "title": "ข้อเสนอเชิงนโยบายเพื่อก้าวข้ามข้อจำกัด สู่เป้าหมายระบบการดูแลระยะยาวที่พึงประสงค์",
-      "captionTh": "ข้อเสนอเชิงนโยบายเพื่อก้าวข้ามข้อจำกัด สู่เป้าหมายระบบการดูแลระยะยาวที่พึงประสงค์",
+      "kicker": "LTC EMPIRICAL FLOW (12/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "title": "เป้าหมายของระบบการดูแลระยะยาวที่พึงประสงค์ (Toward Desirable LTC Systems)",
+      "captionTh": "เป้าหมายของระบบการดูแลระยะยาวที่พึงประสงค์ (Toward Desirable LTC Systems)",
       "skipAfterLabel": "ไป Call to Action ›",
       "moderatorNotes": {
-        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 12/12: ข้อเสนอเชิงนโยบายเพื่อก้าวข้ามข้อจำกัด สู่เป้าหมายระบบการดูแลระยะยาวที่พึงประสงค์",
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 12/13: เป้าหมายของระบบการดูแลระยะยาวที่พึงประสงค์ (Toward Desirable LTC Systems)",
         "bullets": [
           "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
         ],
@@ -1828,13 +1829,41 @@
       },
       "id": "ps14-s31",
       "num": "31",
-      "navLabel": "31 · วิจัย LTC (12/12) · ข้อเสนอเชิงนโยบาย",
+      "navLabel": "31 · วิจัย LTC (12/13) · เป้าหมายพึงประสงค์",
       "firstPageIdx": 19,
-      "skipAfterIdx": 31
+      "skipAfterIdx": 32
+    },
+    {
+      "slug": "ltc-policy-rec",
+      "type": "embedded-slide",
+      "deckKey": "ltc13",
+      "pageNum": 13,
+      "totalPages": 13,
+      "deckBadge": "ข้อเสนอเชิงนโยบาย LTC 5 มิติ (13/13)",
+      "presenterLine": "HPSR คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล",
+      "figImg": "ltc7m_p15.png",
+      "bg": "bg_ps14_caring_home.jpg",
+      "kb": "kb-a",
+      "kicker": "LTC EMPIRICAL FLOW (13/13) · คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนหน้าถัดไป",
+      "title": "ข้อเสนอเชิงนโยบายเพื่อก้าวข้ามข้อจำกัด สู่เป้าหมายระบบการดูแลระยะยาวที่พึงประสงค์",
+      "captionTh": "ข้อเสนอเชิงนโยบายเพื่อก้าวข้ามข้อจำกัด สู่เป้าหมายระบบการดูแลระยะยาวที่พึงประสงค์",
+      "skipAfterLabel": "ไป Call to Action ›",
+      "moderatorNotes": {
+        "lead": "ชุดสไลด์ข้อค้นพบสำคัญงานวิจัย LTC หน้าที่ 13/13: ข้อเสนอเชิงนโยบายเพื่อก้าวข้ามข้อจำกัด สู่เป้าหมายระบบการดูแลระยะยาวที่พึงประสงค์",
+        "bullets": [
+          "คลิกที่ตัวสไลด์หรือกดลูกศรขวา (→) เพื่อเลื่อนไปยังหน้าถัดไปแบบเต็มจอ"
+        ],
+        "refs": []
+      },
+      "id": "ps14-s32",
+      "num": "32",
+      "navLabel": "32 · วิจัย LTC (13/13) · ข้อเสนอเชิงนโยบาย",
+      "firstPageIdx": 19,
+      "skipAfterIdx": 32
     },
     {
       "slug": "cta-spotlight-4",
-      "navLabel": "32 · Call to Action · เน้นข้อ 4 ร่วมตัดสินใจ",
+      "navLabel": "33 · Call to Action · เน้นข้อ 4 ร่วมตัดสินใจ",
       "type": "cta-spotlight",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-b",
@@ -1891,12 +1920,12 @@
           }
         ]
       },
-      "num": "32",
-      "id": "ps14-s32"
+      "num": "33",
+      "id": "ps14-s33"
     },
     {
       "slug": "cta-123",
-      "navLabel": "33 · Call to Action · ข้อ 1 · 2 · 3",
+      "navLabel": "34 · Call to Action · ข้อ 1 · 2 · 3",
       "type": "cta-grid",
       "bg": "bg_ps14_legislature_dignity.jpg",
       "kb": "kb-c",
@@ -1928,12 +1957,12 @@
         "bullets": [],
         "refs": []
       },
-      "num": "33",
-      "id": "ps14-s33"
+      "num": "34",
+      "id": "ps14-s34"
     },
     {
       "slug": "cta-56",
-      "navLabel": "34 · Call to Action · ข้อ 5 · 6 & QR",
+      "navLabel": "35 · Call to Action · ข้อ 5 · 6 & QR",
       "type": "cta-grid",
       "hasQrSide": true,
       "qrImg": "qr_call_to_action_2026.png",
@@ -1962,12 +1991,12 @@
         "bullets": [],
         "refs": []
       },
-      "num": "34",
-      "id": "ps14-s34"
+      "num": "35",
+      "id": "ps14-s35"
     },
     {
       "slug": "cta-area-bridge",
-      "navLabel": "35 · คำถามชวนขบคิด · Area-Based Governance",
+      "navLabel": "36 · คำถามชวนขบคิด · Area-Based Governance",
       "type": "cta-area-reflection",
       "bg": "bg_ps14_learning_loops.jpg",
       "kb": "kb-a",
@@ -2007,13 +2036,13 @@
         ],
         "refs": []
       },
-      "num": "35",
-      "id": "ps14-s35"
+      "num": "36",
+      "id": "ps14-s36"
     },
     {
-      "id": "ps14-s36",
-      "num": "36",
-      "navLabel": "36 · เสวนา · คุณเอกภพ (รอบ 2)",
+      "id": "ps14-s37",
+      "num": "37",
+      "navLabel": "37 · เสวนา · คุณเอกภพ (รอบ 2)",
       "type": "timeline",
       "dicutImg": "dicut_ekapop.png",
       "bg": "bg_ps14_legislature_dignity.jpg",
@@ -2029,7 +2058,7 @@
       "roleSubtitle": "สส.บัญชีรายชื่อ และรองประธานคณะกรรมาธิการการสาธารณสุข สภาผู้แทนราษฎร",
       "medallion": {
         "initials": "อภ",
-        "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v18",
         "slot": "15.48–16.03 น. (~15 นาที)",
         "lens": "มุมฝ่ายนิติบัญญัติ: กฎหมาย LTC & ระยะท้าย",
         "org": "รองประธาน กมธ.การสาธารณสุข สภาผู้แทนราษฎร",
@@ -2173,9 +2202,9 @@
       "isPanelTurn": true
     },
     {
-      "id": "ps14-s37",
-      "num": "37",
-      "navLabel": "37 · เสวนา · รศ.ดร.วีระศักดิ์ (รอบ 2)",
+      "id": "ps14-s38",
+      "num": "38",
+      "navLabel": "38 · เสวนา · รศ.ดร.วีระศักดิ์ (รอบ 2)",
       "type": "timeline",
       "dicutImg": "dicut_weerasak.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
@@ -2191,7 +2220,7 @@
       "roleSubtitle": "คณะรัฐศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย · กรรมการผู้ทรงคุณวุฒิในคณะกรรมการการกระจายอำนาจให้แก่ อปท.",
       "medallion": {
         "initials": "วศ",
-        "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v18",
         "slot": "16.03–16.18 น. (~15 นาที)",
         "lens": "Reflexive Governance & งบประมาณแบบมีส่วนร่วม",
         "org": "คณะรัฐศาสตร์ จุฬาฯ · หัวหน้าทีมวิจัยปฏิบัติการ 6 อบจ.",
@@ -2332,24 +2361,24 @@
         "refs": []
       },
       "slug": "spk-2-panel",
-      "extraDeckIdx": 37,
+      "extraDeckIdx": 38,
       "extraDeckLabel": "📊 สไลด์ 4 เสาหลัก (4 หน้า)",
       "isPanelTurn": true
     },
     {
-      "id": "ps14-s38",
-      "num": "38",
-      "navLabel": "38 · สไลด์ อ.วีระศักดิ์ (1/4)",
+      "id": "ps14-s39",
+      "num": "39",
+      "navLabel": "39 · สไลด์ อ.วีระศักดิ์ (1/4)",
       "type": "embedded-slide",
       "deckKey": "weerasak4p",
       "pageNum": 1,
       "totalPages": 4,
-      "firstPageIdx": 37,
-      "skipAfterIdx": 41,
+      "firstPageIdx": 38,
+      "skipAfterIdx": 42,
       "skipAfterLabel": "ไป นพ.สันติ ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (1/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · คณะรัฐศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v18",
       "figImg": "weerasak_4pillars_p1.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-b",
@@ -2365,19 +2394,19 @@
       "slug": "w4p-start"
     },
     {
-      "id": "ps14-s39",
-      "num": "39",
-      "navLabel": "39 · สไลด์ อ.วีระศักดิ์ (2/4)",
+      "id": "ps14-s40",
+      "num": "40",
+      "navLabel": "40 · สไลด์ อ.วีระศักดิ์ (2/4)",
       "type": "embedded-slide",
       "deckKey": "weerasak4p",
       "pageNum": 2,
       "totalPages": 4,
-      "firstPageIdx": 37,
-      "skipAfterIdx": 41,
+      "firstPageIdx": 38,
+      "skipAfterIdx": 42,
       "skipAfterLabel": "ไป นพ.สันติ ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (2/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · บทเรียนจากประสบการณ์วิจัย",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v18",
       "figImg": "weerasak_4pillars_p2.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-c",
@@ -2392,19 +2421,19 @@
       }
     },
     {
-      "id": "ps14-s40",
-      "num": "40",
-      "navLabel": "40 · สไลด์ อ.วีระศักดิ์ (3/4)",
+      "id": "ps14-s41",
+      "num": "41",
+      "navLabel": "41 · สไลด์ อ.วีระศักดิ์ (3/4)",
       "type": "embedded-slide",
       "deckKey": "weerasak4p",
       "pageNum": 3,
       "totalPages": 4,
-      "firstPageIdx": 37,
-      "skipAfterIdx": 41,
+      "firstPageIdx": 38,
+      "skipAfterIdx": 42,
       "skipAfterLabel": "ไป นพ.สันติ ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (3/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · งานวิจัยทุน สวรส. (นพ.ปรีดา แต้อารักษ์ หัวหน้าโครงการ)",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v18",
       "figImg": "weerasak_4pillars_p3.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-d",
@@ -2419,19 +2448,19 @@
       }
     },
     {
-      "id": "ps14-s41",
-      "num": "41",
-      "navLabel": "41 · สไลด์ อ.วีระศักดิ์ (4/4)",
+      "id": "ps14-s42",
+      "num": "42",
+      "navLabel": "42 · สไลด์ อ.วีระศักดิ์ (4/4)",
       "type": "embedded-slide",
       "deckKey": "weerasak4p",
       "pageNum": 4,
       "totalPages": 4,
-      "firstPageIdx": 37,
-      "skipAfterIdx": 41,
+      "firstPageIdx": 38,
+      "skipAfterIdx": 42,
       "skipAfterLabel": "ไป นพ.สันติ ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (4/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · Collaborative Community Health Governance",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v18",
       "figImg": "weerasak_4pillars_p4.png",
       "bg": "bg_ps14_learning_loops.jpg",
       "kb": "kb-a",
@@ -2446,9 +2475,9 @@
       }
     },
     {
-      "id": "ps14-s42",
-      "num": "42",
-      "navLabel": "42 · เสวนา · นพ.สันติ (รอบ 2)",
+      "id": "ps14-s43",
+      "num": "43",
+      "navLabel": "43 · เสวนา · นพ.สันติ (รอบ 2)",
       "type": "timeline",
       "dicutImg": "dicut_santi.png",
       "bg": "bg_ps14_caring_home.jpg",
@@ -2464,7 +2493,7 @@
       "roleSubtitle": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.) · ผู้พัฒนาระบบ LTC อ.ลำสนธิ และผู้ก่อตั้ง ICAP",
       "medallion": {
         "initials": "สต",
-        "photo": "assets/images/spk_santi.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_santi.jpg?v=20261201ps14v18",
         "slot": "16.18–16.33 น. (~15 นาที)",
         "lens": "Social Impact Partnership & จ่ายตามผลลัพธ์",
         "org": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ · ผู้ก่อตั้ง ICAP",
@@ -2605,22 +2634,22 @@
         "refs": []
       },
       "slug": "spk-3-panel",
-      "extraDeckIdx": 42,
+      "extraDeckIdx": 43,
       "extraDeckLabel": "📊 สไลด์ SIP-PFS (8 หน้า)",
       "isPanelTurn": true
     },
     {
-      "navLabel": "43 · สไลด์ นพ.สันติ (1/8)",
+      "navLabel": "44 · สไลด์ นพ.สันติ (1/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 1,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (1/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p1.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
@@ -2634,21 +2663,21 @@
         "refs": []
       },
       "slug": "santi-start",
-      "id": "ps14-s43",
-      "num": "43"
+      "id": "ps14-s44",
+      "num": "44"
     },
     {
-      "navLabel": "44 · สไลด์ นพ.สันติ (2/8)",
+      "navLabel": "45 · สไลด์ นพ.สันติ (2/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 2,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (2/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p2.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -2661,21 +2690,21 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s44",
-      "num": "44"
+      "id": "ps14-s45",
+      "num": "45"
     },
     {
-      "navLabel": "45 · สไลด์ นพ.สันติ (3/8)",
+      "navLabel": "46 · สไลด์ นพ.สันติ (3/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 3,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (3/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p3.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -2688,21 +2717,21 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s45",
-      "num": "45"
+      "id": "ps14-s46",
+      "num": "46"
     },
     {
-      "navLabel": "46 · สไลด์ นพ.สันติ (4/8)",
+      "navLabel": "47 · สไลด์ นพ.สันติ (4/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 4,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (4/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p4.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-d",
@@ -2715,21 +2744,21 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s46",
-      "num": "46"
+      "id": "ps14-s47",
+      "num": "47"
     },
     {
-      "navLabel": "47 · สไลด์ นพ.สันติ (5/8)",
+      "navLabel": "48 · สไลด์ นพ.สันติ (5/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 5,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (5/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p5.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
@@ -2742,21 +2771,21 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s47",
-      "num": "47"
+      "id": "ps14-s48",
+      "num": "48"
     },
     {
-      "navLabel": "48 · สไลด์ นพ.สันติ (6/8)",
+      "navLabel": "49 · สไลด์ นพ.สันติ (6/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 6,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (6/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p6.png",
       "bg": "bg_ps14_learning_loops.jpg",
       "kb": "kb-b",
@@ -2769,21 +2798,21 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s48",
-      "num": "48"
+      "id": "ps14-s49",
+      "num": "49"
     },
     {
-      "navLabel": "49 · สไลด์ นพ.สันติ (7/8)",
+      "navLabel": "50 · สไลด์ นพ.สันติ (7/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 7,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (7/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p7.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-c",
@@ -2796,21 +2825,21 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s49",
-      "num": "49"
+      "id": "ps14-s50",
+      "num": "50"
     },
     {
-      "navLabel": "50 · สไลด์ นพ.สันติ (8/8)",
+      "navLabel": "51 · สไลด์ นพ.สันติ (8/8)",
       "type": "embedded-slide",
       "deckKey": "santi8p",
       "pageNum": 8,
       "totalPages": 8,
-      "firstPageIdx": 42,
-      "skipAfterIdx": 50,
+      "firstPageIdx": 43,
+      "skipAfterIdx": 51,
       "skipAfterLabel": "ไป ดร.ประพจน์ ›",
       "deckBadge": "SIP-PFS · นพ.สันติ (8/8)",
       "presenterLine": "นพ.สันติ ลาภเบญจกุล · เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.)",
-      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Santi_ICAP_Lamsonthi_Slides.pdf?v=20261201ps14v18",
       "figImg": "santi_slides_p8.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-d",
@@ -2823,13 +2852,13 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s50",
-      "num": "50"
+      "id": "ps14-s51",
+      "num": "51"
     },
     {
-      "id": "ps14-s51",
-      "num": "51",
-      "navLabel": "51 · เสวนา · ดร.ประพจน์ (รอบ 2)",
+      "id": "ps14-s52",
+      "num": "52",
+      "navLabel": "52 · เสวนา · ดร.ประพจน์ (รอบ 2)",
       "type": "timeline",
       "dicutImg": "dicut_prapot.png",
       "bg": "bg_ps14_local_health.jpg",
@@ -2845,7 +2874,7 @@
       "roleSubtitle": "ผู้อำนวยการกลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นและภาคประชาชน สปสช. เขต 4 สระบุรี",
       "medallion": {
         "initials": "ปพ",
-        "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v17",
+        "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v18",
         "slot": "16.33–16.48 น. (~15 นาที)",
         "lens": "ผู้ดูแลกติกา & ผู้ซื้อบริการระดับเขต",
         "org": "สปสช. เขต 4 สระบุรี (8 จังหวัดภาคกลาง)",
@@ -2988,7 +3017,7 @@
       "slug": "spk-4-panel",
       "isPanelTurn": true,
       "extraDeckLabel": "📊 สไลด์ ก้าวต่อไปของ กปท. (29 หน้า)",
-      "extraDeckIdx": 51
+      "extraDeckIdx": 52
     },
     {
       "type": "embedded-slide",
@@ -2997,7 +3026,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (1/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p01.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3012,11 +3041,11 @@
         "refs": []
       },
       "slug": "prapot-start",
-      "id": "ps14-s52",
-      "num": "52",
-      "navLabel": "52 · สไลด์ ดร.ประพจน์ (1/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s53",
+      "num": "53",
+      "navLabel": "53 · สไลด์ ดร.ประพจน์ (1/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3025,7 +3054,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (2/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p02.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -3039,11 +3068,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s53",
-      "num": "53",
-      "navLabel": "53 · สไลด์ ดร.ประพจน์ (2/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s54",
+      "num": "54",
+      "navLabel": "54 · สไลด์ ดร.ประพจน์ (2/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3052,7 +3081,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (3/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p03.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -3066,11 +3095,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s54",
-      "num": "54",
-      "navLabel": "54 · สไลด์ ดร.ประพจน์ (3/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s55",
+      "num": "55",
+      "navLabel": "55 · สไลด์ ดร.ประพจน์ (3/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3079,7 +3108,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (4/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p04.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
@@ -3093,11 +3122,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s55",
-      "num": "55",
-      "navLabel": "55 · สไลด์ ดร.ประพจน์ (4/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s56",
+      "num": "56",
+      "navLabel": "56 · สไลด์ ดร.ประพจน์ (4/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3106,7 +3135,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (5/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p05.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3120,11 +3149,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s56",
-      "num": "56",
-      "navLabel": "56 · สไลด์ ดร.ประพจน์ (5/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s57",
+      "num": "57",
+      "navLabel": "57 · สไลด์ ดร.ประพจน์ (5/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3133,7 +3162,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (6/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p06.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -3147,11 +3176,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s57",
-      "num": "57",
-      "navLabel": "57 · สไลด์ ดร.ประพจน์ (6/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s58",
+      "num": "58",
+      "navLabel": "58 · สไลด์ ดร.ประพจน์ (6/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3160,7 +3189,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (7/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p07.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -3174,11 +3203,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s58",
-      "num": "58",
-      "navLabel": "58 · สไลด์ ดร.ประพจน์ (7/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s59",
+      "num": "59",
+      "navLabel": "59 · สไลด์ ดร.ประพจน์ (7/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3187,7 +3216,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (8/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p08.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
@@ -3201,11 +3230,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s59",
-      "num": "59",
-      "navLabel": "59 · สไลด์ ดร.ประพจน์ (8/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s60",
+      "num": "60",
+      "navLabel": "60 · สไลด์ ดร.ประพจน์ (8/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3214,7 +3243,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (9/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p09.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3228,11 +3257,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s60",
-      "num": "60",
-      "navLabel": "60 · สไลด์ ดร.ประพจน์ (9/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s61",
+      "num": "61",
+      "navLabel": "61 · สไลด์ ดร.ประพจน์ (9/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3241,7 +3270,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (10/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p10.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -3255,11 +3284,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s61",
-      "num": "61",
-      "navLabel": "61 · สไลด์ ดร.ประพจน์ (10/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s62",
+      "num": "62",
+      "navLabel": "62 · สไลด์ ดร.ประพจน์ (10/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3268,7 +3297,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (11/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p11.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -3282,11 +3311,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s62",
-      "num": "62",
-      "navLabel": "62 · สไลด์ ดร.ประพจน์ (11/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s63",
+      "num": "63",
+      "navLabel": "63 · สไลด์ ดร.ประพจน์ (11/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3295,7 +3324,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (12/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p12.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
@@ -3309,11 +3338,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s63",
-      "num": "63",
-      "navLabel": "63 · สไลด์ ดร.ประพจน์ (12/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s64",
+      "num": "64",
+      "navLabel": "64 · สไลด์ ดร.ประพจน์ (12/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3322,7 +3351,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (13/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p13.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3336,11 +3365,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s64",
-      "num": "64",
-      "navLabel": "64 · สไลด์ ดร.ประพจน์ (13/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s65",
+      "num": "65",
+      "navLabel": "65 · สไลด์ ดร.ประพจน์ (13/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3349,7 +3378,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (14/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p14.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -3363,11 +3392,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s65",
-      "num": "65",
-      "navLabel": "65 · สไลด์ ดร.ประพจน์ (14/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s66",
+      "num": "66",
+      "navLabel": "66 · สไลด์ ดร.ประพจน์ (14/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3376,7 +3405,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (15/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p15.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -3390,11 +3419,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s66",
-      "num": "66",
-      "navLabel": "66 · สไลด์ ดร.ประพจน์ (15/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s67",
+      "num": "67",
+      "navLabel": "67 · สไลด์ ดร.ประพจน์ (15/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3403,7 +3432,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (16/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p16.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
@@ -3417,11 +3446,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s67",
-      "num": "67",
-      "navLabel": "67 · สไลด์ ดร.ประพจน์ (16/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s68",
+      "num": "68",
+      "navLabel": "68 · สไลด์ ดร.ประพจน์ (16/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3430,7 +3459,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (17/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p17.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3444,11 +3473,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s68",
-      "num": "68",
-      "navLabel": "68 · สไลด์ ดร.ประพจน์ (17/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s69",
+      "num": "69",
+      "navLabel": "69 · สไลด์ ดร.ประพจน์ (17/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3457,7 +3486,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (18/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p18.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -3471,11 +3500,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s69",
-      "num": "69",
-      "navLabel": "69 · สไลด์ ดร.ประพจน์ (18/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s70",
+      "num": "70",
+      "navLabel": "70 · สไลด์ ดร.ประพจน์ (18/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3484,7 +3513,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (19/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p19.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -3498,11 +3527,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s70",
-      "num": "70",
-      "navLabel": "70 · สไลด์ ดร.ประพจน์ (19/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s71",
+      "num": "71",
+      "navLabel": "71 · สไลด์ ดร.ประพจน์ (19/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3511,7 +3540,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (20/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p20.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
@@ -3525,11 +3554,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s71",
-      "num": "71",
-      "navLabel": "71 · สไลด์ ดร.ประพจน์ (20/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s72",
+      "num": "72",
+      "navLabel": "72 · สไลด์ ดร.ประพจน์ (20/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3538,7 +3567,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (21/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p21.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3552,11 +3581,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s72",
-      "num": "72",
-      "navLabel": "72 · สไลด์ ดร.ประพจน์ (21/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s73",
+      "num": "73",
+      "navLabel": "73 · สไลด์ ดร.ประพจน์ (21/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3565,7 +3594,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (22/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p22.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -3579,11 +3608,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s73",
-      "num": "73",
-      "navLabel": "73 · สไลด์ ดร.ประพจน์ (22/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s74",
+      "num": "74",
+      "navLabel": "74 · สไลด์ ดร.ประพจน์ (22/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3592,7 +3621,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (23/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p23.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -3606,11 +3635,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s74",
-      "num": "74",
-      "navLabel": "74 · สไลด์ ดร.ประพจน์ (23/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s75",
+      "num": "75",
+      "navLabel": "75 · สไลด์ ดร.ประพจน์ (23/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3619,7 +3648,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (24/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p24.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
@@ -3633,11 +3662,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s75",
-      "num": "75",
-      "navLabel": "75 · สไลด์ ดร.ประพจน์ (24/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s76",
+      "num": "76",
+      "navLabel": "76 · สไลด์ ดร.ประพจน์ (24/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3646,7 +3675,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (25/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p25.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3660,11 +3689,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s76",
-      "num": "76",
-      "navLabel": "76 · สไลด์ ดร.ประพจน์ (25/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s77",
+      "num": "77",
+      "navLabel": "77 · สไลด์ ดร.ประพจน์ (25/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3673,7 +3702,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (26/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p26.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -3687,11 +3716,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s77",
-      "num": "77",
-      "navLabel": "77 · สไลด์ ดร.ประพจน์ (26/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s78",
+      "num": "78",
+      "navLabel": "78 · สไลด์ ดร.ประพจน์ (26/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3700,7 +3729,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (27/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p27.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
@@ -3714,11 +3743,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s78",
-      "num": "78",
-      "navLabel": "78 · สไลด์ ดร.ประพจน์ (27/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s79",
+      "num": "79",
+      "navLabel": "79 · สไลด์ ดร.ประพจน์ (27/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3727,7 +3756,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (28/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p28.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
@@ -3741,11 +3770,11 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s79",
-      "num": "79",
-      "navLabel": "79 · สไลด์ ดร.ประพจน์ (28/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
+      "id": "ps14-s80",
+      "num": "80",
+      "navLabel": "80 · สไลด์ ดร.ประพจน์ (28/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
     },
     {
       "type": "embedded-slide",
@@ -3754,7 +3783,7 @@
       "totalPages": 29,
       "deckBadge": "ก้าวต่อไปของ กปท. · ดร.ประพจน์ (29/29)",
       "presenterLine": "ดร.ประพจน์ บุญมี · ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี",
-      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v17",
+      "deckPdfHref": "downloads/Prapot_UHC2026_Slides.pdf?v=20261201ps14v18",
       "figImg": "prapot_slides_p29.png",
       "bg": "bg_ps14_community_budget.jpg",
       "kb": "kb-a",
@@ -3768,16 +3797,16 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s80",
-      "num": "80",
-      "navLabel": "80 · สไลด์ ดร.ประพจน์ (29/29)",
-      "firstPageIdx": 51,
-      "skipAfterIdx": 80
-    },
-    {
       "id": "ps14-s81",
       "num": "81",
-      "navLabel": "81 · สนทนาสด & Live Q&A (QR)",
+      "navLabel": "81 · สไลด์ ดร.ประพจน์ (29/29)",
+      "firstPageIdx": 52,
+      "skipAfterIdx": 81
+    },
+    {
+      "id": "ps14-s82",
+      "num": "82",
+      "navLabel": "82 · สนทนาสด & Live Q&A (QR)",
       "type": "qa",
       "bg": "bg_08_dialogue_constellation.jpg",
       "kb": "kb-c",
@@ -3802,9 +3831,9 @@
       "slug": "live-qa"
     },
     {
-      "id": "ps14-s82",
-      "num": "82",
-      "navLabel": "82 · Key Takeaway (1/5) · 3 Loops",
+      "id": "ps14-s83",
+      "num": "83",
+      "navLabel": "83 · Key Takeaway (1/5) · 3 Loops",
       "type": "loops-matrix",
       "bg": "bg_ps14_learning_loops.jpg",
       "kb": "kb-d",
@@ -3862,7 +3891,7 @@
           "badge": "ระดับ 1 · Single-Loop (Reacting: What?)",
           "law": "ม.47 · ท้องถิ่นร่วมบริหารกองทุนพื้นที่",
           "title": "แก้วิธีทำภายใต้กติกาเดิม",
-          "targetSlideIdx": 83,
+          "targetSlideIdx": 84,
           "question": "นโยบายและแผนการดูแล (Care Plan) ถูกนำไปปฏิบัติตามที่ตกลงและทันชีวิตผู้พึ่งพิงหรือไม่?",
           "changes": "วิธีปฏิบัติ ความยืดหยุ่นของ Care Plan และการอนุมัติงบภายใต้กติกาเดิม",
           "hlPhrases": [
@@ -3875,7 +3904,7 @@
           "badge": "ระดับ 2 · Double-Loop (Reframing: What & How?)",
           "law": "ม.18(8) · ปรับกติการ่วมกัน & WHA77.2",
           "title": "ปรับกติกา ข้อมูล และทรัพยากร",
-          "targetSlideIdx": 84,
+          "targetSlideIdx": 85,
           "question": "กติกา ระบบข้อมูล และทรัพยากรที่มีอยู่ เอื้อให้ร้อยกองทุนและจัดสรรงบร่วมกันอย่างมั่นใจเพียงใด?",
           "changes": "กติกากองทุน คู่มือร่วม สตง.–สถ. ขีดความสามารถ และกลไกเชื่อม ตำบล–พชอ.–อบจ.",
           "hlPhrases": [
@@ -3889,7 +3918,7 @@
           "badge": "ระดับ 3 · Triple-Loop (Transforming: Who & Why?)",
           "law": "ม.18(9) · ชุมชนร่วมบริหารงบและจัดบริการ",
           "title": "ทบทวนว่าใครตัดสินและยึดคุณค่าใด",
-          "targetSlideIdx": 85,
+          "targetSlideIdx": 86,
           "question": "สังคมตัดสินอย่างไรว่าผลลัพธ์ใดมีคุณค่า และเสียงของผู้พึ่งพิง–ผู้ดูแล–ชุมชนได้ร่วมตัดสินเพียงใด?",
           "changes": "ค่านิยม เกณฑ์จ่ายตามผลลัพธ์ และผู้มีที่นั่งตัวจริงในวงจัดสรรงบประมาณ",
           "hlPhrases": [
@@ -3913,9 +3942,9 @@
       "slug": "loops"
     },
     {
-      "id": "ps14-s83",
-      "num": "83",
-      "navLabel": "83 · Key Takeaway (2/5) · โจทย์หลัก 3 ระดับ",
+      "id": "ps14-s84",
+      "num": "84",
+      "navLabel": "84 · Key Takeaway (2/5) · โจทย์หลัก 3 ระดับ",
       "type": "q-synthesis-overview",
       "bg": "bg_ps14_learning_loops.jpg",
       "kb": "kb-a",
@@ -3932,7 +3961,7 @@
         {
           "level": "1",
           "badge": "ระดับที่ 1 · ม.47 ท้องถิ่นร่วมบริหารกองทุน",
-          "targetSlideIdx": 83,
+          "targetSlideIdx": 84,
           "title": "ปรับวิธีทำงานและเชื่อมเครือข่ายหน้างาน",
           "aim": "เมื่อกติกาและโครงสร้างยังเป็นเหมือนเดิม เราจะนำข้อตกลงไปลงมือทำร่วมกันให้ราบรื่นและคล่องตัวขึ้นได้อย่างไร?",
           "constraints": "ข้อจำกัด: ใช้กรอบกฎหมายและกติกาเดิม · ไม่ยุบรวมกระเป๋าเงินข้ามกองทุน · โปร่งใสตรวจสอบได้ · ไม่เพิ่มภาระเอกสารซ้ำซ้อน",
@@ -3942,7 +3971,7 @@
         {
           "level": "2",
           "badge": "ระดับที่ 2 · ม.18(8) ปรับกติการ่วมกัน",
-          "targetSlideIdx": 84,
+          "targetSlideIdx": 85,
           "title": "ขยับปรับกติกาและจัดวางทรัพยากรหนุนหลัง",
           "aim": "เมื่อความตั้งใจของคนทำงานไปชนเพดานระเบียบหรือทรัพยากรเดิม เราจะปรับหลักเกณฑ์ กำลังคน และกลไกการเงินที่หนุนหลังมติต่างๆ อย่างไรให้เอื้อต่อการทำงานจริง?",
           "constraints": "ข้อจำกัด: รักษาวินัยและความยั่งยืนทางการคลัง · บริการประชาชนไม่สะดุดระหว่างทดลองปรับเกณฑ์ · โอบรับพื้นที่ที่มีต้นทุนความพร้อมไม่เท่ากัน",
@@ -3952,7 +3981,7 @@
         {
           "level": "3",
           "badge": "ระดับที่ 3 · ม.18(9) ชุมชนร่วมบริหารงบ",
-          "targetSlideIdx": 85,
+          "targetSlideIdx": 86,
           "title": "เปลี่ยนวัฒนธรรมและแบ่งปันอำนาจการตัดสินใจร่วม",
           "aim": "เราจะขยับความคุ้นชินและดุลอำนาจอย่างไร เพื่อให้เสียงของประชาชนทุกกองทุนและชุมชนได้ร่วมกำหนดว่า “อะไรคือสิ่งที่เป็นธรรมและตอบโจทย์ชีวิตจริง” บนฐานความรู้ที่โปร่งใส?",
           "constraints": "ข้อจำกัด: ความต้องการหลากหลายในแต่ละกองทุน · บอร์ดแต่ละแหล่งงบมีหน้าที่ตามกฎหมาย · ความไว้วางใจต้องอาศัยเวลาบ่มเพาะต่อเนื่อง",
@@ -3972,14 +4001,14 @@
       "captionTh": "วงจรการเรียนรู้ 3 ระดับ: จาก Reacting (What?) ➔ Reframing (What & How?) ➔ Transforming (Who & Why?)"
     },
     {
-      "id": "ps14-s84",
-      "num": "84",
-      "navLabel": "84 · Key Takeaway (3/5) · ระดับที่ 1 (ม.47)",
+      "id": "ps14-s85",
+      "num": "85",
+      "navLabel": "85 · Key Takeaway (3/5) · ระดับที่ 1 (ม.47)",
       "type": "q-synthesis-level",
       "levelNum": 1,
       "totalLevels": 3,
-      "overviewSlideIdx": 82,
-      "firstLevelSlideIdx": 83,
+      "overviewSlideIdx": 83,
+      "firstLevelSlideIdx": 84,
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
       "kicker": "QUESTION SYNTHESIS (1/3) · หลังทบทวนวรรณกรรม & FGD · เชื่อม ม.47 ท้องถิ่นร่วมบริหารกองทุนพื้นที่",
@@ -4006,14 +4035,14 @@
       ]
     },
     {
-      "id": "ps14-s85",
-      "num": "85",
-      "navLabel": "85 · Key Takeaway (4/5) · ระดับที่ 2 (ม.18(8))",
+      "id": "ps14-s86",
+      "num": "86",
+      "navLabel": "86 · Key Takeaway (4/5) · ระดับที่ 2 (ม.18(8))",
       "type": "q-synthesis-level",
       "levelNum": 2,
       "totalLevels": 3,
-      "overviewSlideIdx": 82,
-      "firstLevelSlideIdx": 83,
+      "overviewSlideIdx": 83,
+      "firstLevelSlideIdx": 84,
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-c",
       "kicker": "QUESTION SYNTHESIS (2/3) · หลังทบทวนวรรณกรรม & FGD · เชื่อม ม.18(8) ปรับกติการ่วมกัน",
@@ -4039,14 +4068,14 @@
       ]
     },
     {
-      "id": "ps14-s86",
-      "num": "86",
-      "navLabel": "86 · Key Takeaway (5/5) · ระดับที่ 3 (ม.18(9))",
+      "id": "ps14-s87",
+      "num": "87",
+      "navLabel": "87 · Key Takeaway (5/5) · ระดับที่ 3 (ม.18(9))",
       "type": "q-synthesis-level",
       "levelNum": 3,
       "totalLevels": 3,
-      "overviewSlideIdx": 82,
-      "firstLevelSlideIdx": 83,
+      "overviewSlideIdx": 83,
+      "firstLevelSlideIdx": 84,
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-d",
       "kicker": "QUESTION SYNTHESIS (3/3) · หลังทบทวนวรรณกรรม & FGD · เชื่อม ม.18(9) ชุมชนร่วมบริหารงบและจัดบริการ",
@@ -4093,17 +4122,17 @@
         "bullets": [],
         "refs": []
       },
-      "id": "ps14-s87",
-      "num": "87",
-      "navLabel": "87 · Thank You · ขอบคุณผู้เข้าร่วม"
+      "id": "ps14-s88",
+      "num": "88",
+      "navLabel": "88 · Thank You · ขอบคุณผู้เข้าร่วม"
     }
   ],
   "hubSpeakers": [
     {
       "name": "1. คุณเอกภพ สิทธิวรรณธนะ",
       "initials": "อภ",
-      "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v17",
-      "dicutImg": "assets/images/dicut_ekapop.png?v=20261201ps14v17",
+      "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v18",
+      "dicutImg": "assets/images/dicut_ekapop.png?v=20261201ps14v18",
       "lens": "มุมฝ่ายนิติบัญญัติ · ข้อ 2 & 3",
       "targetSlideIdx": 1,
       "bullets": [
@@ -4115,11 +4144,11 @@
     {
       "name": "2. รศ.ดร.วีระศักดิ์ เครือเทพ",
       "initials": "วศ",
-      "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v17",
-      "dicutImg": "assets/images/dicut_weerasak.png?v=20261201ps14v17",
+      "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v18",
+      "dicutImg": "assets/images/dicut_weerasak.png?v=20261201ps14v18",
       "lens": "Governance & 4 เสาหลัก · ข้อ 2 & 3",
       "targetSlideIdx": 2,
-      "extraDeckIdx": 37,
+      "extraDeckIdx": 38,
       "extraDeckLabel": "📊 เปิดสไลด์ 4 เสาหลัก (4 หน้า)",
       "bullets": [
         "บทเรียนหลังถ่ายโอน รพ.สต. ให้ อบจ. และ 4 เสาหลักของกลไกอภิบาลระบบสุขภาพชุมชนท้องถิ่น",
@@ -4130,8 +4159,8 @@
     {
       "name": "3. นพ.สันติ ลาภเบญจกุล",
       "initials": "สต",
-      "photo": "assets/images/spk_santi.jpg?v=20261201ps14v17",
-      "dicutImg": "assets/images/dicut_santi.png?v=20261201ps14v17",
+      "photo": "assets/images/spk_santi.jpg?v=20261201ps14v18",
+      "dicutImg": "assets/images/dicut_santi.png?v=20261201ps14v18",
       "lens": "พันธมิตรผลลัพธ์ทางสังคม · ข้อ 3",
       "targetSlideIdx": 3,
       "bullets": [
@@ -4139,14 +4168,14 @@
         "ผลลัพธ์ใดของ LTC ที่มีความหมายพอจะใช้เป็นเกณฑ์จ่ายเงิน และใครควรร่วมกำหนด",
         "กองทุนท้องถิ่น (กปท.) ต้องพร้อมเรื่องใดก่อนจะเริ่มทดลองจ่ายตามผลลัพธ์"
       ],
-      "extraDeckIdx": 42,
+      "extraDeckIdx": 43,
       "extraDeckLabel": "📊 เปิดสไลด์ SIP-PFS (8 หน้า)"
     },
     {
       "name": "4. ดร.ประพจน์ บุญมี",
       "initials": "ปพ",
-      "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v17",
-      "dicutImg": "assets/images/dicut_prapot.png?v=20261201ps14v17",
+      "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v18",
+      "dicutImg": "assets/images/dicut_prapot.png?v=20261201ps14v18",
       "lens": "ก้าวต่อไปของ กปท. · ข้อ 2 & 3",
       "targetSlideIdx": 4,
       "bullets": [
@@ -4154,7 +4183,7 @@
         "สมดุลระหว่างเกณฑ์จากส่วนกลางกับเรื่องที่ให้ท้องถิ่นออกแบบเอง (ม.18(8) ปรับกติการ่วมกัน)",
         "ปลดล็อกมาตรา 18(9) (ชุมชนร่วมบริหารงบ — ใช้จริงเพียง 0.32%) หลังทบทวนฐานกฎหมายผู้รับเงิน (ก.ย. 2569)"
       ],
-      "extraDeckIdx": 51,
+      "extraDeckIdx": 52,
       "extraDeckLabel": "📊 เปิดสไลด์ ก้าวต่อไป กปท. (29 หน้า)"
     }
   ]
