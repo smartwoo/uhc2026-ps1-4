@@ -350,6 +350,7 @@
     modDrawerOpen: false,
     fontScale: parseFloat(localStorage.getItem("uhc2026_ps14_font_scale") || "1") || 1,
     activeFigIdx: 0,
+    figFullscreenOpen: false,
     activeBgSlot: 0,
     currentBgUrl: "",
     idleTimer: null,
@@ -377,6 +378,7 @@
     preloadImageOnce(sl.bg);
     preloadImageOnce(sl.figImg);
     preloadImageOnce(sl.dicutImg);
+    preloadImageOnce(sl.qrImg);
     if (Array.isArray(sl.figBlocks)) sl.figBlocks.forEach((fb) => preloadImageOnce(fb && fb.img));
     if (Array.isArray(sl.haloLogos)) sl.haloLogos.forEach((hl) => preloadImageOnce(hl && hl.logo));
     if (Array.isArray(sl.wallPhotos)) sl.wallPhotos.forEach((wp) => preloadImageOnce(wp && wp.img));
@@ -1018,7 +1020,11 @@
       return;
     }
 
-    if (body.classList.contains("is-qa-live-mode") || body.classList.contains("is-embedded-slide-mode")) {
+    if (
+      body.classList.contains("is-qa-live-mode") ||
+      body.classList.contains("is-embedded-slide-mode") ||
+      body.classList.contains("is-full-visual-mode")
+    ) {
       modal.style.setProperty("--psv-fit-scale", "1");
       if (body.classList.contains("is-qa-live-mode")) fitLiveQaSpotlightText();
       return;
@@ -1282,12 +1288,13 @@
           </div>
           <figure class="psv-half169-fig-card is-uhc-emblem-card">
             <div class="psv-sf-media-box">
-              <img class="psv-sf-img" src="${IMG_DIR}/uhc2026_hands.svg?v=${ASSET_VER}" alt="UHC 2026 Shared Ownership" />
+              <img class="psv-sf-img" src="${IMG_DIR}/uhc2026_hands_real.png?v=${ASSET_VER}" alt="UHC 2026 Shared Ownership" />
             </div>
             <figcaption class="psv-emblem-logos-bar">
-              <img src="${IMG_DIR}/uhc_conference_logo.svg?v=${ASSET_VER}" alt="National UHC Conference" />
+              <img src="${IMG_DIR}/uhc_conference_logo.png?v=${ASSET_VER}" alt="National UHC Conference" />
               <img src="${IMG_DIR}/logo_ihpp25.png?v=${ASSET_VER}" alt="IHPP 25" />
               <img src="${IMG_DIR}/logo_rama_hpsr.png?v=${ASSET_VER}" alt="HPSR Ramathibodi" />
+              <img src="${IMG_DIR}/logo_nhf_real.png?v=${ASSET_VER}" alt="มูลนิธิสาธารณสุขแห่งชาติ (มสช.)" />
             </figcaption>
           </figure>
         </div>
@@ -1492,10 +1499,11 @@
     }
 
     if (slide.type === "pb-overview") {
+      const gapCls = slide.isGapTraps ? " is-gap-trap" : "";
       const itemsHtml = (slide.items || [])
         .map(
           (it) => `
-          <button type="button" class="psv-pbo-pill-card" data-psv-idx="${it.targetSlideIdx}">
+          <button type="button" class="psv-pbo-pill-card${gapCls}" data-psv-idx="${it.targetSlideIdx}">
             <span class="psv-pbo-num">${esc(it.num)}</span>
             <div class="psv-pbo-copy">
               <strong>${esc(it.title)}</strong>
@@ -1514,11 +1522,12 @@
             </div>
             <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
             <p class="psv-pbo-lead">${esc(slide.leadParagraph || "")}</p>
+            ${slide.leadParagraph2 ? `<p class="psv-pbo-lead is-pbo-lead2">${esc(slide.leadParagraph2)}</p>` : ""}
             <div class="psv-pbo-list">${itemsHtml}</div>
           </div>
           <figure class="psv-half169-fig-card">
             <div class="psv-sf-ev-bar">
-              <span class="psv-sf-ev-pill is-active">ภาพความเชื่อมโยงระบบ (CLD)</span>
+              <span class="psv-sf-ev-pill is-active">${slide.isGapTraps ? "Synthesized CLD · Status Quo" : "ภาพความเชื่อมโยงระบบ (CLD)"}</span>
               <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig">🔍 ขยายเต็มจอ</button>
             </div>
             <div class="psv-sf-media-box" data-psv-act="zoom-takeaway-fig" title="คลิกเพื่อขยายแผนภาพเต็มจอ">
@@ -1551,11 +1560,12 @@
         ${slide.lead ? `<p class="psv-pb-dynamic-lead">🔄 ${esc(slide.lead)}</p>` : ""}
         <div class="psv-pb-compare-grid">
           <article class="psv-pb-box is-risk">
-            <div class="psv-pb-box-head">⚠️ ${esc(slide.riskTitle || "ความเสี่ยงที่ควรจัดการ")}</div>
+            <div class="psv-pb-box-head">⚖️ ${esc(slide.riskTitle || "ผลข้างเคียงที่ต้องระวังเมื่อกติกาและระบบรองรับยังไม่ขยับตาม")}</div>
+            ${slide.paradoxQuote ? `<blockquote class="psv-pb-paradox-quote">${esc(slide.paradoxQuote)}</blockquote>` : ""}
             <p class="psv-pb-box-text">${esc(slide.riskText || "")}</p>
           </article>
           <article class="psv-pb-box is-enable">
-            <div class="psv-pb-box-head">🌱 ${esc(slide.enableTitle || "เงื่อนไขที่ควรส่งเสริม")}</div>
+            <div class="psv-pb-box-head">🌱 ${esc(slide.enableTitle || "เงื่อนไขที่ควรส่งเสริมเพื่อพลิกเป็นพลังหนุนเสริม")}</div>
             <p class="psv-pb-box-text">${esc(slide.enableText || "")}</p>
           </article>
         </div>
@@ -1718,8 +1728,10 @@
               <span class="psv-emb-title" title="${esc(slide.title)}">${esc(slide.title)}</span>
             </div>
             <div class="psv-emb-head-right">
+              <button type="button" class="psv-sf-ev-pill" data-psv-act="prev" title="หน้าก่อนหน้า (←)">‹</button>
               <div class="psv-emb-pips">${pagePills}</div>
-              <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig" title="ขยายดูสไลด์เต็มจอ">🔍 ขยายเต็มจอ</button>
+              <button type="button" class="psv-sf-ev-pill is-active" data-psv-act="next" title="หน้าถัดไป (→)">ถัดไป ›</button>
+              <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig" title="ขยายเต็มจอ (Fit in Full Screen)">🔍 ขยายเต็มจอ</button>
               ${slide.deckPdfHref ? `<a class="psv-sf-ev-pill" href="${esc(slide.deckPdfHref)}" target="_blank" rel="noopener" title="เปิดไฟล์ PDF ต้นฉบับ">📄 PDF</a>` : ""}
               ${
                 typeof slide.skipAfterIdx === "number"
@@ -1728,7 +1740,7 @@
               }
             </div>
           </div>
-          <div class="psv-sf-media-box is-embedded-slide-box" data-psv-act="zoom-takeaway-fig" title="คลิกที่สไลด์เพื่อขยายดูเต็มจอ · กดลูกศรขวา (→) เพื่อไปสไลด์ถัดไป">
+          <div class="psv-sf-media-box is-embedded-slide-box" data-psv-act="zoom-takeaway-fig" title="คลิกที่สไลด์เพื่อขยายเต็มจอ (Fit in Full Screen) · กดถัดไป (→) เพื่อเลื่อนหน้า">
             <img class="psv-sf-img is-embedded-slide-img" src="${IMG_DIR}/${esc(slide.figImg)}?v=${ASSET_VER}" alt="${esc(slide.captionTh || slide.title)}" loading="eager" decoding="sync" />
           </div>
         </div>
@@ -1926,6 +1938,266 @@
       `;
     }
 
+    if (slide.type === "statute-spotlight") {
+      const pillarsHtml = (slide.pillars || [])
+        .map(
+          (pl) => `
+          <article class="psv-statute-card">
+            <span class="psv-statute-tag">${esc(pl.tag)}</span>
+            <h3 class="psv-statute-card-title">${esc(pl.title)}</h3>
+            <p class="psv-statute-card-desc">${esc(pl.desc)}</p>
+          </article>
+        `
+        )
+        .join("");
+
+      return `
+        <div class="psv-half169-split is-statute-split">
+          <div class="psv-half169-text-col">
+            <div class="psv-kicker-row">
+              <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+            </div>
+            <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+            ${slide.keyEssence ? `<div class="psv-statute-essence">${esc(slide.keyEssence)}</div>` : ""}
+            <div class="psv-statute-pillars">${pillarsHtml}</div>
+          </div>
+          <figure class="psv-half169-fig-card">
+            <div class="psv-sf-ev-bar" style="justify-content:space-between">
+              <span class="psv-sf-ev-pill is-active">${esc(slide.lawBadge || "ตัวบทกฎหมาย")}</span>
+              <div style="display:flex;gap:5px;align-items:center">
+                <button type="button" class="psv-sf-ev-pill" data-psv-act="next" title="ไปสไลด์ถัดไป (→)">ถัดไป ›</button>
+                <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig">🔍 ขยายเต็มจอ</button>
+              </div>
+            </div>
+            <div class="psv-sf-media-box" data-psv-act="zoom-takeaway-fig" title="คลิกเพื่อขยายตัวบท/สไลด์เต็มจอ (Fit in Full Screen)">
+              <img class="psv-sf-img" src="${IMG_DIR}/${esc(slide.figImg)}?v=${ASSET_VER}" alt="${esc(slide.captionTh || slide.title)}" />
+            </div>
+            ${slide.captionTh ? `<figcaption class="psv-sf-caption">${esc(slide.captionTh)}</figcaption>` : ""}
+          </figure>
+        </div>
+      `;
+    }
+
+    if (slide.type === "full-visual") {
+      return `
+        <div class="psv-embedded-slide-wrap is-full-visual-wrap">
+          <div class="psv-emb-head">
+            <div class="psv-emb-head-left">
+              <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.badgeText || slide.kicker || "")}</span>
+              <span class="psv-emb-title" title="${esc(slide.title)}">${esc(slide.title)}</span>
+            </div>
+            <div class="psv-emb-head-right">
+              <button type="button" class="psv-sf-ev-pill" data-psv-act="prev" title="สไลด์ก่อนหน้า (←)">‹</button>
+              <button type="button" class="psv-sf-ev-pill is-active" data-psv-act="next" title="สไลด์ถัดไป (→)">ถัดไป ›</button>
+              <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig" title="ขยายเต็มจอ (Fit in Full Screen)">🔍 ขยายเต็มจอ</button>
+            </div>
+          </div>
+          <div class="psv-sf-media-box is-embedded-slide-box" data-psv-act="zoom-takeaway-fig" title="คลิกที่แผนภาพเพื่อขยายเต็มจอ (Fit in Full Screen) · กดลูกศรขวา (→) เพื่อไปหน้าถัดไป">
+            <img class="psv-sf-img is-embedded-slide-img" src="${IMG_DIR}/${esc(slide.figImg)}?v=${ASSET_VER}" alt="${esc(slide.captionTh || slide.title)}" loading="eager" decoding="sync" />
+          </div>
+        </div>
+      `;
+    }
+
+    if (slide.type === "empowerment-messages") {
+      const msgCards = (slide.messages || [])
+        .map(
+          (m, idx) => `
+          <article class="psv-emp-msg-card${idx >= 3 ? " is-wide" : ""}">
+            <div class="psv-emp-msg-head">
+              <span class="psv-lo-num">${esc(m.num)}</span>
+              <h3 class="psv-emp-msg-title">${esc(m.title)}</h3>
+            </div>
+            <p class="psv-emp-msg-desc">${esc(m.desc)}</p>
+          </article>
+        `
+        )
+        .join("");
+
+      return `
+        <div class="psv-kicker-row">
+          <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+          ${slide.kickerSub ? `<span class="psv-kicker-sub">${esc(slide.kickerSub)}</span>` : ""}
+        </div>
+        <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+        ${slide.leadQuote ? `<div class="psv-cpb-thesis-banner">${esc(slide.leadQuote)}</div>` : ""}
+        <div class="psv-emp-msg-grid">${msgCards}</div>
+      `;
+    }
+
+    if (slide.type === "empowerment-rings") {
+      const rowsHtml = (slide.rings || [])
+        .map(
+          (r, idx) => `
+          <tr>
+            <td>
+              <div class="psv-ring-name-cell">
+                <span class="psv-ring-badge" data-ring="${idx + 1}">${idx + 1}</span>
+                <div>
+                  <strong>${esc(r.ring)}</strong>
+                  <span class="psv-ring-en">${esc(r.en)}</span>
+                </div>
+              </div>
+            </td>
+            <td>${esc(r.promise)}</td>
+            <td><span class="psv-ring-outcome">${esc(r.outcome)}</span></td>
+          </tr>
+        `
+        )
+        .join("");
+
+      return `
+        <div class="psv-kicker-row">
+          <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+          ${slide.kickerSub ? `<span class="psv-kicker-sub">${esc(slide.kickerSub)}</span>` : ""}
+        </div>
+        <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+        <div class="psv-emp-table-wrap">
+          <table class="psv-cpb-table is-emp-rings-table">
+            <thead>
+              <tr>
+                <th style="width:30%">วงรอบการเติบโต (จากแกนในออกด้านนอก)</th>
+                <th style="width:38%">สิ่งที่ทำร่วมกันและคำมั่นสัญญาต่อชุมชน</th>
+                <th style="width:32%">ผลลัพธ์ที่งอกเงยในชุมชน</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    if (slide.type === "cta-spotlight") {
+      const chipsHtml = (slide.pillarsOverview || [])
+        .map(
+          (p) => `
+          <div class="psv-cta-mini-pill${p.active ? " is-active" : ""}">
+            <span class="psv-cta-mini-num">${esc(p.num)}</span>
+            <span>${esc(p.label)}</span>
+          </div>
+        `
+        )
+        .join("");
+
+      return `
+        <div class="psv-half169-split is-cta-split">
+          <div class="psv-half169-text-col">
+            <div class="psv-kicker-row">
+              <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+              ${slide.kickerSub ? `<span class="psv-kicker-sub">${esc(slide.kickerSub)}</span>` : ""}
+            </div>
+            <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+            <p class="psv-cta-preamble">${esc(slide.preamble || "")}</p>
+            <article class="psv-cta-spotlight-box">
+              <span class="psv-cta-spot-kicker">${esc(slide.spotlightBadge || "")}</span>
+              <h3 class="psv-cta-spot-title">${esc(slide.spotlightTitle || "")}</h3>
+              <p class="psv-cta-spot-body">${esc(slide.spotlightBody || "")}</p>
+            </article>
+            <div class="psv-cta-mini-grid">${chipsHtml}</div>
+          </div>
+          <aside class="psv-half169-fig-card is-cta-qr-aside">
+            <div class="psv-sf-ev-bar" style="justify-content:center">
+              <span class="psv-sf-ev-pill is-active">CALL TO ACTION 2026</span>
+            </div>
+            <div class="psv-sf-media-box" style="cursor:default;padding:8px">
+              <img class="psv-sf-img" src="${IMG_DIR}/${esc(slide.qrImg || "qr_call_to_action_2026.png")}?v=${ASSET_VER}" alt="QR Call to Action 2026" />
+            </div>
+            <div class="psv-cta-qr-caption">
+              <strong>สแกนร่วมแสดงความเห็นต่อร่าง Call to Action</strong>
+              ${slide.qrDocUrl ? `<a href="${esc(slide.qrDocUrl)}" target="_blank" rel="noopener">เปิดเอกสารร่างฉบับเต็ม ↗</a>` : ""}
+            </div>
+            <div class="psv-emblem-logos-bar">
+              <img src="${IMG_DIR}/uhc_conference_logo.png?v=${ASSET_VER}" alt="National UHC Conference" />
+              <img src="${IMG_DIR}/logo_nhf_real.png?v=${ASSET_VER}" alt="มสช." />
+            </div>
+          </aside>
+        </div>
+      `;
+    }
+
+    if (slide.type === "cta-grid") {
+      const cardsHtml = (slide.clauses || [])
+        .map(
+          (cl) => `
+          <article class="psv-cta-clause-card">
+            <div class="psv-cpb-head">
+              <span class="psv-lo-num">${esc(cl.num)}</span>
+              <span class="psv-lo-tag">${esc(cl.tag)}</span>
+            </div>
+            <h3 class="psv-cpb-title">${esc(cl.title)}</h3>
+            <p class="psv-cta-clause-body">${esc(cl.body)}</p>
+          </article>
+        `
+        )
+        .join("");
+
+      if (slide.hasQrSide) {
+        return `
+          <div class="psv-half169-split is-cta-split">
+            <div class="psv-half169-text-col">
+              <div class="psv-kicker-row">
+                <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+                ${slide.kickerSub ? `<span class="psv-kicker-sub">${esc(slide.kickerSub)}</span>` : ""}
+              </div>
+              <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+              <div class="psv-cta-clauses-grid is-two-cols">${cardsHtml}</div>
+            </div>
+            <aside class="psv-half169-fig-card is-cta-qr-aside">
+              <div class="psv-sf-ev-bar" style="justify-content:center">
+                <span class="psv-sf-ev-pill is-active">ร่วมให้ความเห็นร่างข้อเสนอ</span>
+              </div>
+              <div class="psv-sf-media-box" style="cursor:default;padding:8px">
+                <img class="psv-sf-img" src="${IMG_DIR}/${esc(slide.qrImg || "qr_call_to_action_2026.png")}?v=${ASSET_VER}" alt="QR Call to Action 2026" />
+              </div>
+              <div class="psv-cta-qr-caption">
+                <strong>สแกน QR แสดงความเห็นต่อร่าง Call to Action 2026</strong>
+                ${slide.qrDocUrl ? `<a href="${esc(slide.qrDocUrl)}" target="_blank" rel="noopener">เปิดเอกสาร Google Docs ↗</a>` : ""}
+              </div>
+            </aside>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="psv-kicker-row">
+          <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+          ${slide.kickerSub ? `<span class="psv-kicker-sub">${esc(slide.kickerSub)}</span>` : ""}
+        </div>
+        <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+        <div class="psv-cta-clauses-grid is-three-cols">${cardsHtml}</div>
+      `;
+    }
+
+    if (slide.type === "cta-area-reflection") {
+      const domHtml = (slide.domainPills || [])
+        .map((d) => `<span class="psv-cta-domain-pill">${esc(d)}</span>`)
+        .join("");
+      const stepsHtml = (slide.steps || [])
+        .map(
+          (st, idx) => `
+          <article class="psv-cta-step-card${idx === 2 ? " is-commit-card" : ""}">
+            <div class="psv-qsyn-card-top">
+              <span class="psv-lo-num">${esc(st.step)}</span>
+              <span class="psv-qsyn-law-tag">${esc(st.badge)}</span>
+            </div>
+            <h3 class="psv-cpb-title">${esc(st.title)}</h3>
+            <p class="psv-cta-step-desc">${esc(st.desc).replace(/\n/g, "<br/>")}</p>
+          </article>
+        `
+        )
+        .join("");
+
+      return `
+        <div class="psv-kicker-row">
+          <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+          ${slide.kickerSub ? `<span class="psv-kicker-sub">${esc(slide.kickerSub)}</span>` : ""}
+        </div>
+        <h2 class="psv-hero-title is-pb-pathway-title">${esc(slide.title)}</h2>
+        <div class="psv-cta-domain-bar">${domHtml}</div>
+        <div class="psv-cta-steps-grid">${stepsHtml}</div>
+      `;
+    }
+
     if (slide.type === "reflection") {
       return `
         <div class="psv-half169-split is-cover-split">
@@ -1940,12 +2212,13 @@
           </div>
           <figure class="psv-half169-fig-card is-uhc-emblem-card">
             <div class="psv-sf-media-box">
-              <img class="psv-sf-img" src="${IMG_DIR}/uhc2026_hands.svg?v=${ASSET_VER}" alt="UHC 2026 Shared Ownership" />
+              <img class="psv-sf-img" src="${IMG_DIR}/uhc2026_hands_real.png?v=${ASSET_VER}" alt="UHC 2026 Shared Ownership" />
             </div>
             <figcaption class="psv-emblem-logos-bar">
-              <img src="${IMG_DIR}/uhc_conference_logo.svg?v=${ASSET_VER}" alt="National UHC Conference" />
+              <img src="${IMG_DIR}/uhc_conference_logo.png?v=${ASSET_VER}" alt="National UHC Conference" />
               <img src="${IMG_DIR}/logo_ihpp25.png?v=${ASSET_VER}" alt="IHPP 25" />
               <img src="${IMG_DIR}/logo_rama_hpsr.png?v=${ASSET_VER}" alt="HPSR Ramathibodi" />
+              <img src="${IMG_DIR}/logo_nhf_real.png?v=${ASSET_VER}" alt="มูลนิธิสาธารณสุขแห่งชาติ (มสช.)" />
             </figcaption>
           </figure>
         </div>
@@ -2202,7 +2475,7 @@
               <div style="font-size:11.5px;font-weight:800;letter-spacing:0.06em;color:#008B9C;text-transform:uppercase;margin-bottom:3px">UHC 2026 · ห้องย่อย PS1.4 · LIVE DIALOGUE</div>
               <h2 class="psv-qac-title">ส่งคำถามและข้อเสนอสดขึ้นจอเวที</h2>
             </div>
-            <img src="${IMG_DIR}/uhc_conference_logo.svg?v=${ASSET_VER}" alt="National UHC Conference" style="height:30px;width:auto" />
+            <img src="${IMG_DIR}/uhc_conference_logo.png?v=${ASSET_VER}" alt="National UHC Conference" style="height:30px;width:auto" />
           </div>
           <p class="psv-qac-sub">ร่วมสะท้อนความจริงจากบ้าน/พื้นที่ หรือฝากคำถามถึงวิทยากร — ข้อความจะปรากฏแบบเรียลไทม์บนจอ Slide ${qaNum} ทันที</p>
 
@@ -2251,7 +2524,7 @@
     }
   }
 
-  /* ---------- Build & Update Stage Modal DOM (Bottom HUD + Top-Half 16:9 Stage) ---------- */
+  /* ---------- Build & Update Stage Modal DOM (Bottom HUD + 2/3 of 16:9 Stage) ---------- */
   function ensureModalElement() {
     let modal = document.getElementById("panelDeckModal");
     if (modal) return modal;
@@ -2281,9 +2554,10 @@
         </div>
         <div class="psv-uhc-top-right">
           <div class="psv-uhc-idle-logos">
-            <img src="${IMG_DIR}/uhc_conference_logo_white.svg?v=${ASSET_VER}" alt="National UHC Conference" />
+            <img src="${IMG_DIR}/uhc_conference_logo_white.png?v=${ASSET_VER}" alt="National UHC Conference" />
             <img src="${IMG_DIR}/logo_ihpp25.png?v=${ASSET_VER}" alt="IHPP Foundation" />
             <img src="${IMG_DIR}/logo_rama_hpsr.png?v=${ASSET_VER}" alt="HPSR Ramathibodi" />
+            <img src="${IMG_DIR}/logo_nhf_real.png?v=${ASSET_VER}" alt="มูลนิธิสาธารณสุขแห่งชาติ" style="background:#fff;border-radius:4px;padding:1px 3px" />
           </div>
           <span class="psv-uhc-footer-clock" id="psvFooterClock"></span>
           <span class="psv-uhc-page-box" id="psvFooterPageNum">1</span>
@@ -2354,7 +2628,7 @@
               <span class="psv-brand-dot"></span>
               <span>📋 ภาพรวม &amp; เอกสาร PS1.4</span>
             </button>
-            <img src="${IMG_DIR}/uhc_conference_logo_white.svg?v=${ASSET_VER}" alt="National UHC Conference" style="height:22px;width:auto" />
+            <img src="${IMG_DIR}/uhc_conference_logo_white.png?v=${ASSET_VER}" alt="National UHC Conference" style="height:22px;width:auto" />
           </div>
           <div class="psv-hud-controls" id="psvHudControls"></div>
         </div>
@@ -2426,11 +2700,15 @@
       slideBody.classList.toggle("is-railway-mode", Boolean(slide.type === "timeline"));
       slideBody.classList.toggle("is-qa-live-mode", slide.type === "qa");
       slideBody.classList.toggle("is-embedded-slide-mode", slide.type === "embedded-slide");
+      slideBody.classList.toggle("is-full-visual-mode", slide.type === "full-visual");
       slideBody.classList.toggle("is-split-mode", Boolean(
         slide.type === "cover" ||
         slide.type === "loops-matrix" ||
         slide.type === "timeline" ||
         slide.type === "pb-overview" ||
+        slide.type === "statute-spotlight" ||
+        slide.type === "cta-spotlight" ||
+        (slide.type === "cta-grid" && slide.hasQrSide) ||
         slide.type === "reflection"
       ));
       slideBody.innerHTML = renderSlideInnerHtml(slide);
@@ -2490,12 +2768,24 @@
       }
     }
 
+    if (state.figFullscreenOpen) {
+      if (slideHasZoomableFig(slide)) openTakeawayZoomLightbox();
+      else closePinZoomLightbox();
+    }
+
     fitCurrentSlideBody();
     scheduleFitSlideBody();
     scheduleNextAmbientTick();
   }
 
   /* ---------- Lightboxes & Navigation ---------- */
+  function slideHasZoomableFig(sl) {
+    if (!sl) return false;
+    if (sl.figImg) return true;
+    if (Array.isArray(sl.figBlocks) && sl.figBlocks.length > 0) return true;
+    return false;
+  }
+
   function openPinZoomLightbox(pinIdx) {
     const sl = getCurrentSlide();
     const zoomModal = document.getElementById("psvPinZoomModal");
@@ -2503,6 +2793,8 @@
     if (!sl || !Array.isArray(sl.milestones) || !zoomModal || !zoomCard) return;
     const m = sl.milestones[pinIdx];
     if (!m) return;
+    state.figFullscreenOpen = false;
+    zoomModal.classList.remove("is-fullscreen-fit");
     const numStr = String(pinIdx + 1).padStart(2, "0");
     zoomCard.innerHTML = `
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
@@ -2531,6 +2823,8 @@
     if (!sl || !Array.isArray(sl.periods) || !zoomModal || !zoomCard) return;
     const p = sl.periods[polIdx];
     if (!p) return;
+    state.figFullscreenOpen = false;
+    zoomModal.classList.remove("is-fullscreen-fit");
     zoomCard.innerHTML = `
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
         <span class="psv-kicker-badge" style="background:#075B73;color:#fff;border-color:#00A2B3">📅 พ.ศ. ${esc(p.year)} · ${esc(p.budget)}</span>
@@ -2559,15 +2853,36 @@
       }
     }
     if (!imgName) return;
+    state.figFullscreenOpen = true;
+    zoomModal.classList.add("is-fullscreen-fit");
+
+    let pagePillsHtml = "";
+    if (sl.type === "embedded-slide" && sl.totalPages > 1) {
+      const total = sl.totalPages;
+      const cur = sl.pageNum || 1;
+      const baseIdx = typeof sl.firstPageIdx === "number" ? sl.firstPageIdx : state.slideIdx - (cur - 1);
+      for (let p = 1; p <= total; p += 1) {
+        pagePillsHtml += `<button type="button" class="psv-emb-page-pill${p === cur ? " is-active" : ""}" data-psv-idx="${baseIdx + p - 1}" title="ไปหน้าที่ ${p}/${total}">${p}</button>`;
+      }
+    }
+
+    const badgeTxt = sl.deckBadge || sl.lawBadge || sl.navLabel || `Slide ${state.slideIdx + 1}/${DECK.slides.length}`;
     zoomCard.innerHTML = `
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
-        <span class="psv-kicker-badge" style="background:#075B73;color:#fff;border-color:#00A2B3">✨ แผนภาพกรอบแนวคิด &amp; พลวัตระบบ (4PW)</span>
-        <button type="button" class="psv-pill-btn is-active" data-psv-act="close-pin-zoom">✕ ปิดภาพขยาย (Esc)</button>
+      <div class="psv-fs-hud-bar">
+        <div class="psv-fs-hud-left">
+          <span class="psv-fs-badge">${esc(badgeTxt)}</span>
+          <span class="psv-fs-title" title="${esc(sl.title || capText)}">${esc(sl.title || capText)}</span>
+        </div>
+        <div class="psv-fs-hud-right">
+          <button type="button" class="psv-fs-nav-btn" data-psv-act="prev" title="หน้าก่อนหน้า (←)">‹ ก่อนหน้า</button>
+          ${pagePillsHtml ? `<div class="psv-emb-pips">${pagePillsHtml}</div>` : ""}
+          <button type="button" class="psv-fs-nav-btn is-primary" data-psv-act="next" title="หน้าถัดไป (→ / Space / Click)">ถัดไป ›</button>
+          <button type="button" class="psv-fs-exit-btn" data-psv-act="close-pin-zoom" title="ออกจากโหมดขยายเต็มจอ (กด Esc)">✕ ออกจากเต็มจอ (Esc)</button>
+        </div>
       </div>
-      <div class="psv-kt-zoom-full-box">
-        <img src="${IMG_DIR}/${esc(imgName)}?v=${ASSET_VER}" alt="${esc(sl.title || "")}" />
+      <div class="psv-fs-stage-canvas" data-psv-act="next" title="คลิกที่สไลด์หรือกดลูกศรขวา (→) เพื่อไปหน้าถัดไปโดยยังอยู่ในโหมดเต็มจอ · กด Esc เพื่อออกจากเต็มจอ">
+        <img src="${IMG_DIR}/${esc(imgName)}?v=${ASSET_VER}" alt="${esc(sl.title || "")}" decoding="sync" />
       </div>
-      ${capText ? `<p style="margin:0;font-size:14.5px;line-height:1.5;color:#e2e8f0">${esc(capText)}</p>` : ""}
     `;
     clearIdleTimer();
     zoomModal.hidden = false;
@@ -2575,6 +2890,8 @@
 
   function closePinZoomLightbox() {
     const zoomModal = document.getElementById("psvPinZoomModal");
+    state.figFullscreenOpen = false;
+    if (zoomModal) zoomModal.classList.remove("is-fullscreen-fit");
     if (zoomModal && !zoomModal.hidden) {
       zoomModal.hidden = true;
       resetIdleActivity();
@@ -2583,16 +2900,21 @@
     return false;
   }
 
-  function goToSlide(idx, fromAutoCycle, initialQaFocusIdx) {
+  function goToSlide(idx, fromAutoCycle, initialQaFocusIdx, preserveFs) {
+    const keepFs = Boolean(preserveFs && state.figFullscreenOpen);
     state.slideIdx = Math.max(0, Math.min(DECK.slides.length - 1, idx));
     state.qaFocusIdx = typeof initialQaFocusIdx === "number" ? Math.max(0, initialQaFocusIdx) : 0;
-    closePinZoomLightbox();
+    if (!keepFs) {
+      closePinZoomLightbox();
+    } else if (!slideHasZoomableFig(getCurrentSlide())) {
+      closePinZoomLightbox();
+    }
     if (!fromAutoCycle) resetIdleActivity();
     updateStageView();
   }
 
   function stepSlide(delta) {
-    goToSlide((state.slideIdx + delta + DECK.slides.length) % DECK.slides.length, false, 0);
+    goToSlide((state.slideIdx + delta + DECK.slides.length) % DECK.slides.length, false, 0, true);
   }
 
   function stepSlideByClicker(delta) {
@@ -2625,7 +2947,7 @@
       const prevIdx = (state.slideIdx - 1 + DECK.slides.length) % DECK.slides.length;
       if (DECK.slides[prevIdx] && DECK.slides[prevIdx].type === "qa") {
         const qList = getVisibleQaList();
-        goToSlide(prevIdx, false, Math.max(0, qList.length - 1));
+        goToSlide(prevIdx, false, Math.max(0, qList.length - 1), false);
         return;
       }
     }
@@ -2688,7 +3010,8 @@
       }
       const idxBtn = ev.target.closest("[data-psv-idx]");
       if (idxBtn) {
-        goToSlide(parseInt(idxBtn.getAttribute("data-psv-idx"), 10) || 0, false);
+        const keepFsFromModal = Boolean(idxBtn.closest("#psvPinZoomModal") && !idxBtn.classList.contains("is-skip-pill"));
+        goToSlide(parseInt(idxBtn.getAttribute("data-psv-idx"), 10) || 0, false, 0, keepFsFromModal);
         return;
       }
       const actEl = ev.target.closest("[data-psv-act]");
@@ -3038,6 +3361,13 @@
       )
       .join("");
 
+    const sMap = DECK.slugIndex || {};
+    const ltcStartIdx = typeof sMap["ltc-start"] === "number" ? sMap["ltc-start"] : 13;
+    const ctaStartIdx = typeof sMap["cta-spotlight-4"] === "number" ? sMap["cta-spotlight-4"] : 28;
+    const circleFullIdx = typeof sMap["circle-full"] === "number" ? sMap["circle-full"] : 9;
+    const w4pStartIdx = typeof sMap["w4p-start"] === "number" ? sMap["w4p-start"] : 56;
+    const ctaSpotSlide = DECK.slides[ctaStartIdx];
+
     root.innerHTML = `
       <div class="uhc-top-ribbon">
         <div class="uhc-top-ribbon-title">
@@ -3046,9 +3376,10 @@
           <span>ห้องย่อย PS1.4 · National UHC Conference 2026 (4PW)</span>
         </div>
         <div class="uhc-top-ribbon-logos">
-          <img src="${IMG_DIR}/uhc_conference_logo_white.svg?v=${ASSET_VER}" alt="National UHC Conference" />
+          <img src="${IMG_DIR}/uhc_conference_logo_white.png?v=${ASSET_VER}" alt="National UHC Conference" />
           <img src="${IMG_DIR}/logo_ihpp25.png?v=${ASSET_VER}" alt="IHPP Foundation 25" />
           <img src="${IMG_DIR}/logo_rama_hpsr.png?v=${ASSET_VER}" alt="HPSR Ramathibodi" />
+          <img src="${IMG_DIR}/logo_nhf_real.png?v=${ASSET_VER}" alt="มูลนิธิสาธารณสุขแห่งชาติ" style="background:#fff;border-radius:6px;padding:2px 5px" />
         </div>
       </div>
 
@@ -3063,17 +3394,19 @@
               <h1 class="uhc-h1">${esc(DECK.slides[0].title)}</h1>
               <p class="uhc-en-title">${esc(DECK.slides[0].enSubtitle)}</p>
               <div class="uhc-cta-row">
-                <button type="button" class="uhc-btn is-primary" data-hub-act="open-stage">📺 เปิดสไลด์เวทีเต็มจอ 16:9 (เริ่ม Slide 01)</button>
+                <button type="button" class="uhc-btn is-primary" data-hub-act="open-stage">📺 เปิดสไลด์เวที (เริ่ม Slide 01)</button>
                 <button type="button" class="uhc-btn is-cyan" data-hub-act="open-qa">💬 ส่งคำถาม/ข้อเสนอสด (Live Q&amp;A)</button>
-                <button type="button" class="uhc-btn" data-hub-slide="8">📊 สไลด์วิจัย LTC (15 หน้า)</button>
-                <button type="button" class="uhc-btn" data-hub-slide="42">🏛️ สไลด์ 4 เสาหลัก (อ.วีระศักดิ์)</button>
+                <button type="button" class="uhc-btn" data-hub-slide="${circleFullIdx}">⭕ วงปีของความไว้ใจ (5 วงรอบ)</button>
+                <button type="button" class="uhc-btn" data-hub-slide="${ltcStartIdx}">📊 สไลด์วิจัย LTC (15 หน้า)</button>
+                <button type="button" class="uhc-btn" data-hub-slide="${ctaStartIdx}">📜 Draft Call to Action 2026</button>
+                <button type="button" class="uhc-btn" data-hub-slide="${w4pStartIdx}">🏛️ สไลด์ 4 เสาหลัก (อ.วีระศักดิ์)</button>
                 <button type="button" class="uhc-btn" data-hub-act="open-mod">🎙️ โหมดผู้ดำเนินรายการ (+ โพยคำถาม)</button>
                 <a class="uhc-btn" href="${esc(DECK.pdfHref)}" target="_blank" rel="noopener">📄 เอกสารวิทยากร (PDF)</a>
                 <button type="button" class="uhc-btn" data-hub-act="toggle-theme">🎨 สลับโทนสี Light / Cinema</button>
               </div>
             </div>
             <div class="uhc-hero-emblem-box">
-              <img src="${IMG_DIR}/uhc2026_hands.svg?v=${ASSET_VER}" alt="UHC 2026 Shared Ownership" />
+              <img src="${IMG_DIR}/uhc2026_hands_real.png?v=${ASSET_VER}" alt="UHC 2026 Shared Ownership" />
             </div>
           </div>
         </section>
@@ -3098,12 +3431,24 @@
         </section>
 
         <section class="uhc-sec-card">
-          <h2 class="uhc-sec-title">02 · สารบัญสไลด์เวทีทั้ง ${DECK.slides.length} หน้า (คลิกเปิดฉายหน้าใดก็ได้ทันที)</h2>
+          <h2 class="uhc-sec-title">02 · ภาพความสำเร็จ “วงปีของความไว้ใจ” (Circle of Empowerment) &amp; ร่าง Call to Action 2026 (เน้นข้อ 4 การร่วมตัดสินใจ)</h2>
+          <div class="uhc-hub-fig169">
+            <img src="${IMG_DIR}/fig_circle_of_empowerment_th.png?v=${ASSET_VER}" alt="วงปีของความไว้ใจ (Indigenous Circle of Empowerment 5 วงรอบ)" loading="lazy" />
+          </div>
+          ${
+            ctaSpotSlide
+              ? `<div class="uhc-meta-box"><div class="uhc-meta-lbl">${esc(ctaSpotSlide.spotlightBadge)} — ${esc(ctaSpotSlide.spotlightTitle)}</div><div class="uhc-meta-val">${esc(ctaSpotSlide.spotlightBody)}</div></div>`
+              : ""
+          }
+        </section>
+
+        <section class="uhc-sec-card">
+          <h2 class="uhc-sec-title">03 · สารบัญสไลด์เวทีทั้ง ${DECK.slides.length} หน้า (คลิกเปิดฉายหน้าใดก็ได้ทันที)</h2>
           <div style="display:flex;flex-wrap:wrap;gap:8px">${chButtons}</div>
         </section>
 
         <section class="uhc-sec-card">
-          <h2 class="uhc-sec-title">03 · บทบาทและประเด็นชวนคิดรายวิทยากรทั้ง 4 ท่าน</h2>
+          <h2 class="uhc-sec-title">04 · บทบาทและประเด็นชวนคิดรายวิทยากรทั้ง 4 ท่าน</h2>
           <div class="uhc-spk-grid">${spkCardsHtml}</div>
         </section>
 
