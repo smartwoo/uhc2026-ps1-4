@@ -3236,6 +3236,10 @@
       ));
       slideBody.innerHTML = renderSlideInnerHtml(slide);
       preventThaiOrphanWords(slideBody);
+      const activeEmbPill = slideBody.querySelector(".psv-emb-page-pill.is-active");
+      if (activeEmbPill && activeEmbPill.scrollIntoView) {
+        activeEmbPill.scrollIntoView({ inline: "center", block: "nearest" });
+      }
       slideBody.querySelectorAll("img").forEach((im) => {
         if (!im.complete) im.addEventListener("load", scheduleFitSlideBody, { once: true });
       });
@@ -3954,11 +3958,12 @@
       .join("");
 
     const sMap = DECK.slugIndex || {};
-    const ltcStartIdx = typeof sMap["ltc-start"] === "number" ? sMap["ltc-start"] : 13;
-    const ctaStartIdx = typeof sMap["cta-spotlight-4"] === "number" ? sMap["cta-spotlight-4"] : 28;
-    const circleFullIdx = typeof sMap["circle-full"] === "number" ? sMap["circle-full"] : 9;
-    const w4pStartIdx = typeof sMap["w4p-start"] === "number" ? sMap["w4p-start"] : 42;
-    const santiStartIdx = typeof sMap["santi-start"] === "number" ? sMap["santi-start"] : 46;
+    const ltcStartIdx = typeof sMap["ltc-start"] === "number" ? sMap["ltc-start"] : 17;
+    const ctaStartIdx = typeof sMap["cta-spotlight-4"] === "number" ? sMap["cta-spotlight-4"] : 31;
+    const circleFullIdx = typeof sMap["circle-full"] === "number" ? sMap["circle-full"] : 7;
+    const w4pStartIdx = typeof sMap["w4p-start"] === "number" ? sMap["w4p-start"] : 37;
+    const santiStartIdx = typeof sMap["santi-start"] === "number" ? sMap["santi-start"] : 42;
+    const prapotStartIdx = typeof sMap["prapot-start"] === "number" ? sMap["prapot-start"] : 51;
     const ctaSpotSlide = DECK.slides[ctaStartIdx];
 
     root.innerHTML = `
@@ -3994,6 +3999,7 @@
                 <button type="button" class="uhc-btn" data-hub-slide="${ctaStartIdx}">📜 Draft Call to Action 2026</button>
                 <button type="button" class="uhc-btn" data-hub-slide="${w4pStartIdx}">🏛️ สไลด์ 4 เสาหลัก (อ.วีระศักดิ์)</button>
                 <button type="button" class="uhc-btn" data-hub-slide="${santiStartIdx}">🤝 สไลด์ SIP-PFS (นพ.สันติ · 8 หน้า)</button>
+                <button type="button" class="uhc-btn" data-hub-slide="${prapotStartIdx}">🏦 สไลด์ ก้าวต่อไป กปท. (ดร.ประพจน์ · 29 หน้า)</button>
                 <button type="button" class="uhc-btn" data-hub-act="open-mod">🎙️ โหมดผู้ดำเนินรายการ (+ โพยคำถาม)</button>
                 <a class="uhc-btn" href="${esc(DECK.pdfHref)}" target="_blank" rel="noopener">📄 เอกสารวิทยากร (PDF)</a>
                 <button type="button" class="uhc-btn" data-hub-act="toggle-theme">🎨 สลับโทนสี Light / Cinema</button>
