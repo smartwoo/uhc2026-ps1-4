@@ -1,5 +1,5 @@
 /* ==========================================================================
-   UHC 2026 · ห้องย่อย PS1.4 — Complete 64-Slide Stage Deck & Briefing Data (v5)
+   UHC 2026 · ห้องย่อย PS1.4 — Complete 64-Slide Stage Deck & Briefing Data (v7)
    วันอังคารที่ 1 ธันวาคม 2569 · เวลา 15.30–17.30 น. (120 นาที)
    วิทยากร 4 ท่าน: คุณเอกภพ · รศ.ดร.วีระศักดิ์ · นพ.สันติ · ดร.ประพจน์
    ผู้ดำเนินรายการ: อ.นพ.ณัฐวุฒิ เอี่ยงธนรัตน์
@@ -8,7 +8,7 @@
   "use strict";
 
   window.UHC2026_PS14_CONFIG = {
-  "assetVer": "20261201ps14v5",
+  "assetVer": "20261201ps14v7",
   "imgDir": "assets/images",
   "prodBaseUrl": "https://smartwoo.github.io/uhc2026-ps1-4/",
   "qaHashSlug": "qa",
@@ -26,7 +26,7 @@
     "นพ.สันติ (พันธมิตรผลลัพธ์/ICAP)",
     "ดร.ประพจน์ (ก้าวต่อไป กปท.)"
   ],
-  "speakerPdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v5"
+  "speakerPdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v7"
 };
 
   window.UHC2026_PS14_DECK = {
@@ -37,7 +37,7 @@
   "shortTitle": "PS1.4 · ร่วมดูแล ร่วมจัดสรร ร่วมเป็นเจ้าของ: ก้าวต่อไปของ LTC และ กปท. (1 ธ.ค. 69)",
   "sessionMeta": "วันอังคารที่ 1 ธันวาคม 2569 · เวลา 15.30–17.30 น. (120 นาที) · เวทีสนทนาโซฟา",
   "sessionLimitMin": 120,
-  "pdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v5",
+  "pdfHref": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v7",
   "qaLoopRange": [
     50,
     61
@@ -160,28 +160,28 @@
       "cast": [
         {
           "initials": "อภ",
-          "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v5",
+          "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v7",
           "groupTag": "มุมฝ่ายนิติบัญญัติ (Panelist 1)",
           "name": "คุณเอกภพ สิทธิวรรณธนะ",
           "role": "สส. และรองประธาน กมธ.การสาธารณสุข สภาผู้แทนราษฎร"
         },
         {
           "initials": "วศ",
-          "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v5",
+          "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v7",
           "groupTag": "Governance หลังถ่ายโอน (Panelist 2)",
           "name": "รศ.ดร.วีระศักดิ์ เครือเทพ",
           "role": "คณะรัฐศาสตร์ จุฬาฯ · กก.ผู้ทรงคุณวุฒิกระจายอำนาจให้แก่ อปท."
         },
         {
           "initials": "สต",
-          "photo": "assets/images/spk_santi.jpg?v=20261201ps14v5",
+          "photo": "assets/images/spk_santi.jpg?v=20261201ps14v7",
           "groupTag": "พันธมิตรผลลัพธ์ทางสังคม (Panelist 3)",
           "name": "นพ.สันติ ลาภเบญจกุล",
           "role": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ · ผู้ก่อตั้ง ICAP & ลำสนธิโมเดล"
         },
         {
           "initials": "ปพ",
-          "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v5",
+          "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v7",
           "groupTag": "ก้าวต่อไปของ กปท. (Panelist 4)",
           "name": "ดร.ประพจน์ บุญมี",
           "role": "ผอ.กลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นฯ สปสช. เขต 4 สระบุรี"
@@ -190,7 +190,7 @@
           "initials": "ณว",
           "isModerator": true,
           "groupTag": "ผู้ดำเนินรายการ (Moderator)",
-          "photo": "assets/images/mod_nuttawut.jpg?v=20261201ps14v5",
+          "photo": "assets/images/mod_nuttawut.jpg?v=20261201ps14v7",
           "name": "อ.นพ.ณัฐวุฒิ เอี่ยงธนรัตน์",
           "role": "หน่วยวิจัยนโยบายและระบบสุขภาพ คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล"
         }
@@ -479,26 +479,32 @@
       "kicker": "กรอบแนวคิดของห้องย่อย · TRIPLE-LOOP LEARNING (PAHL-WOSTL, 2009)",
       "kickerSub": "เชื่อมเจตนารมณ์กฎหมาย 3 มาตราเข้ากับ 3 ระดับการเรียนรู้ — คลิกแต่ละระดับเพื่อดูชุดคำถามหลักของห้อง",
       "title": "กรอบการเรียนรู้สามระดับและเจตนารมณ์ช่องทางกฎหมาย",
-      "figImg": "fig_4pw_loops.png",
+      "figImg": "fig_loops_all.png",
       "figBlocks": [
         {
-          "id": "loops",
-          "pill": "① กรอบ 4PW & 3 Loops",
+          "id": "triple-loop",
+          "pill": "① วงจร 3 Loops (What / How / Who)",
+          "img": "fig_loops_all.png",
+          "caption": "วงจรการเรียนรู้ 3 ระดับ: Reacting (What?) · Reframing (What & How?) · Transforming (Who & Why?)"
+        },
+        {
+          "id": "loops-4pw",
+          "pill": "② กรอบ 4PW",
           "img": "fig_4pw_loops.png",
-          "caption": "กรอบแนวคิดกระบวนการนโยบายสาธารณะแบบมีส่วนร่วมบนฐานแห่งปัญญา (4PW) และวงจรการเรียนรู้ 3 ระดับ (Single · Double · Triple-Loop Learning)"
+          "caption": "กรอบแนวคิดกระบวนการนโยบายสาธารณะแบบมีส่วนร่วมบนฐานแห่งปัญญา (4PW)"
         },
         {
           "id": "cld",
-          "pill": "② พลวัตระบบ CLD",
+          "pill": "③ พลวัตระบบ CLD",
           "img": "fig_4pw_cld.png",
-          "caption": "แผนภาพวงจรสาเหตุ (Causal Loop Diagram) ของการมีส่วนร่วมและการเรียนรู้ข้ามระดับสู่นโยบายที่ปฏิบัติได้จริง"
+          "caption": "แผนภาพวงจรสาเหตุ (Causal Loop Diagram) ของการมีส่วนร่วมและการเรียนรู้ข้ามระดับ"
         }
       ],
       "captionTh": "กรอบแนวคิดกระบวนการนโยบายสาธารณะแบบมีส่วนร่วมบนฐานแห่งปัญญา (4PW) และวงจรการเรียนรู้ 3 ระดับ (Single · Double · Triple-Loop Learning)",
       "loops": [
         {
           "loop": "1",
-          "badge": "ระดับ 1 · Single-Loop",
+          "badge": "ระดับ 1 · Single-Loop (Reacting: What?)",
           "law": "ม.47 · ท้องถิ่นร่วมบริหารกองทุนพื้นที่",
           "title": "แก้วิธีทำภายใต้กติกาเดิม",
           "targetSlideIdx": 52,
@@ -508,7 +514,7 @@
         },
         {
           "loop": "2",
-          "badge": "ระดับ 2 · Double-Loop",
+          "badge": "ระดับ 2 · Double-Loop (Reframing: What & How?)",
           "law": "ม.18(8) · ปรับกติการ่วมกัน & WHA77.2",
           "title": "ปรับกติกา ข้อมูล และทรัพยากร",
           "targetSlideIdx": 53,
@@ -518,7 +524,7 @@
         },
         {
           "loop": "3",
-          "badge": "ระดับ 3 · Triple-Loop",
+          "badge": "ระดับ 3 · Triple-Loop (Transforming: Who & Why?)",
           "law": "ม.18(9) · ชุมชนร่วมบริหารงบและจัดบริการ",
           "title": "ทบทวนว่าใครตัดสินและยึดคุณค่าใด",
           "targetSlideIdx": 54,
@@ -749,7 +755,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (1/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p01.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
@@ -779,7 +785,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (2/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p02.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -808,7 +814,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (3/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p03.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-c",
@@ -837,7 +843,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (4/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p04.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-d",
@@ -866,7 +872,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (5/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p05.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
@@ -895,7 +901,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (6/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p06.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -924,7 +930,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (7/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p07.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-c",
@@ -953,7 +959,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (8/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p08.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-d",
@@ -982,7 +988,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (9/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p09.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
@@ -1011,7 +1017,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (10/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p10.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -1040,7 +1046,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (11/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p11.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-c",
@@ -1069,7 +1075,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (12/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p12.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-d",
@@ -1098,7 +1104,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (13/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p13.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-a",
@@ -1127,7 +1133,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (14/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p14.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-b",
@@ -1156,7 +1162,7 @@
       "skipAfterLabel": "ไป Call to Action ›",
       "deckBadge": "ข้อค้นพบงานวิจัย LTC (15/15)",
       "presenterLine": "คณะผู้วิจัย หน่วยวิจัยนโยบายและระบบสุขภาพ (HPSR) คณะแพทยศาสตร์ รพ.รามาธิบดี ม.มหิดล",
-      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7",
       "figImg": "ltc7m_p15.png",
       "bg": "bg_ps14_caring_home.jpg",
       "kb": "kb-c",
@@ -1369,7 +1375,7 @@
       "roleSubtitle": "สส.บัญชีรายชื่อ และรองประธานคณะกรรมาธิการการสาธารณสุข สภาผู้แทนราษฎร",
       "medallion": {
         "initials": "อภ",
-        "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v5",
+        "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v7",
         "slot": "15.48–16.03 น. (~15 นาที)",
         "lens": "มุมฝ่ายนิติบัญญัติ: กฎหมาย LTC & ระยะท้าย",
         "org": "รองประธาน กมธ.การสาธารณสุข สภาผู้แทนราษฎร",
@@ -1530,7 +1536,7 @@
       "roleSubtitle": "คณะรัฐศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย · กรรมการผู้ทรงคุณวุฒิในคณะกรรมการการกระจายอำนาจให้แก่ อปท.",
       "medallion": {
         "initials": "วศ",
-        "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v5",
+        "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v7",
         "slot": "16.03–16.18 น. (~15 นาที)",
         "lens": "Reflexive Governance & งบประมาณแบบมีส่วนร่วม",
         "org": "คณะรัฐศาสตร์ จุฬาฯ · หัวหน้าทีมวิจัยปฏิบัติการ 6 อบจ.",
@@ -1691,7 +1697,7 @@
       "roleSubtitle": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ (มสช.) · ผู้พัฒนาระบบ LTC อ.ลำสนธิ และผู้ก่อตั้ง ICAP",
       "medallion": {
         "initials": "สต",
-        "photo": "assets/images/spk_santi.jpg?v=20261201ps14v5",
+        "photo": "assets/images/spk_santi.jpg?v=20261201ps14v7",
         "slot": "16.18–16.33 น. (~15 นาที)",
         "lens": "Social Impact Partnership & จ่ายตามผลลัพธ์",
         "org": "เลขาธิการมูลนิธิสาธารณสุขแห่งชาติ · ผู้ก่อตั้ง ICAP",
@@ -1852,7 +1858,7 @@
       "roleSubtitle": "ผู้อำนวยการกลุ่มขับเคลื่อนระบบหลักประกันสุขภาพระดับท้องถิ่นและภาคประชาชน สปสช. เขต 4 สระบุรี",
       "medallion": {
         "initials": "ปพ",
-        "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v5",
+        "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v7",
         "slot": "16.33–16.48 น. (~15 นาที)",
         "lens": "ผู้ดูแลกติกา & ผู้ซื้อบริการระดับเขต",
         "org": "สปสช. เขต 4 สระบุรี (8 จังหวัดภาคกลาง)",
@@ -2376,7 +2382,8 @@
           "title": "ปรับวิธีทำงานและเชื่อมเครือข่ายหน้างาน",
           "aim": "เมื่อกติกาและโครงสร้างยังเป็นเหมือนเดิม เราจะนำข้อตกลงไปลงมือทำร่วมกันให้ราบรื่นและคล่องตัวขึ้นได้อย่างไร?",
           "constraints": "ข้อจำกัด: ใช้กรอบกฎหมายและกติกาเดิม · ไม่ยุบรวมกระเป๋าเงินข้ามกองทุน · โปร่งใสตรวจสอบได้ · ไม่เพิ่มภาระเอกสารซ้ำซ้อน",
-          "essence": "ยอมรับกติกาปัจจุบันเป็นตัวตั้ง แล้วปรับปรุงเครื่องมือ ระบบข้อมูล และจังหวะการประสานงาน เพื่อคืนเวลาให้คนทำงานและทำให้บริการเดินหน้าได้ทันที"
+          "essence": "ยอมรับกติกาปัจจุบันเป็นตัวตั้ง แล้วปรับปรุงเครื่องมือ ระบบข้อมูล และจังหวะการประสานงาน เพื่อคืนเวลาให้คนทำงานและทำให้บริการเดินหน้าได้ทันที",
+          "loopTag": "Single-Loop · Reacting (What?)"
         },
         {
           "level": "2",
@@ -2385,7 +2392,8 @@
           "title": "ขยับปรับกติกาและจัดวางทรัพยากรหนุนหลัง",
           "aim": "เมื่อความตั้งใจของคนทำงานไปชนเพดานระเบียบหรือทรัพยากรเดิม เราจะปรับหลักเกณฑ์ กำลังคน และกลไกการเงินที่หนุนหลังมติต่างๆ อย่างไรให้เอื้อต่อการทำงานจริง?",
           "constraints": "ข้อจำกัด: รักษาวินัยและความยั่งยืนทางการคลัง · บริการประชาชนไม่สะดุดระหว่างทดลองปรับเกณฑ์ · โอบรับพื้นที่ที่มีต้นทุนความพร้อมไม่เท่ากัน",
-          "essence": "ดึงผู้ปฏิบัติงาน หน่วยงานกำกับดูแล สตง. และงานวิจัย สวรส. มาร่วมกัน “ออกแบบกติกาและทรัพยากรหนุนหลังเสียใหม่” ให้ท้องถิ่นกล้าขยับงานอย่างมั่นใจ"
+          "essence": "ดึงผู้ปฏิบัติงาน หน่วยงานกำกับดูแล สตง. และงานวิจัย สวรส. มาร่วมกัน “ออกแบบกติกาและทรัพยากรหนุนหลังเสียใหม่” ให้ท้องถิ่นกล้าขยับงานอย่างมั่นใจ",
+          "loopTag": "Double-Loop · Reframing (What & How?)"
         },
         {
           "level": "3",
@@ -2394,7 +2402,8 @@
           "title": "เปลี่ยนวัฒนธรรมและแบ่งปันอำนาจการตัดสินใจร่วม",
           "aim": "เราจะขยับความคุ้นชินและดุลอำนาจอย่างไร เพื่อให้เสียงของประชาชนทุกกองทุนและชุมชนได้ร่วมกำหนดว่า “อะไรคือสิ่งที่เป็นธรรมและตอบโจทย์ชีวิตจริง” บนฐานความรู้ที่โปร่งใส?",
           "constraints": "ข้อจำกัด: ความต้องการหลากหลายในแต่ละกองทุน · บอร์ดแต่ละแหล่งงบมีหน้าที่ตามกฎหมาย · ความไว้วางใจต้องอาศัยเวลาบ่มเพาะต่อเนื่อง",
-          "essence": "เปลี่ยนบรรทัดฐานทางสังคมและความสัมพันธ์เชิงอำนาจ เปิดเผยเหตุผลเบื้องหลังมติ เทียบเคียงครบทั้ง 3 กองทุน และเปิดทางชุมชนร่วมตัดสินใจใช้งบพื้นที่"
+          "essence": "เปลี่ยนบรรทัดฐานทางสังคมและความสัมพันธ์เชิงอำนาจ เปิดเผยเหตุผลเบื้องหลังมติ เทียบเคียงครบทั้ง 3 กองทุน และเปิดทางชุมชนร่วมตัดสินใจใช้งบพื้นที่",
+          "loopTag": "Triple-Loop · Transforming (Who & Why?)"
         }
       ],
       "moderatorNotes": {
@@ -2404,7 +2413,9 @@
         ],
         "refs": []
       },
-      "slug": "qsyn-over"
+      "slug": "qsyn-over",
+      "figImg": "fig_loops_all.png",
+      "captionTh": "วงจรการเรียนรู้ 3 ระดับ: จาก Reacting (What?) ➔ Reframing (What & How?) ➔ Transforming (Who & Why?)"
     },
     {
       "id": "ps14-s47",
@@ -2429,7 +2440,17 @@
         "bullets": [],
         "refs": []
       },
-      "slug": "qsyn-1"
+      "slug": "qsyn-1",
+      "loopTier": 1,
+      "figImg": "fig_loops_lv1.png",
+      "loopBadge": "Single-Loop · Reacting (What?) — Am I doing things right?",
+      "captionTh": "ระดับที่ 1 (Single-Loop Learning): ปรับวิธีปฏิบัติหน้างานภายใต้กติกาเดิม (Reacting · What?)",
+      "hlPhrases": [
+        "ออกแบบกลไกเชื่อมโยงเสียงของประชาชน ความพร้อมของคนหน้างาน และงบประมาณหลายกองทุนให้หมุนเสริมพลังกันได้อย่างไร",
+        "ใช้กรอบกฎหมายและกติกาเดิม",
+        "ไม่เพิ่มภาระงานเอกสารซ้ำซ้อน",
+        "ปรับปรุงเครื่องมือ ระบบข้อมูล และจังหวะการประสานงาน"
+      ]
     },
     {
       "id": "ps14-s48",
@@ -2454,7 +2475,16 @@
         "bullets": [],
         "refs": []
       },
-      "slug": "qsyn-2"
+      "slug": "qsyn-2",
+      "loopTier": 2,
+      "figImg": "fig_loops_lv2.png",
+      "loopBadge": "Double-Loop · Reframing (What & How?) — Am I doing the right things?",
+      "captionTh": "ระดับที่ 2 (Double-Loop Learning): ขยับปรับกติกา ข้อมูล และทรัพยากรหนุนหลังใหม่ (Reframing · What & How?)",
+      "hlPhrases": [
+        "ร่วมกันปรับปรุงหลักเกณฑ์ วิธีเตรียมงบประมาณและกำลังคนตั้งแต่ต้นทาง ตลอดจนแนวทางเบิกจ่ายที่หนุนหลังข้อตกลงต่างๆ ให้ยืดหยุ่นและพอดีกับกำลังของคนหน้างาน",
+        "“ออกแบบกติกาและทรัพยากรหนุนหลังเสียใหม่”",
+        "กล้าขยับงานได้อย่างมั่นใจ"
+      ]
     },
     {
       "id": "ps14-s49",
@@ -2479,7 +2509,16 @@
         "bullets": [],
         "refs": []
       },
-      "slug": "qsyn-3"
+      "slug": "qsyn-3",
+      "loopTier": 3,
+      "figImg": "fig_loops_lv3.png",
+      "loopBadge": "Triple-Loop · Transforming (Who & Why?) — How do we decide what is right?",
+      "captionTh": "ระดับที่ 3 (Triple-Loop Learning): ปรับอภิบาล/อำนาจร่วมตัดสินใจ (Transforming · Who & Why?)",
+      "hlPhrases": [
+        "เปลี่ยนวัฒนธรรมการตัดสินใจในระบบหลักประกันสุขภาพ จากการรับฟังเพื่อแจ้งผลพิจารณา ไปสู่พื้นที่ที่ประชาชนทุกกองทุน ชุมชน คนหน้างาน และภาควิชาการ ได้ร่วมกันกำหนดทิศทาง",
+        "เปลี่ยนบรรทัดฐานทางสังคมและความสัมพันธ์เชิงอำนาจ",
+        "เปิดทางให้ชุมชนร่วมตัดสินใจใช้งบประมาณในพื้นที่ดูแลคุณภาพชีวิตของตนเอง"
+      ]
     },
     {
       "id": "ps14-s50",
@@ -2643,7 +2682,7 @@
       "kicker": "ระดับที่ 1 · SINGLE-LOOP · มาตรา 47 (เจตนารมณ์โดยการออกแบบ: ท้องถิ่นร่วมบริหารกองทุนพื้นที่)",
       "kickerSub": "ที่ผ่านมา ท้องถิ่น ชุมชน และครอบครัวได้ร่วมตัดสินใจเรื่องเงินของการดูแลระยะยาวมากน้อยเพียงใด",
       "title": "ข้อ 1 แก้วิธีทำ: ปรับการปฏิบัติได้ทันทีอย่างไรภายใต้กติกาเดิม?",
-      "enHeading": "(Single-Loop Learning under Section 47 — By Design: Local Government Co-Managing Area Health Funds)",
+      "enHeading": "Reacting (What?) · Am I doing things right? — ปรับการปฏิบัติภายใต้กติกาเดิม (มาตรา 47)",
       "subQuestions": [
         "แผนการดูแลรายบุคคล (Care Plan) จะเท่าทันอาการและชีวิตของผู้มีภาวะพึ่งพิงได้อย่างไร หากกันงบส่วนหนึ่งให้ปรับแผนได้ทันโดยไม่ต้องรอรอบประชุม และวัดผลจากผลลัพธ์ที่ผู้คนอยากเห็นมากกว่าความครบของเอกสาร?",
         "คณะอนุกรรมการระดับพื้นที่อนุมัติแผนการดูแลอย่างไร และใครได้ร่วมให้ความเห็นก่อนอนุมัติ? เมื่อเปลี่ยนมาจ่ายตามแผนการดูแล (2566) หรือปรับการโอนเงินลงพื้นที่ (2569) พื้นที่ปรับตัวอย่างไร และอะไรปรับได้ทันทีภายใต้กติกาเดิม?"
@@ -2655,7 +2694,17 @@
         ],
         "refs": []
       },
-      "slug": "q-1"
+      "slug": "q-1",
+      "loopTier": 1,
+      "figImg": "fig_loops_lv1.png",
+      "loopBadge": "Single-Loop · Reacting (What?) — Am I doing things right?",
+      "captionTh": "คำถามเสวนาข้อ 1 เชื่อม Single-Loop Learning (Reacting · What? ภายใต้มาตรา 47)",
+      "hlPhrases": [
+        "กันงบส่วนหนึ่งให้ปรับแผนได้ทันโดยไม่ต้องรอรอบประชุม",
+        "วัดผลจากผลลัพธ์ที่ผู้คนอยากเห็นมากกว่าความครบของเอกสาร",
+        "ใครได้ร่วมให้ความเห็นก่อนอนุมัติ?",
+        "อะไรปรับได้ทันทีภายใต้กติกาเดิม?"
+      ]
     },
     {
       "id": "ps14-s54",
@@ -2674,7 +2723,7 @@
       "kicker": "ระดับที่ 2 · DOUBLE-LOOP · มาตรา 18(8) (เจตนารมณ์โดยการออกแบบ: ปรับกติการ่วมกัน)",
       "kickerSub": "ร้อยกองทุนที่แยกส่วนเข้าหากัน เพื่อให้การร่วมจัดสรรงบเป็นไปได้อย่างมั่นใจและโปร่งใส",
       "title": "ข้อ 2 ปรับกติการ่วมกัน: ข้อมูล การตรวจสอบ และกลไกเชื่อม ตำบล–พชอ.–อบจ.",
-      "enHeading": "(Double-Loop Learning under Section 18(8) — By Design: Co-Designing Fund Rules with Local Governments)",
+      "enHeading": "Reframing (What & How?) · Am I doing the right things? — ขยับปรับกติการ่วมกัน (มาตรา 18(8))",
       "subQuestions": [
         "ประเด็นใดที่ท้องถิ่นยังลังเล (เช่น ค่าตอบแทนผู้ช่วยเหลือดูแลต่อเนื่องหลายปี) และคู่มือร่วมกับสำนักงานการตรวจเงินแผ่นดิน (สตง.) และกรมส่งเสริมการปกครองท้องถิ่น (สถ.) ควรตอบเรื่องใดก่อน?",
         "หากบูรณาการกองทุนดูแลระยะยาวทั้งสุขภาพและสังคม จังหวัด อบจ. และ พชอ. ควรมีบทบาทอย่างไร วงร่วมจัดสรรควรอยู่ระดับใด และเมื่อสังคมสูงวัยขึ้นจะบริหารการคลังและเกื้อหนุนท้องถิ่นที่มีทรัพยากรน้อยอย่างไร?"
@@ -2686,7 +2735,17 @@
         ],
         "refs": []
       },
-      "slug": "q-2"
+      "slug": "q-2",
+      "loopTier": 2,
+      "figImg": "fig_loops_lv2.png",
+      "loopBadge": "Double-Loop · Reframing (What & How?) — Am I doing the right things?",
+      "captionTh": "คำถามเสวนาข้อ 2 เชื่อม Double-Loop Learning (Reframing · What & How? ภายใต้มาตรา 18(8))",
+      "hlPhrases": [
+        "คู่มือร่วมกับสำนักงานการตรวจเงินแผ่นดิน (สตง.) และกรมส่งเสริมการปกครองท้องถิ่น (สถ.) ควรตอบเรื่องใดก่อน?",
+        "บูรณาการกองทุนดูแลระยะยาวทั้งสุขภาพและสังคม",
+        "วงร่วมจัดสรรควรอยู่ระดับใด",
+        "เกื้อหนุนท้องถิ่นที่มีทรัพยากรน้อยอย่างไร?"
+      ]
     },
     {
       "id": "ps14-s55",
@@ -2705,7 +2764,7 @@
       "kicker": "ระดับที่ 3 · TRIPLE-LOOP · มาตรา 18(9) (เจตนารมณ์โดยการออกแบบ: ชุมชนร่วมบริหารงบและจัดบริการ)",
       "kickerSub": "สานต่อเจตนารมณ์กฎหมายจากที่ใช้จริงเพียงร้อยละ 0.32 สู่การร่วมจัดสรรงบและพันธมิตรเพื่อผลลัพธ์ทางสังคม",
       "title": "ข้อ 3 ทบทวนว่าใครตัดสิน: ที่นั่งในวงจัดสรรงบ และคุณค่าที่ใช้ตัดสินใจ",
-      "enHeading": "(Triple-Loop Learning under Section 18(9) — By Design: Community Organizations Co-Managing Budgets & Services)",
+      "enHeading": "Transforming (Who & Why?) · How do we decide what is right? — ทบทวนผู้ร่วมตัดสินและคุณค่า (มาตรา 18(9))",
       "subQuestions": [
         "หากนำพันธมิตรเพื่อผลลัพธ์ทางสังคม (Social Impact Partnership) และวงจัดสรรงบแบบปรึกษาหารือมาใช้ ผลลัพธ์ใดที่มีความหมายต่อผู้พึ่งพิงและครอบครัวควรเป็นเกณฑ์จ่ายเงิน และจะคัดเลือกผู้เข้าร่วมอย่างไรให้เสียงที่มักไม่ถูกได้ยินเข้ามาผูกกับมติกองทุนได้จริง?",
         "ผู้สูงอายุ ครอบครัว ผู้ดูแล และองค์กรชุมชนที่พร้อม ควรมีที่นั่งในอนุกรรมการพื้นที่หรือร่วมบริหารงบบางส่วนอย่างไร และจะชั่งน้ำหนักระหว่างคุณภาพชีวิต ศักดิ์ศรี การได้อยู่บ้าน ภาระผู้ดูแล ความเป็นธรรมระหว่างพื้นที่ และความยั่งยืนทางการคลังอย่างไร?"
@@ -2717,7 +2776,17 @@
         ],
         "refs": []
       },
-      "slug": "q-3"
+      "slug": "q-3",
+      "loopTier": 3,
+      "figImg": "fig_loops_lv3.png",
+      "loopBadge": "Triple-Loop · Transforming (Who & Why?) — How do we decide what is right?",
+      "captionTh": "คำถามเสวนาข้อ 3 เชื่อม Triple-Loop Learning (Transforming · Who & Why? ภายใต้มาตรา 18(9))",
+      "hlPhrases": [
+        "ผลลัพธ์ใดที่มีความหมายต่อผู้พึ่งพิงและครอบครัวควรเป็นเกณฑ์จ่ายเงิน",
+        "ให้เสียงที่มักไม่ถูกได้ยินเข้ามาผูกกับมติกองทุนได้จริง?",
+        "ควรมีที่นั่งในอนุกรรมการพื้นที่หรือร่วมบริหารงบบางส่วนอย่างไร",
+        "ชั่งน้ำหนักระหว่างคุณภาพชีวิต ศักดิ์ศรี การได้อยู่บ้าน ภาระผู้ดูแล ความเป็นธรรมระหว่างพื้นที่ และความยั่งยืนทางการคลังอย่างไร?"
+      ]
     },
     {
       "id": "ps14-s56",
@@ -2738,8 +2807,8 @@
         {
           "name": "1. คุณเอกภพ สิทธิวรรณธนะ",
           "initials": "อภ",
-          "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v5",
-          "dicutImg": "assets/images/dicut_ekapop.png?v=20261201ps14v5",
+          "photo": "assets/images/spk_ekapop.jpg?v=20261201ps14v7",
+          "dicutImg": "assets/images/dicut_ekapop.png?v=20261201ps14v7",
           "lens": "มุมฝ่ายนิติบัญญัติ · ข้อ 2 & 3",
           "targetSlideIdx": 32,
           "bullets": [
@@ -2751,8 +2820,8 @@
         {
           "name": "2. รศ.ดร.วีระศักดิ์ เครือเทพ",
           "initials": "วศ",
-          "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v5",
-          "dicutImg": "assets/images/dicut_weerasak.png?v=20261201ps14v5",
+          "photo": "assets/images/spk_weerasak.jpg?v=20261201ps14v7",
+          "dicutImg": "assets/images/dicut_weerasak.png?v=20261201ps14v7",
           "lens": "Governance & 4 เสาหลัก · ข้อ 2 & 3",
           "targetSlideIdx": 33,
           "extraDeckIdx": 56,
@@ -2766,8 +2835,8 @@
         {
           "name": "3. นพ.สันติ ลาภเบญจกุล",
           "initials": "สต",
-          "photo": "assets/images/spk_santi.jpg?v=20261201ps14v5",
-          "dicutImg": "assets/images/dicut_santi.png?v=20261201ps14v5",
+          "photo": "assets/images/spk_santi.jpg?v=20261201ps14v7",
+          "dicutImg": "assets/images/dicut_santi.png?v=20261201ps14v7",
           "lens": "พันธมิตรผลลัพธ์ทางสังคม · ข้อ 3",
           "targetSlideIdx": 34,
           "bullets": [
@@ -2779,8 +2848,8 @@
         {
           "name": "4. ดร.ประพจน์ บุญมี",
           "initials": "ปพ",
-          "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v5",
-          "dicutImg": "assets/images/dicut_prapot.png?v=20261201ps14v5",
+          "photo": "assets/images/spk_prapot.jpg?v=20261201ps14v7",
+          "dicutImg": "assets/images/dicut_prapot.png?v=20261201ps14v7",
           "lens": "ก้าวต่อไปของ กปท. · ข้อ 2 & 3",
           "targetSlideIdx": 35,
           "bullets": [
@@ -2810,7 +2879,7 @@
       "skipAfterLabel": "ไปหน้า Live Q&A ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (1/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · คณะรัฐศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v7",
       "figImg": "weerasak_4pillars_p1.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-b",
@@ -2838,7 +2907,7 @@
       "skipAfterLabel": "ไปหน้า Live Q&A ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (2/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · บทเรียนจากประสบการณ์วิจัย",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v7",
       "figImg": "weerasak_4pillars_p2.png",
       "bg": "bg_ps14_local_health.jpg",
       "kb": "kb-c",
@@ -2865,7 +2934,7 @@
       "skipAfterLabel": "ไปหน้า Live Q&A ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (3/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · งานวิจัยทุน สวรส. (นพ.ปรีดา แต้อารักษ์ หัวหน้าโครงการ)",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v7",
       "figImg": "weerasak_4pillars_p3.png",
       "bg": "bg_ps14_partnership_bridge.jpg",
       "kb": "kb-d",
@@ -2892,7 +2961,7 @@
       "skipAfterLabel": "ไปหน้า Live Q&A ›",
       "deckBadge": "4 เสาหลักอภิบาลสุขภาพ (4/4)",
       "presenterLine": "รศ.ดร.วีระศักดิ์ เครือเทพ · Collaborative Community Health Governance",
-      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v5",
+      "deckPdfHref": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v7",
       "figImg": "weerasak_4pillars_p4.png",
       "bg": "bg_ps14_learning_loops.jpg",
       "kb": "kb-a",
@@ -3009,15 +3078,15 @@
           "items": [
             {
               "label": "📄 เอกสารประกอบสำหรับวิทยากร PS1.4 (PDF)",
-              "url": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v5"
+              "url": "downloads/PS1_4_UHC2026_Speaker_Brief.pdf?v=20261201ps14v7"
             },
             {
               "label": "📊 สไลด์ข้อค้นพบสำคัญงานวิจัย LTC 15 หน้า — HPSR รามาธิบดี (PDF)",
-              "url": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v5"
+              "url": "downloads/PS1_4_LTC_Research_15Slides.pdf?v=20261201ps14v7"
             },
             {
               "label": "📊 สไลด์ 4 เสาหลักของกลไกอภิบาลระบบสุขภาพ — รศ.ดร.วีระศักดิ์ (PDF)",
-              "url": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v5"
+              "url": "downloads/Weerasak_4_Pillars_Health_Governance.pdf?v=20261201ps14v7"
             },
             {
               "label": "ThaiPublica & สช. • ธรรมนูญสุขภาพพื้นที่ × Participatory Budgeting",

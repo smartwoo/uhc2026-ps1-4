@@ -330,6 +330,19 @@
       .replace(/"/g, "&quot;");
   }
 
+  function escHl(str, phrases, tier) {
+    let html = esc(str);
+    if (!Array.isArray(phrases) || !phrases.length) return html;
+    const t = esc(tier || "1");
+    phrases.forEach((ph) => {
+      const target = esc(ph);
+      if (target && html.includes(target)) {
+        html = html.split(target).join(`<mark class="psv-loop-hl" data-loop-tier="${t}">${target}</mark>`);
+      }
+    });
+    return html;
+  }
+
   /* ---------- Runtime State ---------- */
   const urlParamsInit = new URLSearchParams(window.location.search);
   const savedTheme = localStorage.getItem("uhc2026_ps14_theme");
@@ -1004,6 +1017,96 @@
     textEl.style.fontSize = `${finalPx.toFixed(1)}px`;
   }
 
+  function measureSingleCardMaxScale(card, maxCeil) {
+    const targetH = card.clientHeight;
+    const targetW = card.clientWidth;
+    if (targetH < 44 || targetW < 90) return 1;
+
+    const prevH = card.style.height;
+    const prevMaxH = card.style.maxHeight;
+    const prevW = card.style.width;
+    const prevOv = card.style.overflow;
+
+    card.setAttribute("data-card-measuring", "1");
+    card.style.height = `${targetH}px`;
+    card.style.maxHeight = `${targetH}px`;
+    card.style.width = `${targetW}px`;
+    card.style.overflow = "hidden";
+
+    let lo = 1.0;
+    let hi = maxCeil || 1.9;
+    for (let i = 0; i < 9; i += 1) {
+      const mid = (lo + hi) * 0.5;
+      card.style.setProperty("--psv-card-scale", mid.toFixed(4));
+      if (card.scrollHeight <= targetH + 1 && card.scrollWidth <= targetW + 2) {
+        lo = mid;
+      } else {
+        hi = mid;
+      }
+    }
+
+    card.style.height = prevH;
+    card.style.maxHeight = prevMaxH;
+    card.style.width = prevW;
+    card.style.overflow = prevOv;
+    card.removeAttribute("data-card-measuring");
+    card.style.setProperty("--psv-card-scale", "1");
+    return lo;
+  }
+
+  function fitIndividualStretchCards(body) {
+    const soloSelectors = [
+      ".psv-pb-box",
+      ".psv-qsyn-quote-card",
+      ".psv-qsyn-essence-card",
+      ".psv-cta-spotlight-box",
+      ".psv-semi-q-item",
+      ".psv-outline-card.is-qa-bridge",
+      ".psv-outline-card.is-q5-finale",
+      ".psv-emp-table-wrap",
+      ".psv-cpb-table-box"
+    ];
+    soloSelectors.forEach((sel) => {
+      body.querySelectorAll(sel).forEach((card) => {
+        const rawMax = measureSingleCardMaxScale(card, 1.92);
+        const applied = rawMax > 1.06 ? Math.max(1, Math.min(1.85, rawMax * 0.945)) : 1;
+        card.style.setProperty("--psv-card-scale", applied.toFixed(4));
+      });
+    });
+
+    const groupSpecs = [
+      [".psv-lo-grid", ".psv-lo-card", 1.75],
+      [".psv-policy-rail", ".psv-pol-card", 1.65],
+      [".psv-statute-pillars", ".psv-statute-card", 1.65],
+      [".psv-loops-grid", ".psv-loop-card", 1.55],
+      [".psv-emp-msg-grid", ".psv-emp-msg-card", 1.75],
+      [".psv-cta-clauses-grid", ".psv-cta-clause-card", 1.75],
+      [".psv-cta-steps-grid", ".psv-cta-step-card", 1.75],
+      [".psv-pbo-list", ".psv-pbo-pill-card", 1.6],
+      [".psv-cpb-reasons-grid", ".psv-cpb-card", 1.75],
+      [".psv-cpb-chan-stack", ".psv-cpb-chan-card", 1.7],
+      [".psv-qsyn-grid", ".psv-qsyn-card", 1.7],
+      [".psv-pacing-grid", ".psv-pace-card", 1.75],
+      [".psv-outline-q-grid", ".psv-outline-card", 1.65],
+      [".psv-spk-matrix", ".psv-spkm-card", 1.65],
+      [".psv-sources-grid", ".psv-source-col", 1.65]
+    ];
+
+    groupSpecs.forEach(([gridSel, cardSel, ceil]) => {
+      const grid = body.querySelector(gridSel);
+      if (!grid) return;
+      const cards = Array.from(grid.querySelectorAll(cardSel));
+      if (!cards.length) return;
+      const maxes = cards.map((c) => measureSingleCardMaxScale(c, ceil));
+      const minGroup = Math.min.apply(null, maxes);
+      cards.forEach((c, idx) => {
+        const cap = Math.min(maxes[idx], Math.max(1, minGroup) * 1.15);
+        const applied = cap > 1.06 ? Math.max(1, Math.min(ceil, cap * 0.94)) : 1;
+        c.style.setProperty("--psv-card-scale", applied.toFixed(4));
+      });
+    });
+  }
+
   function fitCurrentSlideBody() {
     const modal = document.getElementById("panelDeckModal");
     const viewport = document.getElementById("psvStageViewport");
@@ -1013,6 +1116,10 @@
     const topStrip = document.getElementById("psvUhcTopStrip");
     const topH = topStrip ? Math.ceil(topStrip.offsetHeight || 34) : 34;
     modal.style.setProperty("--psv-top-clear", `${topH + 8}px`);
+
+    body.querySelectorAll("[style*='--psv-card-scale']").forEach((el) => {
+      el.style.setProperty("--psv-card-scale", "1");
+    });
 
     if (window.innerWidth <= 960) {
       modal.style.setProperty("--psv-fit-scale", "1");
@@ -1038,8 +1145,8 @@
     const textCol = body.querySelector(".psv-half169-text-col");
 
     body.setAttribute("data-measuring", "1");
-    let lo = isRail ? 0.45 : 0.54;
-    let hi = isRail ? 1.12 : 1.32;
+    let lo = isRail ? 0.48 : 0.56;
+    let hi = isRail ? 1.24 : 1.48;
 
     const fitsAtCurrentScale = () => {
       if (body.scrollHeight > availH + 2 || body.scrollWidth > availW + 3) return false;
@@ -1058,9 +1165,11 @@
       else hi = mid;
     }
 
-    const safeScale = Math.max(isRail ? 0.45 : 0.54, Math.min(isRail ? 1.08 : 1.28, lo * 0.972));
+    const safeScale = Math.max(isRail ? 0.48 : 0.56, Math.min(isRail ? 1.2 : 1.44, lo * 0.974));
     modal.style.setProperty("--psv-fit-scale", safeScale.toFixed(4));
     body.removeAttribute("data-measuring");
+
+    fitIndividualStretchCards(body);
   }
 
   function scheduleFitSlideBody() {
@@ -1652,19 +1761,45 @@
       const lvCards = (slide.levels || [])
         .map(
           (lv) => `
-          <article class="psv-qsyn-card" data-psv-idx="${lv.targetSlideIdx}" title="คลิกเพื่ออ่านประโยคคำถามสังเคราะห์ฉบับเต็มระดับที่ ${esc(lv.level)}">
+          <article class="psv-qsyn-card" data-loop-tier="${esc(lv.level)}" data-psv-idx="${lv.targetSlideIdx}" title="คลิกเพื่ออ่านประโยคคำถามสังเคราะห์ฉบับเต็มระดับที่ ${esc(lv.level)}">
             <div class="psv-qsyn-card-top">
-              <span class="psv-lo-num">ระดับ ${esc(lv.level)}</span>
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+                <span class="psv-lo-num">ระดับ ${esc(lv.level)}</span>
+                ${lv.loopTag ? `<span class="psv-loop-tier-pill" data-loop-tier="${esc(lv.level)}">${esc(lv.loopTag)}</span>` : ""}
+              </div>
               <span class="psv-qsyn-law-tag">${esc(lv.badge.replace(/^ระดับที่ \d+\s*·\s*/, ""))}</span>
             </div>
             <h3 class="psv-qsyn-card-title">${esc(lv.title)}</h3>
             <p class="psv-qsyn-aim"><strong>🎯 มุ่งถามว่า:</strong> ${esc(lv.aim)}</p>
             <div class="psv-qsyn-constraint">${esc(lv.constraints)}</div>
-            <p class="psv-qsyn-essence"><strong>🔑 แก่น:</strong> ${esc(lv.essence)}</p>
           </article>
         `
         )
         .join("");
+
+      if (slide.figImg) {
+        return `
+          <div class="psv-half169-split is-loops-split">
+            <div class="psv-half169-text-col">
+              <div class="psv-kicker-row">
+                <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+              </div>
+              <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+              <div class="psv-qsyn-grid is-stacked-3">${lvCards}</div>
+            </div>
+            <figure class="psv-half169-fig-card">
+              <div class="psv-sf-ev-bar" style="justify-content:space-between">
+                <span class="psv-sf-ev-pill is-active">วงจร 3 Loops · What / How / Who</span>
+                <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig">🔍 ขยายเต็มจอ</button>
+              </div>
+              <div class="psv-sf-media-box" data-psv-act="zoom-takeaway-fig" title="คลิกเพื่อขยายแผนภาพเต็มจอ">
+                <img class="psv-sf-img" src="${IMG_DIR}/${esc(slide.figImg)}?v=${ASSET_VER}" alt="${esc(slide.captionTh || slide.title)}" />
+              </div>
+              ${slide.captionTh ? `<figcaption class="psv-sf-caption">${esc(slide.captionTh)}</figcaption>` : ""}
+            </figure>
+          </div>
+        `;
+      }
 
       return `
         <div class="psv-kicker-row">
@@ -1680,13 +1815,52 @@
     if (slide.type === "q-synthesis-level") {
       const total = slide.totalLevels || 3;
       const cur = slide.levelNum || 1;
+      const tier = slide.loopTier || cur;
       const baseIdx = typeof slide.firstLevelSlideIdx === "number" ? slide.firstLevelSlideIdx : 32;
-      let stepBtns = `<button type="button" class="psv-pb-step-chip" data-psv-idx="${slide.overviewSlideIdx || 31}">← ภาพรวม 3 ระดับ</button>`;
+      let stepBtns = `<button type="button" class="psv-pb-step-chip" data-psv-idx="${slide.overviewSlideIdx || 31}">← ภาพรวม</button>`;
       for (let s = 1; s <= total; s += 1) {
-        stepBtns += `<button type="button" class="psv-pb-step-chip${s === cur ? " is-active" : ""}" data-psv-idx="${baseIdx + s - 1}">ระดับที่ ${s}</button>`;
+        stepBtns += `<button type="button" class="psv-pb-step-chip${s === cur ? " is-active" : ""}" data-psv-idx="${baseIdx + s - 1}">ระดับ ${s}</button>`;
       }
       if (typeof slide.ps14PromptIdx === "number") {
-        stepBtns += `<button type="button" class="psv-pb-step-chip" data-psv-idx="${slide.ps14PromptIdx}">เชื่อมคำถาม LTC ข้อ ${cur} →</button>`;
+        stepBtns += `<button type="button" class="psv-pb-step-chip" data-psv-idx="${slide.ps14PromptIdx}">คำถามเสวนา ข้อ ${cur} →</button>`;
+      }
+
+      if (slide.figImg) {
+        return `
+          <div class="psv-half169-split is-statute-split" data-loop-tier="${tier}">
+            <div class="psv-half169-text-col">
+              <div class="psv-kicker-row" style="justify-content:space-between">
+                <span class="psv-kicker-badge is-loop-kicker" data-loop-tier="${tier}"><span class="psv-k-bar"></span>${esc(slide.loopBadge || slide.kicker)}</span>
+                <div class="psv-pb-step-bar">${stepBtns}</div>
+              </div>
+              <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+              <div class="psv-qsyn-aim-bar" data-loop-tier="${tier}">🎯 <strong>มุ่งถามว่า:</strong> ${esc(slide.aim || "")}</div>
+              <div class="psv-qsyn-detail-stack">
+                <article class="psv-qsyn-quote-card" data-loop-tier="${tier}">
+                  <div class="psv-qsyn-sec-lbl">💬 โจทย์สังเคราะห์หลัก &amp; กรอบข้อจำกัด (Literature Review &amp; FGD)</div>
+                  <p class="psv-qsyn-quote-text">${escHl(slide.coreQuestion || "", slide.hlPhrases, tier)}</p>
+                </article>
+                <article class="psv-qsyn-essence-card" data-loop-tier="${tier}">
+                  <div class="psv-qsyn-sec-lbl">🔑 แก่นของการเรียนรู้ระดับที่ ${cur}</div>
+                  <p class="psv-qsyn-essence-text">${escHl(slide.essence || "", slide.hlPhrases, tier)}</p>
+                </article>
+              </div>
+            </div>
+            <figure class="psv-half169-fig-card is-loop-fig-card" data-loop-tier="${tier}">
+              <div class="psv-sf-ev-bar" style="justify-content:space-between">
+                <span class="psv-sf-ev-pill is-active">★ Loop ระดับที่ ${cur} ที่ทำงาน</span>
+                <div style="display:flex;gap:5px;align-items:center">
+                  <button type="button" class="psv-sf-ev-pill" data-psv-act="next">ถัดไป ›</button>
+                  <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig">🔍 ขยายเต็มจอ</button>
+                </div>
+              </div>
+              <div class="psv-sf-media-box" data-psv-act="zoom-takeaway-fig" title="คลิกเพื่อขยายแผนภาพ Loop ระดับที่ ${cur} เต็มจอ">
+                <img class="psv-sf-img" src="${IMG_DIR}/${esc(slide.figImg)}?v=${ASSET_VER}" alt="${esc(slide.captionTh || slide.title)}" />
+              </div>
+              ${slide.captionTh ? `<figcaption class="psv-sf-caption">${esc(slide.captionTh)}</figcaption>` : ""}
+            </figure>
+          </div>
+        `;
       }
 
       return `
@@ -1820,6 +1994,7 @@
     if (slide.type === "prompt") {
       const total = slide.totalSteps || 5;
       const cur = slide.qStep || 1;
+      const tier = slide.loopTier || 0;
       let pips = "";
       for (let i = 1; i <= total; i += 1) {
         if (i === 5) pips += `<span class="psv-q-qa-tag">Q&amp;A</span>`;
@@ -1830,13 +2005,41 @@
       const subCardsHtml = subs
         .map(
           (sq, idx) => `
-          <div class="psv-semi-q-item">
+          <div class="psv-semi-q-item"${tier ? ` data-loop-tier="${tier}"` : ""}>
             <span class="psv-semi-q-bullet">${subs.length > 1 ? `0${idx + 1}` : `Q${cur}`}</span>
-            <p class="psv-semi-q-text">${esc(sq)}</p>
+            <p class="psv-semi-q-text">${tier ? escHl(sq, slide.hlPhrases, tier) : esc(sq)}</p>
           </div>
         `
         )
         .join("");
+
+      if (slide.figImg && tier) {
+        return `
+          <div class="psv-half169-split is-statute-split" data-loop-tier="${tier}">
+            <div class="psv-half169-text-col">
+              <div class="psv-kicker-row" style="justify-content:space-between">
+                <span class="psv-kicker-badge is-loop-kicker" data-loop-tier="${tier}"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
+                <div class="psv-q-progress" aria-hidden="true">${pips}</div>
+              </div>
+              <div class="psv-q-head-wrap">
+                <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
+                ${slide.enHeading ? `<p class="psv-q-en-sub is-loop-sub" data-loop-tier="${tier}">🔄 ${esc(slide.enHeading)}</p>` : ""}
+              </div>
+              <div class="psv-semi-q-stack">${subCardsHtml}</div>
+            </div>
+            <figure class="psv-half169-fig-card is-loop-fig-card" data-loop-tier="${tier}">
+              <div class="psv-sf-ev-bar" style="justify-content:space-between">
+                <span class="psv-sf-ev-pill is-active">${esc(slide.loopBadge || `Loop ระดับที่ ${tier}`)}</span>
+                <button type="button" class="psv-sf-ev-pill" data-psv-act="zoom-takeaway-fig">🔍 ขยายเต็มจอ</button>
+              </div>
+              <div class="psv-sf-media-box" data-psv-act="zoom-takeaway-fig" title="คลิกเพื่อขยายแผนภาพ Loop ระดับที่ ${tier} เต็มจอ">
+                <img class="psv-sf-img" src="${IMG_DIR}/${esc(slide.figImg)}?v=${ASSET_VER}" alt="${esc(slide.captionTh || slide.title)}" />
+              </div>
+              ${slide.captionTh ? `<figcaption class="psv-sf-caption">${esc(slide.captionTh)}</figcaption>` : ""}
+            </figure>
+          </div>
+        `;
+      }
 
       return `
         <div class="psv-kicker-row">
@@ -2709,6 +2912,9 @@
         slide.type === "statute-spotlight" ||
         slide.type === "cta-spotlight" ||
         (slide.type === "cta-grid" && slide.hasQrSide) ||
+        (slide.type === "q-synthesis-overview" && slide.figImg) ||
+        (slide.type === "q-synthesis-level" && slide.figImg) ||
+        (slide.type === "prompt" && slide.figImg) ||
         slide.type === "reflection"
       ));
       slideBody.innerHTML = renderSlideInnerHtml(slide);
