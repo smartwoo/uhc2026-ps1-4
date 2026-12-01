@@ -8044,7 +8044,8 @@ mark.psv-loop-hl[data-loop-tier="3"] {
 
 @media (max-width: 960px) {
   .psv-half169-split.is-ltc4m-split,
-  .psv-ltc4m-grid {
+  .psv-ltc4m-grid,
+  .psv-ltcwin-grid {
     grid-template-columns: 1fr !important;
     grid-template-rows: none !important;
   }
@@ -8053,3 +8054,182 @@ mark.psv-loop-hl[data-loop-tier="3"] {
     align-items: flex-start;
   }
 }
+
+/* ==========================================================================
+   v16 — TRUE FULL-SCREEN STAGE MODE (embedded-slide, full-visual, fullStage),
+         FULL-WIDTH LTC WINDOW OF OPPORTUNITY, & BILINGUAL THANK YOU FINALE
+   ========================================================================== */
+@media (min-width: 961px) {
+  .psv-modal.is-fullstage-slide .psv-stage-viewport {
+    padding: var(--psv-top-clear, 38px) clamp(14px, 1.4vw, 24px) 30px !important;
+  }
+
+  .psv-slide-body.is-fullstage-mode {
+    width: min(97.6vw, 1874px) !important;
+    height: calc(100vh - var(--psv-top-clear, 38px) - 34px) !important;
+  }
+
+  .psv-modal.is-fullstage-slide .psv-edge-nav {
+    top: 50% !important;
+  }
+
+  /* Auto-tuck bottom HUD on Full-Screen slides so 0px of the slide is covered;
+     hovering the bottom 12px edge glides the HUD up smoothly when needed */
+  .psv-modal.is-fullstage-slide .psv-hud-bottom {
+    opacity: 0;
+    transform: translateY(calc(100% - 12px));
+    pointer-events: auto;
+  }
+
+  .psv-modal.is-fullstage-slide .psv-hud-bottom:hover {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+  }
+
+  /* Tight 16:9 / 2.4:1 frame hugging slide content with zero ugly side gutters */
+  .psv-sf-media-box.is-embedded-slide-box {
+    cursor: pointer;
+    margin: auto;
+    padding: 3px;
+    flex: 0 1 auto;
+    aspect-ratio: 16 / 9;
+    height: calc(100% - 2px);
+    width: auto;
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  .psv-sf-media-box.is-embedded-slide-box.is-ar-2410 {
+    aspect-ratio: 24 / 10;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+  }
+}
+
+.psv-slide-body[data-measuring="1"] .psv-ltcwin-grid {
+  flex: 0 0 auto !important;
+  min-height: auto !important;
+  grid-template-rows: none !important;
+}
+
+.psv-statute-essence.is-ltcwin-banner {
+  padding: calc(11px * var(--psv-eff-scale)) calc(18px * var(--psv-eff-scale));
+  border-radius: 14px;
+  font-size: calc(clamp(13px, 1.08vw, 17px) * var(--psv-eff-scale));
+  line-height: 1.46;
+}
+
+.psv-ltcwin-grid {
+  flex: 1 1 0%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(14px * var(--psv-eff-scale));
+  align-items: stretch;
+}
+
+.psv-ltcwin-card {
+  --psv-card-scale: 1;
+  --psv-eff-scale: calc(var(--psv-font-scale, 1) * var(--psv-fit-scale, 1) * var(--psv-card-scale, 1));
+  padding: calc(16px * var(--psv-eff-scale)) calc(18px * var(--psv-eff-scale));
+  border-radius: 18px;
+  background: rgba(10, 16, 30, 0.82);
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-top: 5px solid #00A2B3;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  gap: calc(8px * var(--psv-eff-scale));
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltcwin-card {
+  background: #F4FBFD;
+  border-color: #B4DFEC;
+  border-top: 5px solid #075B73;
+  box-shadow: 0 8px 22px rgba(7, 59, 76, 0.08);
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltcwin-card[data-pillar="1"] {
+  border-top-color: #059669;
+}
+.psv-modal[data-theme="uhc-light"] .psv-ltcwin-card[data-pillar="2"] {
+  border-top-color: #0284C7;
+}
+.psv-modal[data-theme="uhc-light"] .psv-ltcwin-card[data-pillar="3"] {
+  border-top-color: #D97706;
+}
+
+.psv-ltcwin-head {
+  display: flex;
+  align-items: center;
+  gap: calc(8px * var(--psv-eff-scale));
+  flex-wrap: wrap;
+}
+
+.psv-ltcwin-tag {
+  font-size: calc(clamp(10.5px, 0.88vw, 13px) * var(--psv-eff-scale));
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: #7CE8F8;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltcwin-tag {
+  color: #007E8F;
+}
+
+.psv-ltcwin-title {
+  margin: 0;
+  font-size: calc(clamp(15px, 1.28vw, 20.5px) * var(--psv-eff-scale));
+  font-weight: 800;
+  line-height: 1.3;
+  color: #FFFFFF;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltcwin-title {
+  color: #073B4C;
+}
+
+.psv-ltcwin-desc {
+  margin: 0;
+  font-size: calc(clamp(12.5px, 1.04vw, 16px) * var(--psv-eff-scale));
+  line-height: 1.48;
+  color: #E2E8F0;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltcwin-desc {
+  color: #1D3B49;
+}
+
+/* Bilingual Thank You Finale Slide */
+.psv-hero-title.is-thankyou-en {
+  font-family: "Plus Jakarta Sans", "Anuphan", sans-serif;
+  font-size: calc(clamp(30px, 3.2vw, 52px) * var(--psv-eff-scale));
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.14;
+}
+
+.psv-thankyou-sub-th {
+  margin: 0;
+  font-size: calc(clamp(18px, 1.75vw, 28px) * var(--psv-eff-scale));
+  font-weight: 800;
+  line-height: 1.32;
+  color: #00DCF3;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-thankyou-sub-th {
+  color: #075B73;
+}
+
+.is-thankyou-split .psv-emblem-logos-bar {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 10px;
+}
+
+.is-thankyou-split .psv-emblem-logos-bar img {
+  height: clamp(19px, 1.9vw, 25px);
+}
+
