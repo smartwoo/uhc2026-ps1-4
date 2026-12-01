@@ -1731,11 +1731,16 @@
               <span class="psv-kicker-badge"><span class="psv-k-bar"></span>${esc(slide.kicker)}</span>
               ${slide.kickerSub ? `<span class="psv-kicker-sub">${esc(slide.kickerSub)}</span>` : ""}
             </div>
-            <div class="psv-spk-head-bar">
+            <div class="psv-spk-head-bar" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
               <div style="display:flex;flex-direction:column;gap:2px;min-width:0">
                 <h2 class="psv-hero-title is-compact-title">${esc(slide.title)}</h2>
                 ${slide.roleSubtitle ? `<p class="psv-spk-role-sub">${esc(slide.roleSubtitle)}</p>` : ""}
               </div>
+              ${
+                typeof slide.extraDeckIdx === "number"
+                  ? `<button type="button" class="psv-sf-ev-pill is-active" data-psv-idx="${slide.extraDeckIdx}" title="เปิดสไลด์ประกอบการนำเสนอ">${esc(slide.extraDeckLabel || "📊 เปิดสไลด์นำเสนอ")}</button>`
+                  : ""
+              }
             </div>
             <div class="psv-pin-zigzag" style="--psv-zz-cols:${zzCols}">
               <div class="psv-zz-track-bar" aria-hidden="true"></div>
@@ -1892,7 +1897,7 @@
             </table>
           </div>
           <div class="psv-cpb-chan-stack">
-            <div class="psv-cpb-sec-lbl">🚀 ช่องทางงบประมาณในไทยที่ทำ PB คู่ธรรมนูญสุขภาพได้ทันที</div>
+            <div class="psv-cpb-sec-lbl">🚀 ช่องทางงบประมาณในไทยที่เชื่อม Agenda Setting × PB ได้ทันที</div>
             ${chHtml}
           </div>
         </div>
@@ -3883,7 +3888,8 @@
     const ltcStartIdx = typeof sMap["ltc-start"] === "number" ? sMap["ltc-start"] : 13;
     const ctaStartIdx = typeof sMap["cta-spotlight-4"] === "number" ? sMap["cta-spotlight-4"] : 28;
     const circleFullIdx = typeof sMap["circle-full"] === "number" ? sMap["circle-full"] : 9;
-    const w4pStartIdx = typeof sMap["w4p-start"] === "number" ? sMap["w4p-start"] : 56;
+    const w4pStartIdx = typeof sMap["w4p-start"] === "number" ? sMap["w4p-start"] : 42;
+    const santiStartIdx = typeof sMap["santi-start"] === "number" ? sMap["santi-start"] : 46;
     const ctaSpotSlide = DECK.slides[ctaStartIdx];
 
     root.innerHTML = `
@@ -3918,6 +3924,7 @@
                 <button type="button" class="uhc-btn" data-hub-slide="${ltcStartIdx}">📊 กรณีศึกษาวิจัย LTC &amp; 4 โมเดล</button>
                 <button type="button" class="uhc-btn" data-hub-slide="${ctaStartIdx}">📜 Draft Call to Action 2026</button>
                 <button type="button" class="uhc-btn" data-hub-slide="${w4pStartIdx}">🏛️ สไลด์ 4 เสาหลัก (อ.วีระศักดิ์)</button>
+                <button type="button" class="uhc-btn" data-hub-slide="${santiStartIdx}">🤝 สไลด์ SIP-PFS (นพ.สันติ · 8 หน้า)</button>
                 <button type="button" class="uhc-btn" data-hub-act="open-mod">🎙️ โหมดผู้ดำเนินรายการ (+ โพยคำถาม)</button>
                 <a class="uhc-btn" href="${esc(DECK.pdfHref)}" target="_blank" rel="noopener">📄 เอกสารวิทยากร (PDF)</a>
                 <button type="button" class="uhc-btn" data-hub-act="toggle-theme">🎨 สลับโทนสี Light / Cinema</button>
@@ -3982,7 +3989,7 @@
         </section>
 
         <section class="uhc-sec-card">
-          <h2 class="uhc-sec-title">05 · Key Message: ยกระดับการอภิบาล UHC ด้วย “ธรรมนูญสุขภาพพื้นที่ × งบประมาณแบบมีส่วนร่วม (PB)”</h2>
+          <h2 class="uhc-sec-title">05 · Key Message: ยกระดับการอภิบาล UHC ด้วย “Agenda Setting จากการมีส่วนร่วมในพื้นที่ × งบประมาณแบบมีส่วนร่วม (PB)”</h2>
           <p style="margin:0;font-size:15px;line-height:1.6;font-weight:600">${esc(keyCpb1 ? keyCpb1.coreThesis : "")}</p>
           <div class="uhc-meta-grid">${cpbReasonsHtml}</div>
           <div class="uhc-table-wrap">
