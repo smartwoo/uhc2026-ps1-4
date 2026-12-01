@@ -7670,3 +7670,386 @@ mark.psv-loop-hl[data-loop-tier="3"] {
   background: #FDE68A;
   color: #451A03;
 }
+
+/* ==========================================================================
+   v12 — Measurement Un-Collapse Fix, Full-Width Anti-Orphan Headings,
+         3-Step/4-Step Progressive Highlights, 3 Policy Logos & LTC 4-Models
+   ========================================================================== */
+
+/* 1. Full-width headings so trailing Thai words (เช่น "ตนเอง”") never orphan early */
+.psv-hero-title,
+.psv-hero-title.is-compact-title,
+.psv-hero-title.is-prompt-quote {
+  max-width: 100%;
+  text-wrap: pretty;
+}
+
+/* 2. Critical Measurement Un-Collapse: allow fitCurrentSlideBody() to see TRUE content height */
+.psv-slide-body[data-measuring="1"] .psv-statute-pillars,
+.psv-slide-body[data-measuring="1"] .psv-ltc4m-grid,
+.psv-slide-body[data-measuring="1"] .psv-emp-msg-grid,
+.psv-slide-body[data-measuring="1"] .psv-emp-table-wrap,
+.psv-slide-body[data-measuring="1"] .psv-cta-spotlight-box,
+.psv-slide-body[data-measuring="1"] .psv-cta-clauses-grid,
+.psv-slide-body[data-measuring="1"] .psv-cta-steps-grid,
+.psv-slide-body[data-measuring="1"] .psv-qsyn-grid.is-stacked-3,
+.psv-slide-body[data-measuring="1"] .psv-qsyn-detail-stack {
+  flex: 0 0 auto !important;
+  min-height: auto !important;
+  grid-template-rows: none !important;
+}
+
+.psv-cta-spotlight-box,
+.psv-cta-clause-card,
+.psv-cta-step-card,
+.psv-statute-card,
+.psv-emp-msg-card,
+.psv-qsyn-quote-card,
+.psv-qsyn-essence-card,
+.psv-pb-box {
+  justify-content: safe center;
+}
+
+/* 3. Slide 09 (policy-story): Top-Right 3 Official Logos (สปสช. · กปท. · สถ.) */
+.psv-policy-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(16px * var(--psv-eff-scale));
+  width: 100%;
+}
+
+.psv-policy-head-left {
+  display: flex;
+  flex-direction: column;
+  gap: calc(5px * var(--psv-eff-scale));
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.psv-policy-logos {
+  display: flex;
+  align-items: center;
+  gap: calc(10px * var(--psv-eff-scale));
+  flex-shrink: 0;
+  padding: calc(6px * var(--psv-eff-scale)) calc(12px * var(--psv-eff-scale));
+  border-radius: 16px;
+  background: rgba(7, 59, 76, 0.1);
+  border: 1.5px solid rgba(7, 91, 115, 0.2);
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-policy-logos {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: #B4DFEC;
+  box-shadow: 0 6px 18px rgba(7, 59, 76, 0.08);
+}
+
+.psv-policy-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(clamp(44px, 4.4vw, 64px) * var(--psv-eff-scale));
+}
+
+.psv-policy-logo-badge img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 2px 5px rgba(7, 59, 76, 0.14));
+}
+
+/* 4. Slide 07 (loops-matrix): 2-Row Optimized Card Fit & 4-Step Progressive Highlight */
+.psv-loop-law-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+}
+
+.psv-loop-jump-chip {
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: calc(10px * var(--psv-eff-scale));
+  font-weight: 800;
+  border: 1px solid rgba(7, 91, 115, 0.28);
+  background: rgba(255, 255, 255, 0.88);
+  color: #075B73;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.psv-loop-jump-chip:hover {
+  background: #075B73;
+  color: #FFFFFF;
+}
+
+.psv-loop-step-indicator {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: calc(clamp(10.5px, 0.85vw, 12.5px) * var(--psv-eff-scale));
+  font-weight: 800;
+  background: #E0F2FE;
+  color: #075985;
+  border: 1.5px solid #7DD3FC;
+}
+
+.psv-loop-step-indicator[data-loop-tier="1"] {
+  background: #DCFCE7;
+  color: #065F46;
+  border-color: #34D399;
+}
+
+.psv-loop-step-indicator[data-loop-tier="2"] {
+  background: #E0F2FE;
+  color: #0C4A6E;
+  border-color: #38BDF8;
+}
+
+.psv-loop-step-indicator[data-loop-tier="3"] {
+  background: #FEF3C7;
+  color: #92400E;
+  border-color: #FBBF24;
+}
+
+.psv-loop-card:not([data-card-measuring="1"]) .psv-loop-row {
+  flex: 1 1 auto;
+  justify-content: safe center;
+}
+
+.psv-loop-card .psv-loop-row {
+  padding: calc(9px * var(--psv-eff-scale)) calc(12px * var(--psv-eff-scale));
+  gap: calc(4px * var(--psv-eff-scale));
+}
+
+.psv-loop-card .psv-loop-lbl {
+  font-size: calc(clamp(11px, 0.88vw, 13.5px) * var(--psv-eff-scale));
+  font-weight: 800;
+}
+
+.psv-loop-card .psv-loop-val {
+  font-size: calc(clamp(13.5px, 1.14vw, 17.5px) * var(--psv-eff-scale));
+  line-height: 1.44;
+  font-weight: 600;
+}
+
+/* Keep identical text box metrics across Overview and Spotlight steps */
+.psv-loop-card mark.psv-loop-hl {
+  padding: 0 3px;
+  margin: 0 -3px;
+  border-radius: 5px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.psv-loop-card:not(.is-loop-spotlight) mark.psv-loop-hl {
+  background: transparent !important;
+  color: inherit !important;
+  font-weight: inherit !important;
+}
+
+.psv-loop-card {
+  transition: opacity 0.22s ease, filter 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.psv-loop-card.is-loop-dimmed {
+  opacity: 0.34;
+  filter: saturate(0.4);
+}
+
+.psv-loop-card[data-loop="1"].is-loop-spotlight {
+  outline: 3.5px solid #10B981;
+  box-shadow: 0 14px 32px rgba(16, 185, 129, 0.26);
+  transform: translateY(-2px);
+}
+
+.psv-loop-card[data-loop="2"].is-loop-spotlight {
+  outline: 3.5px solid #0284C7;
+  box-shadow: 0 14px 32px rgba(2, 132, 199, 0.26);
+  transform: translateY(-2px);
+}
+
+.psv-loop-card[data-loop="3"].is-loop-spotlight {
+  outline: 3.5px solid #D97706;
+  box-shadow: 0 14px 32px rgba(217, 119, 6, 0.28);
+  transform: translateY(-2px);
+}
+
+.psv-loop-card[data-loop="2"].is-loop-spotlight mark.psv-loop-hl {
+  background: #BAE6FD;
+  color: #0C4A6E;
+}
+
+.psv-loop-card[data-loop="3"].is-loop-spotlight mark.psv-loop-hl {
+  background: #FDE68A;
+  color: #78350F;
+}
+
+/* 5. Slide 26 (ltc-window): Progressive Pillar Highlighting */
+.psv-statute-card {
+  transition: opacity 0.22s ease, filter 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.psv-statute-card.is-pillar-dimmed {
+  opacity: 0.36;
+  filter: saturate(0.45);
+}
+
+.psv-statute-card.is-pillar-spotlight {
+  outline: 3px solid #00A2B3;
+  box-shadow: 0 12px 28px rgba(7, 91, 115, 0.22);
+  transform: translateY(-1px);
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-statute-card.is-pillar-spotlight {
+  background: #FFFFFF;
+  outline: 3px solid #059669;
+}
+
+.psv-statute-essence.is-lead-spotlight {
+  outline: 3px solid #F59E0B;
+  box-shadow: 0 10px 24px rgba(7, 91, 115, 0.22);
+}
+
+.psv-statute-essence.is-gap-spotlight {
+  background: #9A3412 !important;
+  border-color: #F97316 !important;
+  outline: 3px solid #FDBA74;
+}
+
+.psv-statute-essence.is-lead-subtle {
+  opacity: 0.72;
+}
+
+/* 6. Slide 28 (ltc-4models): 2x2 LTC Ecosystem Matrix & Progressive Model Spotlight */
+.psv-half169-split.is-ltc4m-split {
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+}
+
+.psv-ltc4m-grid {
+  flex: 1 1 0%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: calc(8px * var(--psv-eff-scale));
+  align-items: stretch;
+}
+
+.psv-ltc4m-card {
+  --psv-card-scale: 1;
+  --psv-eff-scale: calc(var(--psv-font-scale, 1) * var(--psv-fit-scale, 1) * var(--psv-card-scale, 1));
+  padding: calc(9px * var(--psv-eff-scale)) calc(12px * var(--psv-eff-scale));
+  border-radius: 14px;
+  background: rgba(10, 16, 30, 0.82);
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-top: 4px solid #00A2B3;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  gap: calc(4px * var(--psv-eff-scale));
+  cursor: pointer;
+  transition: opacity 0.22s ease, filter 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-card {
+  background: #F4FBFD;
+  border-color: #B4DFEC;
+  border-top: 4px solid #075B73;
+  box-shadow: 0 5px 14px rgba(7, 59, 76, 0.06);
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-card[data-model="2"] {
+  border-top-color: #059669;
+  background: #F2FDF8;
+}
+
+.psv-ltc4m-card.is-m-dimmed {
+  opacity: 0.34;
+  filter: saturate(0.4);
+}
+
+.psv-ltc4m-card.is-m-spotlight {
+  outline: 3.5px solid #059669;
+  box-shadow: 0 14px 30px rgba(5, 150, 105, 0.24);
+  transform: translateY(-2px);
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-card.is-m-spotlight {
+  background: #FFFFFF;
+}
+
+.psv-ltc4m-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: calc(10px * var(--psv-eff-scale));
+  font-weight: 800;
+  background: #E0F2FE;
+  color: #075985;
+}
+
+.psv-ltc4m-title {
+  margin: 0;
+  font-size: calc(clamp(13.5px, 1.12vw, 17px) * var(--psv-eff-scale));
+  font-weight: 800;
+  line-height: 1.24;
+  color: #FFFFFF;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-title {
+  color: #073B4C;
+}
+
+.psv-ltc4m-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: calc(4px * var(--psv-eff-scale)) calc(7px * var(--psv-eff-scale));
+  border-radius: 8px;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-row.is-pros {
+  background: #ECFDF5;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-row.is-cons {
+  background: #FFF7ED;
+}
+
+.psv-ltc4m-lbl {
+  font-size: calc(9.5px * var(--psv-eff-scale));
+  font-weight: 800;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-row.is-pros .psv-ltc4m-lbl {
+  color: #047857;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-row.is-cons .psv-ltc4m-lbl {
+  color: #C2410C;
+}
+
+.psv-ltc4m-val {
+  font-size: calc(clamp(10.8px, 0.9vw, 13.4px) * var(--psv-eff-scale));
+  line-height: 1.36;
+  color: #E2E8F0;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-ltc4m-val {
+  color: #1E3A4A;
+}
+
+@media (max-width: 960px) {
+  .psv-half169-split.is-ltc4m-split,
+  .psv-ltc4m-grid {
+    grid-template-columns: 1fr !important;
+    grid-template-rows: none !important;
+  }
+  .psv-policy-top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
