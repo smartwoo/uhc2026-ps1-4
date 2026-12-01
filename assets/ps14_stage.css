@@ -5311,3 +5311,1410 @@ body[data-theme="uhc-light"] .psv-qac-conn.is-connecting {
   border: 1.5px solid #00A2B3;
   color: #075B73;
 }
+
+/* ==========================================================================
+   V4 ARCHITECTURE: EXACT TOP-HALF 16:9 STAGE + BOTTOM HUD + EMBEDDED SLIDES
+   ========================================================================== */
+
+/* 1. Persistent Slim Top Conference Ribbon (Never blocks top-half slide) */
+.psv-uhc-top-strip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 34px;
+  z-index: 6;
+  background: #075B73;
+  border-bottom: 3px solid #00A2B3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 clamp(14px, 2.2vw, 34px);
+  pointer-events: none;
+}
+
+.psv-uhc-top-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(11px, 0.88vw, 13.5px);
+  font-weight: 700;
+  color: #E2F6FB;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.psv-uhc-top-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.psv-uhc-top-strip .psv-uhc-idle-logos img {
+  height: 20px;
+  width: auto;
+  object-fit: contain;
+}
+
+.psv-uhc-top-strip .psv-uhc-page-box {
+  height: 100%;
+  min-width: 38px;
+  font-size: 12px;
+}
+
+/* 2. Auto-Hiding Bottom HUD (Chapters + Section Shortcuts + Presenter Controls) */
+.psv-hud-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 7px clamp(14px, 2vw, 30px) 8px;
+  background: rgba(6, 16, 28, 0.94);
+  border-top: 3px solid #00A2B3;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.45);
+  transition: opacity 0.42s ease, transform 0.42s ease;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-hud-bottom {
+  background: #075B73;
+  border-top: 3.5px solid #00A2B3;
+  box-shadow: 0 -8px 26px rgba(7, 91, 115, 0.24);
+}
+
+.psv-modal.is-idle-clean .psv-hud-bottom {
+  opacity: 0 !important;
+  transform: translateY(18px);
+  pointer-events: none !important;
+}
+
+.psv-hud-row-chapters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.psv-section-jumps {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  max-width: 50vw;
+  overflow-x: auto;
+  padding-right: 8px;
+  border-right: 1px solid rgba(255, 255, 255, 0.24);
+  scrollbar-width: none;
+}
+
+.psv-section-jumps::-webkit-scrollbar {
+  display: none;
+}
+
+.psv-sec-jump-btn {
+  appearance: none;
+  border: 1px solid rgba(0, 220, 243, 0.36);
+  background: rgba(0, 162, 179, 0.18);
+  color: #DFF5FB;
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.16s ease;
+}
+
+.psv-sec-jump-btn:hover {
+  background: rgba(0, 220, 243, 0.34);
+  color: #FFFFFF;
+}
+
+.psv-sec-jump-btn.is-active {
+  background: #00DCF3;
+  border-color: #00DCF3;
+  color: #052D3B;
+  font-weight: 800;
+}
+
+.psv-hud-row-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.psv-brand-pill {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 220, 243, 0.45);
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+
+.psv-brand-pill:hover {
+  background: rgba(255, 255, 255, 0.24);
+  border-color: #FFFFFF;
+}
+
+.psv-brand-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #00DCF3;
+  box-shadow: 0 0 8px rgba(0, 220, 243, 0.9);
+}
+
+/* 3. Deterministic Top-Half 16:9 (32:9) Desktop Stage Geometry */
+@media (min-width: 961px) {
+  .psv-stage-viewport {
+    padding: var(--psv-top-clear, 42px) clamp(28px, 2.4vw, 48px) 0 !important;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+  }
+
+  .psv-slide-body {
+    width: min(93.5vw, calc((100vh - 44px) * 0.535 * 32 / 9)) !important;
+    height: min(calc((100vh - 44px) * 0.535), calc(93.5vw * 9 / 32)) !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 auto;
+    overflow: hidden;
+    gap: calc(clamp(6px, 0.85vh, 11px) * var(--psv-eff-scale));
+  }
+
+  .psv-slide-body[data-measuring="1"] {
+    overflow: visible !important;
+  }
+
+  .psv-slide-body[data-measuring="1"] .psv-half169-text-col {
+    height: auto !important;
+    justify-content: flex-start !important;
+  }
+
+  .psv-edge-nav {
+    top: calc(var(--psv-top-clear, 42px) + min(calc((100vh - 44px) * 0.535), calc(93.5vw * 9 / 32)) * 0.5) !important;
+  }
+
+  .psv-mod-drawer {
+    top: 42px !important;
+    bottom: 92px !important;
+  }
+
+  .psv-upnext-card {
+    bottom: 94px;
+  }
+}
+
+/* 4. Case-Discussion Bounded Top-Half 16:9 Split & Figure Media Containers */
+.psv-slide-body,
+.psv-slide-body *,
+.psv-slide-body *::before,
+.psv-slide-body *::after {
+  box-sizing: border-box;
+}
+
+.psv-half169-split {
+  flex: 1 1 0%;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  gap: clamp(12px, 1.25vw, 20px);
+  align-items: stretch;
+}
+
+.psv-half169-split.is-cover-split {
+  grid-template-columns: minmax(0, 1.62fr) minmax(185px, 0.38fr);
+}
+
+.psv-half169-split.is-loops-split,
+.psv-half169-split.is-pbo-split {
+  grid-template-columns: minmax(0, 1.16fr) minmax(250px, 0.84fr);
+}
+
+.psv-half169-split.is-spk-timeline-split {
+  grid-template-columns: minmax(0, 1fr) clamp(195px, 23.5%, 330px);
+}
+
+.psv-half169-text-col {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: calc(6px * var(--psv-eff-scale));
+}
+
+.psv-half169-fig-card {
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 7px 10px;
+  border-radius: 16px;
+  background: rgba(8, 15, 28, 0.74);
+  border: 1.5px solid rgba(0, 162, 179, 0.48);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-half169-fig-card {
+  background: #F4FBFD;
+  border: 1.5px solid #9AD3E4;
+  box-shadow: 0 6px 18px rgba(7, 91, 115, 0.09);
+}
+
+.psv-half169-fig-card.is-uhc-emblem-card {
+  background: linear-gradient(180deg, rgba(223, 245, 251, 0.92) 0%, #FFFFFF 100%);
+  border: 1.5px solid #B5E1EE;
+}
+
+.psv-sf-ev-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.psv-sf-ev-pill {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid #8CCBDC;
+  background: #FFFFFF;
+  color: #075B73;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.psv-sf-ev-pill:hover {
+  background: #DFF5FB;
+  border-color: #00A2B3;
+}
+
+.psv-sf-ev-pill.is-active {
+  background: #075B73;
+  border-color: #075B73;
+  color: #FFFFFF;
+}
+
+.psv-sf-ev-pill.is-skip-pill {
+  background: #00A2B3;
+  border-color: #00A2B3;
+  color: #FFFFFF;
+}
+
+.psv-sf-media-box {
+  flex: 1 1 0%;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #FFFFFF;
+  padding: 4px;
+  cursor: zoom-in;
+}
+
+.psv-half169-fig-card.is-uhc-emblem-card .psv-sf-media-box {
+  background: transparent;
+  cursor: default;
+}
+
+.psv-sf-img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.psv-sf-caption {
+  font-size: 10.5px;
+  line-height: 1.32;
+  color: #cbd5e1;
+  text-align: center;
+  flex-shrink: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-sf-caption {
+  color: #2B5B6C;
+  font-weight: 600;
+}
+
+.psv-emblem-logos-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding-top: 4px;
+  border-top: 1px solid rgba(0, 162, 179, 0.2);
+}
+
+.psv-emblem-logos-bar img {
+  height: clamp(14px, 1.8vh, 21px);
+  width: auto;
+  object-fit: contain;
+}
+
+/* Cover Cast Strip Compact Fit inside Split */
+.psv-modal[data-slide-type="cover"] .psv-cast-strip {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: calc(7px * var(--psv-eff-scale)) !important;
+  max-width: 100% !important;
+}
+
+.psv-modal[data-slide-type="cover"] .psv-cast-chip {
+  padding: calc(6px * var(--psv-eff-scale)) calc(10px * var(--psv-eff-scale));
+}
+
+.psv-modal[data-slide-type="cover"] .psv-cast-avatar {
+  width: calc(36px * var(--psv-eff-scale));
+  height: calc(36px * var(--psv-eff-scale));
+  object-fit: cover;
+}
+
+/* 5. Studio Speaker Die-Cut Column Auto-Fitted to Top-Half 16:9 */
+.psv-spk-dicut-col {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  border-radius: 18px;
+  background: radial-gradient(circle at 50% 38%, rgba(0, 184, 208, 0.24) 0%, rgba(10, 22, 38, 0.78) 78%);
+  border: 1.5px solid rgba(0, 184, 208, 0.46);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  overflow: hidden;
+  padding: 6px 8px 0;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.34);
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-spk-dicut-col {
+  background:
+    radial-gradient(circle at 50% 36%, #FFFFFF 0%, #DFF5FB 58%, #C7ECF6 100%);
+  border: 1.5px solid #8CCBDC;
+  box-shadow: 0 10px 26px rgba(7, 91, 115, 0.13);
+}
+
+.psv-spk-dicut-aura {
+  position: absolute;
+  width: 82%;
+  aspect-ratio: 1 / 1;
+  top: 10%;
+  left: 9%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 162, 179, 0.24) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.psv-spk-dicut-orbit {
+  position: absolute;
+  width: 86%;
+  aspect-ratio: 1 / 1;
+  top: 8%;
+  left: 7%;
+  border-radius: 50%;
+  border: 1px dashed rgba(0, 162, 179, 0.35);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.psv-spk-dicut-halos {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  flex-shrink: 0;
+  margin-bottom: 2px;
+}
+
+.psv-dicut-halo-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 162, 179, 0.42);
+  background: rgba(255, 255, 255, 0.92);
+  color: #073B4C;
+  font-family: inherit;
+  font-size: 9.5px;
+  font-weight: 700;
+  cursor: pointer;
+  max-width: 48%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 3px 8px rgba(7, 91, 115, 0.12);
+}
+
+.psv-dicut-halo-chip img {
+  width: 13px;
+  height: 13px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.psv-dicut-media-fit {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 0%;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.psv-dicut-fit-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+  filter: drop-shadow(0 10px 20px rgba(7, 59, 76, 0.25));
+}
+
+.psv-spk-dicut-caption {
+  position: relative;
+  z-index: 4;
+  width: calc(100% + 16px);
+  margin: 0 -8px;
+  padding: 5px 10px 6px;
+  background: #075B73;
+  border-top: 2.5px solid #00DCF3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.psv-spk-dicut-slot {
+  font-size: 10px;
+  font-weight: 700;
+  color: #9EEAF9;
+}
+
+.psv-spk-dicut-lens {
+  font-size: 11px;
+  font-weight: 800;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+/* 6. Embedded External Slide Decks (LTC 15 Slides & Weerasak 4 Pillars) */
+.psv-embedded-slide-wrap {
+  flex: 1 1 0%;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow: hidden;
+}
+
+.psv-emb-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+.psv-emb-head-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.psv-emb-title {
+  font-size: clamp(12.5px, 1.08vw, 16px);
+  font-weight: 700;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-emb-title {
+  color: #073B4C;
+}
+
+.psv-emb-head-right {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.psv-emb-pips {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  max-width: 34vw;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.psv-emb-pips::-webkit-scrollbar {
+  display: none;
+}
+
+.psv-emb-page-pill {
+  appearance: none;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 999px;
+  border: 1px solid #9AD3E4;
+  background: #FFFFFF;
+  color: #075B73;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 10.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.psv-emb-page-pill:hover {
+  background: #DFF5FB;
+  border-color: #00A2B3;
+}
+
+.psv-emb-page-pill.is-active {
+  background: #075B73;
+  border-color: #075B73;
+  color: #FFFFFF;
+}
+
+.psv-sf-media-box.is-embedded-slide-box {
+  border-radius: 14px;
+  border: 2px solid #00A2B3;
+  background: #FFFFFF;
+  box-shadow: 0 12px 32px rgba(7, 91, 115, 0.15);
+  padding: 4px;
+}
+
+/* 7. Policy Brief Systems Dynamics & 5 Key Pathways (Slides 24–29) */
+.psv-pbo-lead {
+  margin: 0;
+  font-size: calc(clamp(12.5px, 1.02vw, 15.5px) * var(--psv-eff-scale));
+  line-height: 1.48;
+  color: #e2e8f0;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pbo-lead {
+  color: #1D3B49;
+}
+
+.psv-pbo-list {
+  display: flex;
+  flex-direction: column;
+  gap: calc(5px * var(--psv-eff-scale));
+}
+
+.psv-pbo-pill-card {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: calc(10px * var(--psv-eff-scale));
+  padding: calc(7px * var(--psv-eff-scale)) calc(12px * var(--psv-eff-scale));
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 4px solid #00A2B3;
+  background: rgba(9, 16, 30, 0.72);
+  color: #f8fafc;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.psv-pbo-pill-card:hover {
+  transform: translateX(3px);
+  border-color: #00DCF3;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pbo-pill-card {
+  background: #F4FBFD;
+  border-color: #BFE2EE;
+  border-left: 4px solid #00A2B3;
+  color: #073B4C;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pbo-pill-card:hover {
+  background: #DFF5FB;
+}
+
+.psv-pbo-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(28px * var(--psv-eff-scale));
+  height: calc(28px * var(--psv-eff-scale));
+  border-radius: 8px;
+  background: #075B73;
+  color: #FFFFFF;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: calc(12px * var(--psv-eff-scale));
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.psv-pbo-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.psv-pbo-copy strong {
+  font-size: calc(clamp(12px, 1vw, 15px) * var(--psv-eff-scale));
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.psv-pbo-copy span {
+  font-size: calc(clamp(10.5px, 0.85vw, 12.8px) * var(--psv-eff-scale));
+  opacity: 0.85;
+}
+
+.psv-pb-step-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.psv-pb-step-chip {
+  appearance: none;
+  padding: calc(4px * var(--psv-eff-scale)) calc(10px * var(--psv-eff-scale));
+  border-radius: 999px;
+  border: 1px solid #8CCBDC;
+  background: #FFFFFF;
+  color: #075B73;
+  font-family: inherit;
+  font-size: calc(11px * var(--psv-eff-scale));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.psv-pb-step-chip.is-active {
+  background: #075B73;
+  border-color: #075B73;
+  color: #FFFFFF;
+}
+
+.psv-hero-title.is-pb-pathway-title {
+  font-size: calc(clamp(18px, 2.05vw, 31px) * var(--psv-eff-scale));
+  line-height: 1.28;
+  max-width: none;
+}
+
+.psv-pb-dynamic-lead {
+  margin: 0;
+  padding: calc(6px * var(--psv-eff-scale)) calc(12px * var(--psv-eff-scale));
+  border-radius: 10px;
+  background: rgba(0, 162, 179, 0.16);
+  border-left: 4px solid #00A2B3;
+  font-size: calc(clamp(12.5px, 1.04vw, 15.8px) * var(--psv-eff-scale));
+  font-weight: 700;
+  color: #e0f2fe;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pb-dynamic-lead {
+  background: #E5F6FB;
+  color: #075B73;
+}
+
+.psv-pb-compare-grid {
+  flex: 1 1 0%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: calc(clamp(10px, 1.15vw, 18px) * var(--psv-eff-scale));
+  align-items: stretch;
+}
+
+.psv-pb-box {
+  padding: calc(clamp(11px, 1.15vw, 17px) * var(--psv-eff-scale)) calc(clamp(14px, 1.35vw, 20px) * var(--psv-eff-scale));
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: calc(6px * var(--psv-eff-scale));
+  background: rgba(10, 16, 30, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.psv-pb-box.is-risk {
+  border-left: 5px solid #D97706;
+}
+
+.psv-pb-box.is-enable {
+  border-left: 5px solid #00A2B3;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pb-box.is-risk {
+  background: #FFFBEB;
+  border: 1px solid #FCD34D;
+  border-left: 5px solid #D97706;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pb-box.is-enable {
+  background: #075B73;
+  border: 1px solid #075B73;
+  border-left: 5px solid #00DCF3;
+}
+
+.psv-pb-box-head {
+  font-size: calc(clamp(12.5px, 1.04vw, 16px) * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #fde68a;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pb-box.is-risk .psv-pb-box-head {
+  color: #92400E;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pb-box.is-enable .psv-pb-box-head {
+  color: #7CE8F8;
+}
+
+.psv-pb-box-text {
+  margin: 0;
+  font-size: calc(clamp(12.5px, 1.06vw, 16.2px) * var(--psv-eff-scale));
+  line-height: 1.5;
+  color: #f1f5f9;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pb-box.is-risk .psv-pb-box-text {
+  color: #3F2A08;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-pb-box.is-enable .psv-pb-box-text {
+  color: #FFFFFF;
+}
+
+/* 8. Key Message: Area Health Charter × Participatory Budgeting (Slides 30–31) */
+.psv-cpb-thesis-banner {
+  padding: calc(10px * var(--psv-eff-scale)) calc(16px * var(--psv-eff-scale));
+  border-radius: 14px;
+  background: #075B73;
+  border-left: 5px solid #00DCF3;
+  color: #FFFFFF;
+  font-size: calc(clamp(12.8px, 1.08vw, 16.5px) * var(--psv-eff-scale));
+  font-weight: 600;
+  line-height: 1.46;
+  box-shadow: 0 8px 22px rgba(7, 91, 115, 0.16);
+}
+
+.psv-cpb-reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(clamp(10px, 1.05vw, 16px) * var(--psv-eff-scale));
+  flex: 1 1 0%;
+  min-height: 0;
+}
+
+.psv-cpb-card {
+  padding: calc(12px * var(--psv-eff-scale)) calc(14px * var(--psv-eff-scale));
+  border-radius: 16px;
+  background: rgba(10, 16, 30, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 4px solid #00A2B3;
+  display: flex;
+  flex-direction: column;
+  gap: calc(6px * var(--psv-eff-scale));
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-card {
+  background: #F4FBFD;
+  border: 1px solid #C2E3EE;
+  border-top: 4px solid #00A2B3;
+  box-shadow: 0 6px 18px rgba(7, 91, 115, 0.08);
+}
+
+.psv-cpb-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.psv-cpb-title {
+  margin: 0;
+  font-size: calc(clamp(14px, 1.18vw, 18px) * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-title {
+  color: #073B4C;
+}
+
+.psv-cpb-desc {
+  margin: 0;
+  font-size: calc(clamp(12px, 0.98vw, 14.8px) * var(--psv-eff-scale));
+  line-height: 1.48;
+  color: #e2e8f0;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-desc {
+  color: #1D3B49;
+}
+
+.psv-cpb-two-col {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: calc(clamp(12px, 1.2vw, 20px) * var(--psv-eff-scale));
+  align-items: stretch;
+  flex: 1 1 0%;
+  min-height: 0;
+}
+
+.psv-cpb-table-box,
+.psv-cpb-chan-stack {
+  display: flex;
+  flex-direction: column;
+  gap: calc(7px * var(--psv-eff-scale));
+  min-width: 0;
+}
+
+.psv-cpb-sec-lbl {
+  font-size: calc(clamp(12px, 1vw, 14.8px) * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #7CE8F8;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-sec-lbl {
+  color: #075B73;
+}
+
+.psv-cpb-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(10, 16, 30, 0.78);
+  font-size: calc(clamp(11.5px, 0.95vw, 14.2px) * var(--psv-eff-scale));
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-table {
+  background: #FFFFFF;
+  border: 1px solid #C2E3EE;
+}
+
+.psv-cpb-table th {
+  background: #075B73;
+  color: #FFFFFF;
+  text-align: left;
+  padding: calc(8px * var(--psv-eff-scale)) calc(10px * var(--psv-eff-scale));
+  font-weight: 700;
+}
+
+.psv-cpb-table td {
+  padding: calc(9px * var(--psv-eff-scale)) calc(10px * var(--psv-eff-scale));
+  border-top: 1px solid rgba(0, 162, 179, 0.2);
+  line-height: 1.44;
+  vertical-align: top;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-table td {
+  color: #1D3B49;
+}
+
+.psv-cpb-role-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: #DFF5FB;
+  color: #075B73;
+  font-weight: 700;
+  font-size: 0.92em;
+}
+
+.psv-cpb-chan-card {
+  padding: calc(10px * var(--psv-eff-scale)) calc(14px * var(--psv-eff-scale));
+  border-radius: 14px;
+  background: rgba(10, 16, 30, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 4.5px solid #00A2B3;
+  display: flex;
+  flex-direction: column;
+  gap: calc(4px * var(--psv-eff-scale));
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-chan-card {
+  background: #F4FBFD;
+  border-color: #C2E3EE;
+  border-left: 4.5px solid #00A2B3;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-chan-card.is-featured {
+  background: #075B73;
+  border-color: #075B73;
+  border-left: 4.5px solid #00DCF3;
+}
+
+.psv-cpb-chan-badge {
+  font-size: calc(10.5px * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #008B9C;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-chan-card.is-featured .psv-cpb-chan-badge {
+  color: #7CE8F8;
+}
+
+.psv-cpb-chan-title {
+  margin: 0;
+  font-size: calc(clamp(12.5px, 1.04vw, 15.5px) * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-chan-title {
+  color: #073B4C;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-chan-card.is-featured .psv-cpb-chan-title {
+  color: #FFFFFF;
+}
+
+.psv-cpb-chan-desc {
+  margin: 0;
+  font-size: calc(clamp(11.5px, 0.94vw, 14px) * var(--psv-eff-scale));
+  line-height: 1.44;
+  color: #e2e8f0;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-chan-desc {
+  color: #1D3B49;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-cpb-chan-card.is-featured .psv-cpb-chan-desc {
+  color: #E5F6FB;
+}
+
+/* 9. 3-Level Question Synthesis from Literature Review & FGD (Slides 32–35) */
+.psv-qsyn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(clamp(10px, 1.05vw, 16px) * var(--psv-eff-scale));
+  flex: 1 1 0%;
+  min-height: 0;
+}
+
+.psv-qsyn-card {
+  padding: calc(11px * var(--psv-eff-scale)) calc(13px * var(--psv-eff-scale));
+  border-radius: 16px;
+  background: rgba(10, 16, 30, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 4px solid #00A2B3;
+  display: flex;
+  flex-direction: column;
+  gap: calc(5px * var(--psv-eff-scale));
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.psv-qsyn-card:hover {
+  transform: translateY(-2px);
+  border-color: #00DCF3;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-card {
+  background: #F4FBFD;
+  border: 1px solid #C2E3EE;
+  border-top: 4px solid #00A2B3;
+  box-shadow: 0 6px 18px rgba(7, 91, 115, 0.08);
+}
+
+.psv-qsyn-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.psv-qsyn-law-tag {
+  font-size: calc(10.5px * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #7CE8F8;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-law-tag {
+  color: #075B73;
+}
+
+.psv-qsyn-card-title {
+  margin: 0;
+  font-size: calc(clamp(13.5px, 1.14vw, 17px) * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-card-title {
+  color: #073B4C;
+}
+
+.psv-qsyn-aim,
+.psv-qsyn-essence {
+  margin: 0;
+  font-size: calc(clamp(11.2px, 0.92vw, 13.8px) * var(--psv-eff-scale));
+  line-height: 1.42;
+  color: #e2e8f0;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-aim,
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-essence {
+  color: #1D3B49;
+}
+
+.psv-qsyn-constraint {
+  padding: calc(5px * var(--psv-eff-scale)) calc(8px * var(--psv-eff-scale));
+  border-radius: 8px;
+  background: rgba(0, 162, 179, 0.16);
+  font-size: calc(clamp(10.5px, 0.86vw, 12.8px) * var(--psv-eff-scale));
+  font-weight: 600;
+  line-height: 1.38;
+  color: #bae6fd;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-constraint {
+  background: #DFF5FB;
+  color: #075B73;
+}
+
+.psv-qsyn-aim-bar {
+  padding: calc(7px * var(--psv-eff-scale)) calc(13px * var(--psv-eff-scale));
+  border-radius: 11px;
+  background: rgba(0, 162, 179, 0.18);
+  border-left: 4px solid #00A2B3;
+  font-size: calc(clamp(12.5px, 1.06vw, 16px) * var(--psv-eff-scale));
+  line-height: 1.42;
+  color: #f0f9ff;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-aim-bar {
+  background: #E5F6FB;
+  color: #073B4C;
+}
+
+.psv-qsyn-detail-grid {
+  flex: 1 1 0%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.72fr);
+  gap: calc(clamp(10px, 1.15vw, 18px) * var(--psv-eff-scale));
+  align-items: stretch;
+}
+
+.psv-qsyn-quote-card,
+.psv-qsyn-essence-card {
+  padding: calc(12px * var(--psv-eff-scale)) calc(16px * var(--psv-eff-scale));
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: calc(7px * var(--psv-eff-scale));
+}
+
+.psv-qsyn-quote-card {
+  background: #075B73;
+  border: 1.5px solid #00A2B3;
+  border-left: 5px solid #00DCF3;
+  color: #FFFFFF;
+}
+
+.psv-qsyn-essence-card {
+  background: rgba(10, 16, 30, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 5px solid #00A2B3;
+  color: #f1f5f9;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-essence-card {
+  background: #F4FBFD;
+  border: 1px solid #BEE1ED;
+  border-left: 5px solid #00A2B3;
+  color: #0B2E3B;
+}
+
+.psv-qsyn-sec-lbl {
+  font-size: calc(clamp(11.5px, 0.96vw, 14.5px) * var(--psv-eff-scale));
+  font-weight: 800;
+  color: #7CE8F8;
+}
+
+.psv-modal[data-theme="uhc-light"] .psv-qsyn-essence-card .psv-qsyn-sec-lbl {
+  color: #075B73;
+}
+
+.psv-qsyn-quote-text {
+  margin: 0;
+  font-size: calc(clamp(13.5px, 1.18vw, 18.2px) * var(--psv-eff-scale));
+  font-weight: 600;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+
+.psv-qsyn-essence-text {
+  margin: 0;
+  font-size: calc(clamp(12.5px, 1.06vw, 16.2px) * var(--psv-eff-scale));
+  line-height: 1.5;
+}
+
+/* 10. 4-Speaker Matrix Avatar, Deck Button & Live Q&A QR Auto-Fit */
+.psv-spkm-avatar {
+  width: calc(30px * var(--psv-eff-scale));
+  height: calc(30px * var(--psv-eff-scale));
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #00A2B3;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #075B73;
+  color: #FFFFFF;
+  font-size: calc(11px * var(--psv-eff-scale));
+  font-weight: 800;
+}
+
+.psv-spkm-deck-btn {
+  appearance: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #075B73;
+  background: #075B73;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: calc(10.5px * var(--psv-eff-scale));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.psv-spkm-deck-btn:hover {
+  background: #00A2B3;
+  border-color: #00A2B3;
+}
+
+.psv-qa-stage-grid {
+  max-height: 100% !important;
+  height: 100%;
+}
+
+.psv-qa-qr-dock {
+  min-height: 0;
+  overflow: hidden;
+  padding: 10px 12px !important;
+  gap: 6px !important;
+}
+
+.psv-qa-qr-fit-wrap {
+  flex: 1 1 0%;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.psv-qa-qr-fit-wrap .psv-qa-qr-svg-box {
+  height: 100%;
+  max-height: 100%;
+  max-width: 100%;
+  width: auto !important;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.psv-qa-qr-fit-wrap .psv-qa-qr-svg-box svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* 11. Companion Hub (#overview) Speaker Die-Cut Cards & Bounded 16:9 Figures */
+.uhc-hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 24px;
+  align-items: center;
+}
+
+.uhc-hero-emblem-box {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uhc-hero-emblem-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.uhc-spk-dicut-frame {
+  height: 190px;
+  margin-bottom: 10px;
+  border-radius: 14px;
+  background: radial-gradient(circle at 50% 40%, #FFFFFF 0%, #DFF5FB 75%);
+  border: 1px solid #BEE1ED;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 8px;
+}
+
+.uhc-spk-dicut-frame img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+.uhc-hub-fig169 {
+  width: 100%;
+  max-height: 440px;
+  border-radius: 14px;
+  border: 1.5px solid #BEE1ED;
+  background: #FFFFFF;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.uhc-hub-fig169 img {
+  max-width: 100%;
+  max-height: 416px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 12. Mobile & Tablet Responsive Fallbacks (<= 960px) */
+@media (max-width: 960px) {
+  .psv-stage-viewport {
+    padding: 44px 16px 128px !important;
+    overflow-y: auto !important;
+  }
+
+  .psv-half169-split,
+  .psv-half169-split.is-cover-split,
+  .psv-half169-split.is-loops-split,
+  .psv-half169-split.is-pbo-split,
+  .psv-half169-split.is-spk-timeline-split,
+  .psv-pb-compare-grid,
+  .psv-cpb-reasons-grid,
+  .psv-cpb-two-col,
+  .psv-qsyn-grid,
+  .psv-qsyn-detail-grid,
+  .uhc-hero-split {
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+  }
+
+  .psv-half169-text-col {
+    height: auto !important;
+  }
+
+  .psv-spk-dicut-col {
+    height: 260px;
+    order: -1;
+  }
+
+  .psv-embedded-slide-wrap {
+    height: auto;
+  }
+
+  .psv-sf-media-box.is-embedded-slide-box {
+    aspect-ratio: 16 / 9;
+    max-height: 62vh;
+  }
+
+  .psv-emb-head {
+    flex-wrap: wrap;
+  }
+
+  .uhc-hero-emblem-box {
+    display: none;
+  }
+}
+
